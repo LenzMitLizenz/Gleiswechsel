@@ -1,0 +1,6 @@
+c1_platform zug 10 c1.txt moll
+c2_gleis gleis 10 c2.txt dur
+c3_tuesday regen 10 c3.txt moll
+c4_wachsen see 9 c4.txt dur
+c5_comfort gleis 9 c5.txt moll
+c6_einsteigen zug 9 c6.txt dur
