@@ -17,4 +17,4 @@ def render(name,dur,draw,bg="#0B0F14"):
 def typed(s,t,start,cps=28):
     k=int(max(0,(t-start))*cps); return s[:k]
 def handle(t,start):
-    return txt(540,1780,"@gleis.wechsel",40,"#6B7A8F",600,"middle",ease((t-start)/0.5))
+    return txt(540,1520,"@gleis.wechsel",36,"#6B7A8F",600,"middle",ease((t-start)/0.5))
