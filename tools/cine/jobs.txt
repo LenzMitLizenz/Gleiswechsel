@@ -4,3 +4,5 @@ c3_tuesday regen 10 c3.txt moll
 c4_wachsen see 9 c4.txt dur
 c5_comfort gleis 9 c5.txt moll
 c6_einsteigen zug 9 c6.txt dur
+c7_signal zug 9 c7.txt dur
+c8_gleise see 10 c8.txt moll
