@@ -1,5 +1,5 @@
 """Originale Lo-fi-Piano-Spur, lokal synthetisiert (lizenzfrei, keine Samples).
-Aufruf: python3 music.py <dauer_s> <out.wav> [morgen_zeit_s]
+Aufruf: python3 music.py <dauer_s> <out.wav> [wendepunkt_s|0] [moll|dur|hell]
 """
 import sys, numpy as np
 from scipy.signal import butter, lfilter
@@ -7,7 +7,7 @@ from scipy.io import wavfile
 
 SR = 44100
 dur = float(sys.argv[1]); out = sys.argv[2]
-hit = float(sys.argv[3]) if len(sys.argv) > 3 else None
+hit = float(sys.argv[3]) if len(sys.argv) > 3 and float(sys.argv[3]) > 0 else None
 rng = np.random.default_rng(7)
 N = int(SR * (dur + 0.5))
 mix = np.zeros((N, 2))
@@ -33,10 +33,14 @@ def place(sig, at, pan=0.0):
     mix[i:j, 0] += sig[: j - i] * l
     mix[i:j, 1] += sig[: j - i] * r
 
-bpm = 70; beat = 60 / bpm
+mode = sys.argv[4] if len(sys.argv) > 4 else 'moll'
+bpm = {'moll': 70, 'dur': 84, 'hell': 96}[mode]; beat = 60 / bpm
 # Am9, Fmaj7, Cmaj7, Em7 (bittersüss)
 chords = [[45, 57, 60, 64, 67, 71], [41, 53, 57, 60, 64], [36, 48, 55, 59, 64], [40, 52, 55, 59, 62]]
 melody = [76, 74, 72, 71, 72, 69, 67, 69]
+if mode in ('dur', 'hell'):
+    chords = [[48, 60, 64, 67, 71, 74], [43, 55, 59, 62, 67], [45, 57, 60, 64, 67], [41, 53, 57, 60, 64, 69]]
+    melody = [79, 76, 74, 72, 74, 76, 79, 81]
 
 t = 0.0; ci = 0
 while t < dur - 0.3:
