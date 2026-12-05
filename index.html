@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gleiswechsel Fahrkarte</title>
+<meta name="description" content="Weniger Bewerbungen. Bessere. Am 1. Januar fährt der erste Zug. Hol dir jetzt deine Fahrkarte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: ein ruhiges, bestimmtes Plakat für einen Neustart, triggernd im Text, nicht im Ton
+   IDEA eine Abfahrtstafel am Bahnhof: Gleis 1, Abfahrt 1. Januar, Ziel neuer Job
+   PICTURE die Tafel mit Countdown und Fahrplan, darunter ein Gleis, das sich an der Weiche grün abzweigt
+   COLOUR Marke: Nachtblau #10243E, Signalgrün #4ADE80, Schienengrau #C9D3DF, Signalrot #F25555 nur für Rot-Signale
+   TYPE Barlow Condensed für Tafel und Titel, Inter für Text
+   LAYOUT Titel oben, Tafel volle Breite darunter, dann Rot/Grün, Ablauf, Ehrlich-Prinzip, FAQ, Fusszeile; Handy: alles einspaltig */
+:root{color-scheme:light dark;--bg:light-dark(#F4F6F9,#0A1626);--ink:light-dark(#10243E,#E8EEF5);--soft:light-dark(#4A5D75,#A9B6C6);--line:light-dark(#D5DCE5,#22364F);--card:light-dark(#FFFFFF,#10243E);--navy:#10243E;--green:#4ADE80;--green-ink:light-dark(#137A3E,#4ADE80);--red:#F25555;--rail:#C9D3DF}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(36px,6vw,80px)}
+header{background:var(--navy);color:#E8EEF5}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.01em}
+.brand svg{width:34px;height:34px;flex:none}
+.ig{font-size:14px;color:#A9B6C6;text-decoration:none;white-space:nowrap}
+.ig:hover{color:var(--green)}
+.hero{background:var(--navy);color:#E8EEF5;padding-bottom:0}
+h1{font:700 clamp(40px,7vw,76px)/1.02 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0 0 16px;max-width:14ch;text-wrap:balance}
+.lead{font-size:clamp(17px,2vw,20px);color:#C9D3DF;max-width:46ch;margin:0 0 24px}
+.cta{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--green);color:#0A1626;font-weight:700;font-size:17px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.cta:hover{transform:translateY(-1px)}
+.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.note{display:block;margin-top:12px;font-size:14px;color:#A9B6C6}
+.board{margin-top:clamp(32px,5vw,56px);background:#0A1626;border:1px solid #22364F;border-radius:14px 14px 0 0;overflow:hidden;font-family:"Barlow Condensed",sans-serif}
+.bhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;padding:18px clamp(16px,3vw,28px);border-bottom:1px solid #22364F}
+.bhead b{font-weight:700;font-size:18px;color:#A9B6C6}
+.clock{display:flex;gap:clamp(10px,2vw,22px);color:#fff}
+.clock div{text-align:center}
+.clock span{display:block;font:700 clamp(34px,6vw,58px)/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;color:var(--green)}
+.clock small{font:500 14px/1.2 Inter,sans-serif;color:#A9B6C6}
+.rows{width:100%;border-collapse:collapse;color:#E8EEF5;font-size:clamp(17px,2.2vw,22px)}
+.rows th{font:500 13px/1 Inter,sans-serif;color:#7F90A6;text-align:left;padding:12px clamp(10px,2vw,28px) 8px}
+.rows td{padding:12px clamp(10px,2vw,28px);border-top:1px solid #172A42;white-space:nowrap}
+.rows td.to{white-space:normal}
+.rows tr.now td{color:#fff;background:rgba(74,222,128,.08)}
+.st{color:var(--green)}
+.st.r{color:var(--red)}
+.tracks{display:block;width:100%;height:clamp(90px,12vw,150px);background:#0A1626}
+.signals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.sig{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.sig h2{display:flex;align-items:center;gap:10px;font:700 28px/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.lamp{width:16px;height:16px;border-radius:50%;flex:none}
+.sig ul{margin:0;padding:0;list-style:none}
+.sig li{padding:10px 0;border-top:1px solid var(--line)}
+.sig li:first-child{border-top:0}
+h2.sec{font:700 clamp(30px,4vw,44px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 8px;text-wrap:balance}
+.sub{color:var(--soft);margin:0 0 28px;max-width:60ch}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{border-top:4px solid var(--green);padding-top:16px}
+.step .when{font:700 20px/1 "Barlow Condensed",sans-serif;color:var(--green-ink)}
+.step h3{font-size:19px;margin:8px 0 6px}
+.step p{margin:0;color:var(--soft)}
+.honest{background:var(--navy);color:#E8EEF5}
+.honest .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.honest h2.sec{color:#fff}
+.honest .sub{color:#C9D3DF}
+.rules{display:grid;gap:12px}
+.rule{display:flex;gap:14px;align-items:flex-start;background:#0A1626;border:1px solid #22364F;border-radius:12px;padding:16px}
+.rule svg{flex:none;width:24px;height:24px;margin-top:2px}
+.rule b{display:block;color:#fff}
+.rule span{color:#A9B6C6;font-size:15px}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--green-ink);font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:10px 0 0;color:var(--soft);max-width:70ch}
+.final{text-align:left;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,4vw,36px)}
+.final h2{margin:0}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+footer h4{color:var(--ink);margin:0 0 6px;font-size:15px}
+footer p{margin:0 0 8px}
+.hidden{display:none}
+@media(max-width:760px){.signals,.steps,.honest .grid,footer .cols{grid-template-columns:minmax(0,1fr)}.bhead{grid-template-columns:minmax(0,1fr)}.rows .hide{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}#train{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 1080 1080" aria-hidden="true"><rect width="1080" height="1080" rx="540" fill="#0A1626"/><g stroke="#C9D3DF" stroke-width="40" opacity=".55" stroke-linecap="round"><line x1="480" y1="1000" x2="480" y2="80"/><line x1="600" y1="1000" x2="600" y2="80"/></g><g stroke="#4ADE80" stroke-width="44" fill="none" stroke-linecap="round"><path d="M480 1000 L480 760 C480 600 620 480 760 380 L960 240"/><path d="M600 1000 L600 800 C600 680 700 600 820 520 L1000 400"/></g></svg>
+      Gleiswechsel
+    </a>
+    <a class="ig" id="igLink" href="https://www.instagram.com/gleis.wechsel/">@gleis.wechsel</a>
+  </div>
+</header>
+
+<section class="hero band">
+  <div class="wrap">
+    <h1>Nicht zu lange auf dem falschen Gleis.</h1>
+    <p class="lead">Weniger Bewerbungen. Bessere. Am 1. Januar fährt der erste Zug: ein System, mit dem du gezielt wechselst, statt abends weiter zu scrollen.</p>
+    <a class="cta" id="cta1" href="#">Fahrkarte holen</a>
+    <span class="note">Kostenlos und unverbindlich. Du erfährst als Erstes vom Start, die ersten 10 bekommen einen Gründungsplatz.</span>
+
+    <div class="board" aria-label="Abfahrtstafel">
+      <div class="bhead">
+        <b>Abfahrt Gleis 1 in</b>
+        <div class="clock" aria-live="off">
+          <div><span id="d">00</span><small>Tage</small></div>
+          <div><span id="h">00</span><small>Std.</small></div>
+          <div><span id="m">00</span><small>Min.</small></div>
+        </div>
+      </div>
+      <table class="rows">
+        <thead><tr><th>Datum</th><th class="hide">Zug</th><th>Ziel</th><th class="hide">Status</th></tr></thead>
+        <tbody id="plan"></tbody>
+      </table>
+      <svg class="tracks" id="tracks" aria-hidden="true"></svg>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="sec">Welches Signal steht bei dir?</h2>
+    <p class="sub">Ab 6. Dezember jeden Tag eines auf Instagram. Vielleicht erkennst du dich wieder.</p>
+    <div class="signals">
+      <div class="sig">
+        <h2><span class="lamp" style="background:var(--red)"></span>Rotes Signal</h2>
+        <ul id="red"></ul>
+      </div>
+      <div class="sig">
+        <h2><span class="lamp" style="background:var(--green)"></span>Grünes Signal</h2>
+        <ul id="green"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="sec">So läuft die Fahrt</h2>
+    <p class="sub">Kein Massenversand, keine erfundenen Erfolge. Ein klarer Fahrplan in kleinen Schritten, auch nach einem langen Arbeitstag.</p>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="honest band">
+  <div class="wrap grid">
+    <div>
+      <h2 class="sec">Ehrlich bewerben, mit KI im Hintergrund.</h2>
+      <p class="sub">Recruiter erkennen austauschbare KI-Texte. Gleiswechsel arbeitet umgekehrt: Es kennt deine echten Stationen und Erfolge und baut daraus Unterlagen, die nach dir klingen.</p>
+    </div>
+    <div class="rules" id="rules"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="sec">Fragen zur Fahrkarte</h2>
+    <div id="faq" style="margin-top:20px"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="final">
+      <h2 class="sec">Der Zug fährt am 1. Januar.</h2>
+      <a class="cta" id="cta2" href="#">Fahrkarte holen</a>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap cols">
+    <div id="impressum">
+      <h4>Impressum</h4>
+      <p id="imp"></p>
+    </div>
+    <div id="datenschutz">
+      <h4>Datenschutz</h4>
+      <p id="ds"></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+/* Vor dem Livegang ausfüllen */
+const CONFIG={
+  formUrl:"",            /* Link zum Tally-Formular, z. B. https://tally.so/r/abc123 */
+  name:"Thilo Lenz",
+  adresse:"",            /* Strasse, PLZ Ort */
+  mail:"",               /* Kontaktadresse von Gleiswechsel */
+  instagram:"https://www.instagram.com/gleis.wechsel/"
+};
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const plan=[
+  ["06.12.","Signal 1","Adventskalender auf Instagram","läuft","now"],
+  ["24.12.","Pause","Schöne Weihnachten","planmässig",""],
+  ["27.12.","Zwischen den Jahren","Bilanz und Vorsatz","planmässig",""],
+  ["01.01.","Gleiswechsel","Dein nächster Job","Abfahrt","now"]
+];
+const red=["Das Sonntagabend-Gefühl","\"Kurze Frage\", 90 Minuten später","Bewerbung weg, drei Wochen Stille","Dein Vorsatz für 2027 heisst gleich wie der für 2026"];
+const green=["Ein Montag, auf den du dich freust","Ein Team mit Tempo","Eine Einladung statt einer Absage","Feierabend mit Energie"];
+const steps=[
+  ["Jetzt","Fahrkarte holen","Trag dich ein. Du bekommst am 1. Januar als Erstes Bescheid, was Gleiswechsel kostet und wie du einsteigst."],
+  ["1. Januar","Abfahrt","Start der Januar-Challenge: 4 Wochen, 4 Abende. Jeder Abend ist ein kleiner Schritt mit sichtbarem Ergebnis."],
+  ["Danach","Gezielt bewerben","Dein System steht. Du prüfst, welche Stellen wirklich passen, und schickst wenige, starke Bewerbungen."]
+];
+const rules=[
+  ["Nichts erfunden","Jede Aussage im Lebenslauf stammt von dir und ist belegt."],
+  ["Erst prüfen, dann bewerben","Ein Fit-Check zeigt, ob eine Stelle wirklich passt, bevor du Zeit investierst."],
+  ["Du entscheidest","Du gibst frei und versendest selbst. Nichts geht ohne dich raus."]
+];
+const faq=[
+  ["Was kostet die Fahrkarte?","Nichts. Mit der Fahrkarte stehst du auf der Liste und erfährst am 1. Januar zuerst, was das Angebot kostet. Du entscheidest dann frei."],
+  ["Was ist ein Gründungsplatz?","Die ersten 10 auf der Liste bekommen einen Gründungsplatz: Wir richten dein System gemeinsam in einem Video-Call ein. Preis und Bedingungen stehen am 1. Januar fest."],
+  ["Brauche ich technisches Wissen?","Nein. Du brauchst einen Laptop und die Bereitschaft, ein paar Abende in deine Unterlagen zu investieren."],
+  ["Schreibt die KI meine Bewerbungen?","Sie hilft beim Formulieren, aber nur mit deinen echten Fakten. Du prüfst und versendest jede Bewerbung selbst."],
+  ["Was passiert mit meinen Daten?","Für die Fahrkarte brauchen wir nur Vorname und E-Mail. Wir nutzen sie ausschliesslich, um dich über den Start zu informieren. Abmelden kannst du dich jederzeit."]
+];
+
+document.getElementById("plan").innerHTML=plan.map(r=>`<tr class="${r[4]}"><td>${esc(r[0])}</td><td class="hide">${esc(r[1])}</td><td class="to">${esc(r[2])}</td><td class="hide"><span class="st">${esc(r[3])}</span></td></tr>`).join("");
+document.getElementById("red").innerHTML=red.map(t=>`<li>${esc(t)}</li>`).join("");
+document.getElementById("green").innerHTML=green.map(t=>`<li>${esc(t)}</li>`).join("");
+document.getElementById("steps").innerHTML=steps.map(s=>`<div class="step"><div class="when">${esc(s[0])}</div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p></div>`).join("");
+const tick='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#4ADE80"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#0A1626" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+document.getElementById("rules").innerHTML=rules.map(r=>`<div class="rule">${tick}<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div></div>`).join("");
+document.getElementById("faq").innerHTML=faq.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+
+const imp=[CONFIG.name,CONFIG.adresse,CONFIG.mail].filter(Boolean).map(esc).join("<br>");
+document.getElementById("imp").innerHTML="Gleiswechsel<br>"+imp;
+document.getElementById("ds").innerHTML=esc(`Verantwortlich ist ${CONFIG.name}${CONFIG.mail?" ("+CONFIG.mail+")":""}. Mit der Fahrkarte erfassen wir Vorname und E-Mail, nur um dich über den Start von Gleiswechsel zu informieren. Das Formular läuft über Tally (Tally BVBA, Belgien, EU). Wir geben deine Daten nicht weiter und löschen sie auf Anfrage. Du kannst dich jederzeit abmelden. Diese Seite setzt keine Tracking-Cookies.`);
+
+for(const id of ["cta1","cta2"]){
+  const a=document.getElementById(id);
+  if(CONFIG.formUrl){a.href=CONFIG.formUrl;a.target="_blank";a.rel="noopener"}
+  else{a.addEventListener("click",e=>{e.preventDefault();a.textContent="Formular folgt in Kürze"})}
+}
+
+const target=Date.UTC(2026,11,31,23,0,0);
+const pad=n=>String(n).padStart(2,"0");
+const upd=()=>{
+  const ms=Math.max(0,target-Date.now());
+  const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+  document.getElementById("d").textContent=pad(d);
+  document.getElementById("h").textContent=pad(h);
+  document.getElementById("m").textContent=pad(m);
+};
+upd();setInterval(upd,30000);
+
+const s=document.getElementById("tracks");
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;
+  const y1=H*0.72,y2=y1+H*0.16,gx=W*0.42;
+  let sl="";
+  for(let x=10;x<W;x+=28)sl+=`<rect x="${x}" y="${y1-8}" width="12" height="${y2-y1+16}" rx="2" fill="#1E3350"/>`;
+  const up=H*0.62;
+  const p1=`M0 ${y1} L${gx} ${y1} C${gx+W*0.14} ${y1} ${gx+W*0.2} ${y1-up} ${gx+W*0.36} ${y1-up} L${W} ${y1-up}`;
+  const p2=`M0 ${y2} L${gx+W*0.04} ${y2} C${gx+W*0.18} ${y2} ${gx+W*0.24} ${y2-up} ${gx+W*0.4} ${y2-up} L${W} ${y2-up}`;
+  s.innerHTML=`${sl}
+  <g stroke="#C9D3DF" stroke-width="5" opacity=".45"><line x1="0" y1="${y1}" x2="${W}" y2="${y1}"/><line x1="0" y1="${y2}" x2="${W}" y2="${y2}"/></g>
+  <g stroke="#4ADE80" stroke-width="6" fill="none" stroke-linecap="round"><path id="rail" d="${p1}"/><path d="${p2}"/></g>
+  <circle cx="${gx}" cy="${y1}" r="7" fill="#fff"/>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
