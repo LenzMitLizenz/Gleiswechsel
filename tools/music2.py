@@ -13,7 +13,7 @@ mode=sys.argv[4] if len(sys.argv)>4 else 'moll'
 style=sys.argv[5] if len(sys.argv)>5 else 'auto'
 seed=zlib.crc32(out.encode())
 rng=np.random.default_rng(seed)
-STY=['piano','pluck','marimba','synth','bells','lofi']
+STY=['piano','pluck','marimba','synth','bells','lofi','rhodes','kalimba','chip']
 if style=='auto': style=STY[seed%len(STY)]
 N=int(SR*(dur+1)); mix=np.zeros((N,2))
 def midi(m): return 440*2**((m-69)/12)
@@ -37,7 +37,17 @@ def pad(f,L,v,dec=1.6):
     t=np.arange(int(SR*L))/SR; s=sum(np.sin(2*np.pi*f*(1+d)*t+np.sin(2*np.pi*.3*t)) for d in (-.004,0,.005))/3
     a=np.minimum(1,t/0.6)*np.minimum(1,(L-t)/0.8).clip(0)
     return s*a*v*.6
-INST={'piano':piano,'lofi':piano,'pluck':pluck,'marimba':marimba,'bells':bells,'synth':pad}
+def rhodes(f,L,v,dec=1.6):
+    t=np.arange(int(SR*L))/SR; mod=np.sin(2*np.pi*f*t)*2.2*np.exp(-t*3)
+    s=np.sin(2*np.pi*f*t+mod)*np.exp(-t*1.1)*(1+.25*np.sin(2*np.pi*4.5*t))
+    return s*np.minimum(1,t/.004)*v*.9
+def kalimba(f,L,v,dec=1.6):
+    t=np.arange(int(SR*L))/SR; s=np.sin(2*np.pi*f*t)*np.exp(-t*2.5)+.3*np.sin(2*np.pi*f*5.4*t)*np.exp(-t*20)
+    return s*np.minimum(1,t/.001)*v*1.1
+def chip(f,L,v,dec=1.6):
+    t=np.arange(int(SR*min(L,.5)))/SR; s=np.sign(np.sin(2*np.pi*f*t))*.5
+    return s*np.exp(-t*4)*v*.45
+INST={'rhodes':rhodes,'kalimba':kalimba,'chip':chip,'piano':piano,'lofi':piano,'pluck':pluck,'marimba':marimba,'bells':bells,'synth':pad}
 inst=INST[style]
 def place(sig,at,pan=0.):
     i=max(0,int(at*SR)); j=min(N,i+len(sig))
@@ -62,8 +72,8 @@ while t<dur-0.3:
         if style in('synth',): place(inst(midi(m),max(L,1.2),.18),t,(m-60)/30)
         elif style=='pluck': place(inst(midi(m),2.5,.22),t+k*0.04,(m-60)/30)
         else: place(inst(midi(m),L,.2 if m>50 else .28,.3 if stop else 1.6),t+k*.015,(m-60)/30)
-    if style in ('synth','marimba','bells') and not stop:
-        lead={'synth':marimba,'marimba':marimba,'bells':bells}[style]
+    if style in ('synth','marimba','bells','kalimba','chip') and not stop:
+        lead={'synth':marimba,'marimba':marimba,'bells':bells,'kalimba':kalimba,'chip':chip}[style]
         for b in range(4): place(lead(midi(ch[b%len(ch)]+12),1.0,.12),t+b*beat*0.5,.3)
     elif not stop:
         for b in range(2):
@@ -72,7 +82,7 @@ while t<dur-0.3:
     t+=bar; ci+=1
     if hit is not None and t>hit: t=hit
 end=hit if hit else dur
-if style in('lofi','synth','pluck') or mode=='hell':
+if style in('lofi','synth','pluck','rhodes','chip') or mode=='hell':
     tb=0.
     while tb<end-0.1:
         tt=np.arange(int(SR*.35))/SR
@@ -83,7 +93,7 @@ if style in('lofi','synth','pluck') or mode=='hell':
         tb+=beat
 if style in ('lofi','piano'):
     mix+=rng.normal(0,.004,(N,2))+(rng.random((N,2))<.00015)*rng.normal(0,.25,(N,2))
-cut={'piano':3800,'lofi':3500,'pluck':6000,'marimba':7000,'bells':8000,'synth':5000}[style]
+cut={'rhodes':4500,'kalimba':7000,'chip':6000,'piano':3800,'lofi':3500,'pluck':6000,'marimba':7000,'bells':8000,'synth':5000}[style]
 b,a=butter(2,cut/(SR/2),'low'); mix=lfilter(b,a,mix,axis=0)[:int(SR*dur)]
 f=int(SR*1.2); mix[-f:]*=np.linspace(1,0,f)[:,None]; mix[:int(SR*.3)]*=np.linspace(0,1,int(SR*.3))[:,None]
 mix/=np.max(np.abs(mix))+1e-9; mix*=.8
