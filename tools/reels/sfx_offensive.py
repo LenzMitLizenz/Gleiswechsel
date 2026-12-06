@@ -152,6 +152,26 @@ def cues(name):
     elif name == "t37_nurnoch":
         c = [(0.0, slap(.6), 1)] + [(n[0], slap(.6), 1) for n in m.NOTES[1:]]
         c += [(10.4, freeze(.5), 1), (10.45, kick(.7), 1), (12.0, mix.whoosh(.4, .3), 1), (12.6, mix.ping(1320), 1)]
+    elif name == "t38_einabend":
+        for k, (st, en, lines, bg, fg, sh) in enumerate(m.CUTS):
+            c += [(st, kick(.95), 1), (st, click(.35), 1)]
+            if sh: c.append((st, mix.boom(.5, .35), 1))
+        c += [(8.8, mix.riser(.6, .2), 1), (m.END, mix.boom(.7, .45), 1), (m.END + .5, pop(.5), 1),
+              (m.END + .9, chime([523, 659, 784, 1047], .08, .25), 1)]
+    elif name == "t39_meteorit":
+        c = [(0.0, rumble(m.STOP, .85), 1), (0.0, mix.whoosh(1.2, .35), 1), (0.0, kick(.7), 1),
+             (1.1, pop(.4), 1), (m.STOP, freeze(.55), 1), (m.STOP + .05, stamp(.6), 1),
+             (m.BACK, rewind(1.0), 1), (m.GONE + .4, mix.whoosh(.4, .3), 1), (m.GONE + .55, kick(.6), 1),
+             (8.9, kick(.9), 1), (8.9, mix.boom(.6, .4), 1), (11.6, mix.whoosh(.4, .3), 1), (12.2, mix.ping(1320), 1)]
+    elif name == "t40_meeting":
+        c = [(0.0, mix.blip(880, .06, .2), 1), (0.0, ticks(m.TOAST, 2, 2000, .12), 1)]
+        for nm, ini, bg, av, ev, st in m.TILES:
+            if ev < 50:
+                c.append((ev, click(.45), 1))
+                c.append((ev, freeze(.45) if st == "eingefroren" else mix.ping(990, .25, .22), 1))
+        c += [(m.CHAT, pop(.5), 1), (m.CHAT + .05, mix.ping(1320, .3, .25), 1),
+              (m.TOAST, kick(.9), 1), (m.TOAST, chime([784, 659, 523], .1, .3), 1), (m.TOAST + .1, mix.boom(.6, .35), 1),
+              (m.END, mix.whoosh(.4, .3), 1), (m.END + .6, mix.ping(1320), 1)]
     return c, m.DUR
 
 
@@ -173,7 +193,7 @@ def build(name):
 
 
 ALL = ["t26_gameover", "t27_lieferung", "t28_weihnachtsfeier", "t29_feueralarm", "t30_jahresgespraech", "t31_kurz",
-       "t32_fallschirm", "t33_priorad", "t34_montag", "t35_lawine", "t36_gehtschon", "t37_nurnoch"]
+       "t32_fallschirm", "t33_priorad", "t34_montag", "t35_lawine", "t36_gehtschon", "t37_nurnoch", "t38_einabend", "t39_meteorit", "t40_meeting"]
 
 if __name__ == "__main__":
     sel = sys.argv[1:] or ALL
