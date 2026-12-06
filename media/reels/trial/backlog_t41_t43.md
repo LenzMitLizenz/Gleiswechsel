@@ -1,4 +1,4 @@
-# Buffer-Ideen t41 bis t43 (noch nicht in Buffer, Verbindung am 6.12. 17 Uhr nicht verfügbar)
+# Buffer-Ideen t41 bis t43 (am 6.12. 18:20 in Buffer nachgetragen)
 
 Neu ab diesem Lauf: Musik aus tools/beats.py ist im Video eingebaut (Feedback Thilo 6.12.), plus eigene Effekte.
 

@@ -1,4 +1,4 @@
-# Buffer-Ideen t38 bis t40 (noch nicht in Buffer, Verbindung am 6.12. 16 Uhr abgelehnt)
+# Buffer-Ideen t38 bis t40 (am 6.12. 18:20 in Buffer nachgetragen)
 
 Gemäss Entscheid 6.12. (Nachtrag 2): Datei mit eigener Effektspur, keine Musik. Musik beim Posten in Instagram wählen.
 
