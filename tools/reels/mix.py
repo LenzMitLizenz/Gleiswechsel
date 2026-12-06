@@ -48,3 +48,19 @@ def finish(name, dur, style, drop, sfx, outdir, music_gain=.75):
                     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5",
                     "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", f"{outdir}/{name}.mp4"], check=True)
     for f in (f"{name}_musik.wav", f"{name}_mix.wav", f"{name}_stumm.mp4"): os.remove(f)
+
+
+def finish_both(name, dur, style, drop, sfx, outdir, music_gain=.75):
+    """Wie finish, erzeugt zusätzlich outdir/name_sfx.mp4 (nur Effekte, ohne Musik) für das Posten mit Instagram-Musik."""
+    m = np.zeros((int(SR * dur), 2))
+    for at, s, g in sfx:
+        i = int(at * SR); j = min(len(m), i + len(s))
+        if j > i: m[i:j] += (s[:j - i] * g)[:, None]
+    m = np.tanh(m * 1.1); m /= np.abs(m).max() + 1e-9; m *= .7
+    wavfile.write(f"{name}_fx.wav", SR, (m * 32767).astype(np.int16))
+    os.makedirs(outdir, exist_ok=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{name}_stumm.mp4", "-i", f"{name}_fx.wav",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+                    "-shortest", f"{outdir}/{name}_sfx.mp4"], check=True)
+    os.remove(f"{name}_fx.wav")
+    finish(name, dur, style, drop, sfx, outdir, music_gain)
