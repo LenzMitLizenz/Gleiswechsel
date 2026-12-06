@@ -7,3 +7,4 @@ c6_einsteigen zug 9 c6.txt dur
 c7_signal zug 9 c7.txt dur
 c8_gleise see 10 c8.txt moll
 c9_mut regen 10 c9.txt dur
+c10_fahrplan gleis 10 c10.txt dur
