@@ -24,8 +24,30 @@ Bildtext-Entwurf:
 >
 > #jobwechsel #karriere #stärkenfinden #sonntagabend #schweizjobs
 
+### S0-02 Der Sonntagabend-Test (Reel, 12 s, ohne Stimme) · produziert 7.12.2026
+- Dateien: `media/schritt0/s0_02_sonntagstest/s0_02_sonntagstest.mp4` (trap-Beat plus Effekte) und `_sfx.mp4` (nur Effekte, für Instagram-Musik). Skript `tools/schritt0/s0_02_sonntagstest.py`
+- Übung: Sonntag 19 Uhr kurz hinspüren, woran du denkst. A eine Person = Umfeld, B die Arbeit selbst = Aufgabe, C nichts Konkretes, nur «immer das Gleiche» = Komfortzone. Schluss: «Erst wissen, was es ist. Dann entscheiden.»
+- Look: Dämmerungsverlauf Violett zu Orange, Creme-Karten A/B/C, Anton + Inter Display (neu, nicht wie t12 Sperrbildschirm oder t66 Haftnotiz). Hook-Typ: Uhrzeit-Wiedererkennung «SONNTAG, 19:00».
+- Warum lokal: HyperFrames-Kontingent Dezember aufgebraucht; compose ist ausserdem aus dieser Umgebung (Claude Code) gesperrt.
+- Trend-Prinzip: «Sunday Scaries vs. Burnout: Pause oder neuer Job?» (verbreitetes Unterscheidungs-Format), übertragen auf drei Ursachen statt Ja/Nein.
+- Empfohlener Zeitpunkt: So 13.12.2026, 19:00 ist durch S0-01 (18:30) belegt, daher **So 20.12.2026, 19:00** (die Uhrzeit im Reel passt genau). Alternative: So 13.12., 19:30, dann S0-01 auf Sa verschieben.
+
+Bildtext-Entwurf:
+> Sonntag, 19 Uhr. Woran denkst du gerade? 🕖
+>
+> Das ungute Gefühl am Sonntagabend ist nicht immer das gleiche. Denkst du an eine Person, ist es das Umfeld. Denkst du an die Arbeit selbst, ist es die Aufgabe. Und denkst du an nichts Konkretes, nur «immer das Gleiche», ist es vielleicht die Komfortzone. Jedes davon braucht eine andere Entscheidung.
+>
+> Fühlt sich jeder Tag so an, nicht nur der Sonntag? Dann sprich mit einer Fachperson, das ist kein Fall für ein Reel.
+>
+> Schick das jemandem für seinen nächsten Sonntagabend.
+>
+> Und du: A, B oder C?
+>
+> Wenn du entschieden hast, hilft dir Gleiswechsel bei der Bewerbung. Kommentiere FAHRKARTE.
+>
+> #sonntagabend #jobwechsel #komfortzone #karriere #schweizjobs
+
 ## Ideen-Pool (noch nicht produziert)
-- Sonntagabend-Test: Was fühlst du am Sonntag um 19 Uhr? 3 Varianten unterscheiden (Reel, Hook-Frage).
 - «Würdest du deinen Job heute nochmals nehmen?» (Reel mit Stimme, Prompt liegt bereit, sobald HeyGen-Kontingent am 1.1. zurück ist).
 - Spaziergang mit 3 Fragen (Karussell zum Speichern).
 - Komfortzone: Warum sich der richtige Schritt trotzdem falsch anfühlt.
