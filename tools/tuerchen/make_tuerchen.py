@@ -1,7 +1,7 @@
 """Türchen-Karussell (1080x1350, 5 Folien) im Stil von Türchen 1 bis 7.
 Aufruf: python3 tools/tuerchen/make_tuerchen.py <spec.json>
 Spec: {"nr":8,"farbe":"gruen"|"rot","ordner":"T08_13-12","folien":[{"zeilen":["...","*gelb/gruen"],"sub":["..."]},...]}
-Zeilen mit * am Anfang werden in Akzentfarbe gesetzt. Hintergrund/Gleis werden aus Türchen 6 (grün) bzw. 7 (rot) übernommen."""
+Zeilen mit * am Anfang werden grün, mit ! rot gesetzt. Hintergrund/Gleis werden aus Türchen 6 (grün) bzw. 7 (rot) übernommen."""
 import json, sys, os
 from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -34,8 +34,8 @@ for i, fo in enumerate(spec["folien"], 1):
     size = fo.get("size", 100); fh = f("InterDisplay-Bold.otf", size); lh = int(size * 1.08)
     y = 330 + int(size * 0.75)
     for z in fo["zeilen"]:
-        col = GREEN if z.startswith("*") else WHITE
-        z = z.lstrip("*")
+        col = GREEN if z.startswith("*") else (RED if z.startswith("!") else WHITE)
+        z = z.lstrip("*!")
         w = tracked(d, (92, y), z, fh, col, -size * 0.035)
         assert w <= 900, (i, z, w)
         y += lh
