@@ -9,3 +9,4 @@ c8_gleise see 10 c8.txt moll
 c9_mut regen 10 c9.txt dur
 c10_fahrplan gleis 10 c10.txt dur
 c11_weitergehen see 10 c11.txt moll
+c12_hierbleiben zug 10 c12.txt moll
