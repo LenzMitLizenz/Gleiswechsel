@@ -1,0 +1,67 @@
+{
+ "nr": 12,
+ "farbe": "gruen",
+ "ordner": "T12_17-12",
+ "folien": [
+  {
+   "size": 92,
+   "zeilen": [
+    "Lohnband",
+    "im Inserat?",
+    "*Dann meinen sie",
+    "*es ernst mit dir."
+   ],
+   "sub": [
+    "In der Schweiz noch selten.",
+    "Gerade deshalb ein Signal."
+   ]
+  },
+  {
+   "size": 84,
+   "zeilen": [
+    "Woran du es merkst:",
+    "Du verhandelst nicht",
+    "ins Blaue hinein."
+   ],
+   "sub": [
+    "Und niemand sagt «das klären wir später»."
+   ]
+  },
+  {
+   "size": 80,
+   "zeilen": [
+    "Steht nichts drin?",
+    "*Frag im ersten",
+    "*Gespräch nach",
+    "*dem Lohnband."
+   ],
+   "sub": [
+    "Ruhig und direkt. Das ist eine normale Frage."
+   ]
+  },
+  {
+   "size": 80,
+   "zeilen": [
+    "Wer da ausweicht,",
+    "zeigt dir früh,",
+    "wie offen das",
+    "Team mit dir redet."
+   ],
+   "sub": [
+    "Besser jetzt als nach der Probezeit."
+   ]
+  },
+  {
+   "size": 96,
+   "zeilen": [
+    "Schon mal im",
+    "Gespräch nach",
+    "dem Lohn gefragt?"
+   ],
+   "sub": [
+    "Ja oder Nein in die Kommentare.",
+    "Fahrkarte im Profil."
+   ]
+  }
+ ]
+}
