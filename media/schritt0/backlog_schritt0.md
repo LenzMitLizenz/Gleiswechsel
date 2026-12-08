@@ -69,8 +69,31 @@ Bildtext-Entwurf:
 >
 > #jobwechsel #stärkenfinden #komfortzone #karriere #schweizjobs
 
+### S0-04 Deine Stärke machst du gratis (Reel, 11.5 s, ohne Stimme) · produziert 8.12.2026
+- Dateien: `media/schritt0/s0_04_gratis/s0_04_gratis.mp4` (house-Beat plus Effekte) und `_sfx.mp4` (nur Effekte, für Instagram-Musik). Skript `tools/schritt0/s0_04_gratis.py`
+- Übung: 3 Dinge aufschreiben, um die dich andere immer wieder bitten (Stärken über Fremdbild). Dann zählen: Wie viele Stunden hast du letzte Woche genau das gemacht? Fast nie heisst: «Kein Fleissproblem. Ein Einsatzproblem.» (Unterscheidung ohne Schuld). 3 h von 42 h ist als Beispielwert gekennzeichnet.
+- Look: Signalgelb mit schwarzer Tinte, Sprechblasen, rote Strichliste, Wochenbalken (neu, nicht wie S0-01 Waldgrün, S0-02 Dämmerung, S0-03 Nachtblau). Hook-Typ: steile These «DEINE GRÖSSTE STÄRKE MACHST DU GRATIS.» (nicht Frage wie S0-02, nicht Erlaubnis wie S0-03).
+- Bewusst nicht die Idee «Ich bin nicht faul, ich bin falsch eingesetzt» aus dem Pool: zu nah an t9 «Du bist nicht faul».
+- Warum lokal ohne Stimme: HyperFrames-Kontingent Dezember aufgebraucht (3 von 3), compose aus Claude Code gesperrt.
+- Trend-Prinzip: Stärken-Übung «Worum fragen dich andere um Hilfe?» (verbreitet in Karriere-Ratgebern, z. B. Inc., Ramsey, Gallup-Strengths-Coaching), übertragen auf eine Zählübung mit Stunden statt Persönlichkeitstest.
+- Qualitätscheck: Frames bei 0.5, 1.3, 3.9, 6.9, 8.6, 11.3 s angesehen; Umlaut-Kollision GRÖSSTE/STÄRKE und «Mo» unter dem roten Balken korrigiert. Ton: mean -14.5 dB, max -2.2 dB.
+- Empfohlener Zeitpunkt: **Fr 18.12.2026, 12:15** (Mittagspause, die Fragen der Kollegen sind frisch; kein Konflikt mit S0-01 So 13.12., S0-03 Mi 16.12., t75 Do 17.12., S0-02 So 20.12.).
+
+Bildtext-Entwurf:
+> Deine grösste Stärke machst du gratis. Weil sie dir leicht fällt. ✍️
+>
+> Schreib heute Abend 3 Dinge auf, um die dich andere immer wieder bitten. Dann zähl, wie viele Stunden du letzte Woche genau das gemacht hast. Fast keine? Dann ist das kein Fleissproblem, sondern ein Einsatzproblem. Das heisst nicht automatisch kündigen. Aber es heisst: Du weisst jetzt, wonach du suchst.
+>
+> Schick das der Person, die dich immer um Hilfe fragt.
+>
+> Was steht bei dir auf Platz 1 der Liste?
+>
+> Wenn du entschieden hast, hilft dir Gleiswechsel bei der Bewerbung. Kommentiere FAHRKARTE.
+>
+> #stärkenfinden #jobwechsel #karriere #komfortzone #schweizjobs
+
 ## Ideen-Pool (noch nicht produziert)
 - «Würdest du deinen Job heute nochmals nehmen?» (Reel mit Stimme, Prompt liegt bereit, sobald HeyGen-Kontingent am 1.1. zurück ist).
 - Komfortzone: Warum sich der richtige Schritt trotzdem falsch anfühlt.
-- «Ich bin nicht faul, ich bin falsch eingesetzt»: Stärke im falschen Job erkennen (Reel, Vorher/Nachher).
+- «Ich bin nicht faul, ich bin falsch eingesetzt»: zurückgestellt, zu nah an t9 und teilweise durch S0-04 abgedeckt.
 - Kündigen ist kein Plan: Die 3 Dinge, die vor der Kündigung geklärt sein sollten (Karussell).
