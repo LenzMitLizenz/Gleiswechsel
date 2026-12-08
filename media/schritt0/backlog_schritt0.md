@@ -47,7 +47,30 @@ Bildtext-Entwurf:
 >
 > #sonntagabend #jobwechsel #komfortzone #karriere #schweizjobs
 
+### S0-03 Der 3-Fragen-Spaziergang (Karussell, 7 Slides) · produziert 8.12.2026
+- Dateien: `media/schritt0/s0_03_spaziergang/spaziergang_1.png` bis `_7.png`, Skript `tools/schritt0/s0_03_spaziergang.py`
+- Übung: 30 Minuten allein, ohne Kopfhörer, 10 Minuten pro Frage. F1 «Wann habe ich mich in den letzten 4 Wochen bei der Arbeit lebendig gefühlt?» (Stärken), F2 «Was genau will ich nicht mehr?» mit A Aufgabe / B Umfeld / C eigentlich nichts, Wechseln ist nur unbequem (Unterscheidung), F3 «Ich bin in einem Jahr noch genau hier. Ist das okay?» (Entscheidung, erste Körperreaktion). Zu Hause pro Frage 1 Satz, Lesehilfe ohne Schuld, Hinweis auf Fachperson.
+- Look: Nachtblau mit Laternenschein oben rechts, Laternengelb als Akzent, gepunkteter Weg unten mit wanderndem Licht als Fortschritt (neu, nicht wie S0-01 Waldgrün oder S0-02 Dämmerung).
+- Teilen-Hebel neu: «Schick das der Person, mit der du sonst spazieren gehst. Ihr geht trotzdem allein. Danach redet ihr.» (bewusst nicht der 2-Jahre-Satz aus S0-01).
+- Warum lokal ohne Stimme: HyperFrames-Kontingent Dezember aufgebraucht, compose aus Claude Code gesperrt. Karussell, weil die Übung zum Speichern gedacht ist.
+- Trend-Prinzip: «5 simple questions to ask yourself if you're feeling stuck» (NPR, viel geteilt) und Journaling-Prompts zu «Should I quit?», übertragen auf einen Spaziergang mit Zeitfenstern statt Schreibblatt.
+- Empfohlener Zeitpunkt: **Mi 16.12.2026, 17:30** (Feierabend, der Spaziergang ist am gleichen Abend machbar; Wochenmitte, weg von den beiden Sonntagsstücken).
+
+Bildtext-Entwurf:
+> Du musst heute nichts entscheiden. Nur 30 Minuten gehen. 🚶
+>
+> Drei Fragen, zehn Minuten pro Frage, ohne Kopfhörer. Wann hast du dich zuletzt bei der Arbeit lebendig gefühlt? Was genau willst du nicht mehr: die Aufgabe, die Leute, oder ist Wechseln einfach unbequem? Und: Ist es okay, in einem Jahr noch genau hier zu sein? Zu Hause schreibst du pro Frage einen Satz auf.
+>
+> Speichern für heute Abend. Und schick es der Person, mit der du sonst spazieren gehst.
+>
+> Welche der drei Fragen ist für dich die schwierigste?
+>
+> Wenn du entschieden hast, hilft dir Gleiswechsel bei der Bewerbung. Kommentiere FAHRKARTE.
+>
+> #jobwechsel #stärkenfinden #komfortzone #karriere #schweizjobs
+
 ## Ideen-Pool (noch nicht produziert)
 - «Würdest du deinen Job heute nochmals nehmen?» (Reel mit Stimme, Prompt liegt bereit, sobald HeyGen-Kontingent am 1.1. zurück ist).
-- Spaziergang mit 3 Fragen (Karussell zum Speichern).
 - Komfortzone: Warum sich der richtige Schritt trotzdem falsch anfühlt.
+- «Ich bin nicht faul, ich bin falsch eingesetzt»: Stärke im falschen Job erkennen (Reel, Vorher/Nachher).
+- Kündigen ist kein Plan: Die 3 Dinge, die vor der Kündigung geklärt sein sollten (Karussell).
