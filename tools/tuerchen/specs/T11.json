@@ -1,0 +1,17 @@
+{
+ "nr": 11,
+ "farbe": "rot",
+ "ordner": "T11_16-12",
+ "folien": [
+  {"size": 92, "zeilen": ["«Wir sehen dein", "Potenzial.»", "!Zum dritten Mal", "!im MAG."],
+   "sub": ["Und bis zum nächsten MAG passiert: nichts."]},
+  {"size": 84, "zeilen": ["Woran du es merkst:", "kein Datum,", "kein Budget,", "keine neue Rolle."],
+   "sub": ["Nur «nächstes Jahr schauen wir»."]},
+  {"size": 80, "zeilen": ["Ein echter Plan klingt so:", "*«Bis Juni übernimmst", "*du das Projekt. Dann", "*reden wir über Lohn.»"],
+   "sub": ["Mit Datum. Und im Protokoll."]},
+  {"size": 80, "zeilen": ["Frag im nächsten MAG:", "«Was genau muss bis", "wann passieren?»", "!Keine Antwort ist", "!auch eine Antwort."],
+   "sub": []},
+  {"size": 96, "zeilen": ["Wie oft hast du", "den Satz schon", "gehört?"],
+   "sub": ["Nur die Zahl in die Kommentare.", "Fahrkarte im Profil."]}
+ ]
+}
