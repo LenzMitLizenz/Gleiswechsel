@@ -1,0 +1,17 @@
+{
+ "nr": 10,
+ "farbe": "gruen",
+ "ordner": "T10_15-12",
+ "folien": [
+  {"size": 92, "zeilen": ["Ferien eingeben", "im Januar.", "*Und sie dann auch", "*wirklich nehmen."],
+   "sub": ["Klingt banal. Ist es in vielen Teams nicht."]},
+  {"size": 82, "zeilen": ["Woran du es merkst:", "Deine Stellvertretung", "*ist echt eingearbeitet."],
+   "sub": ["Nicht «schau halt kurz ins Postfach»."]},
+  {"size": 80, "zeilen": ["Und wenn du zurück bist,", "fragt niemand zuerst,", "warum du weg warst."],
+   "sub": ["Sondern wie es war."]},
+  {"size": 76, "zeilen": ["Solche Teams gibt es.", "*Du findest sie, wenn du", "*im Gespräch danach fragst."],
+   "sub": ["Zum Beispiel: «Wer vertritt mich,", "wenn ich in den Ferien bin?»"]},
+  {"size": 96, "zeilen": ["Wie viele Ferientage", "hast du 2026 noch?"],
+   "sub": ["Nur die Zahl in die Kommentare.", "Fahrkarte im Profil."]}
+ ]
+}
