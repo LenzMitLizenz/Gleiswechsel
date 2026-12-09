@@ -1,0 +1,17 @@
+{
+ "nr": 13,
+ "farbe": "rot",
+ "ordner": "T13_18-12",
+ "folien": [
+  {"size": 88, "zeilen": ["«Überstunden sind", "mit dem Lohn", "abgegolten.»", "!Heisst oft: Deine", "!Abende sind gratis."],
+   "sub": ["Ein Satz aus vielen Arbeitsverträgen."]},
+  {"size": 84, "zeilen": ["Woran du es merkst:", "Wer um 17 Uhr geht,", "bekommt Blicke."],
+   "sub": ["Und niemand zählt mehr mit."]},
+  {"size": 80, "zeilen": ["Frag vor der", "Unterschrift:", "*«Wie viele Stunden", "*arbeitet das Team", "*wirklich pro Woche?»"],
+   "sub": ["Nicht laut Vertrag. In echt."]},
+  {"size": 80, "zeilen": ["Eine ehrliche Firma", "nennt dir eine Zahl.", "!Wer ausweicht,", "!nennt sie auch."],
+   "sub": ["Rechtliches im Zweifel: Fachstelle fragen."]},
+  {"size": 96, "zeilen": ["Wie viele Stunden", "waren es diese", "Woche wirklich?"],
+   "sub": ["Nur die Zahl in die Kommentare.", "Fahrkarte im Profil."]}
+ ]
+}
