@@ -115,6 +115,30 @@ Bildtext-Entwurf:
 >
 > #komfortzone #jobwechsel #entscheidung #karriere #schweizjobs
 
+### S0-06 Der 80-Test (Reel, 12 s, ohne Stimme) · produziert 9.12.2026
+- Dateien: `media/schritt0/s0_06_achtzig/s0_06_achtzig.mp4` (pop-Beat plus Effekte) und `_sfx.mp4` (nur Effekte, für Instagram-Musik). Skript `tools/schritt0/s0_06_achtzig.py`
+- Übung: Stell dir vor, du bist 80. Was ärgert dich mehr: A «versucht, nicht geklappt» oder B «nie versucht»? Dann heute Abend zwei Sätze vervollständigen: «Mit 80 bin ich froh, dass ich …» und «Mit 80 ärgere ich mich, dass ich …». Prüffrage: «Steht dein Job im zweiten Satz?» Deckt Thema «Du hast ein Leben» ab, ohne Durchhalteparole.
+- Look: Bordeaux mit Creme, Minze (froh) und Koralle (ärgern), Alterszähler 30 bis 80 als Hook in Sekunde 0 bis 0.9 (neu, nicht wie S0-01 bis S0-05). Musik pop (S0-02 trap, S0-04 house).
+- Teilen-Hebel neu: «Schick das jemandem, der seit Jahren ‹irgendwann› sagt.»
+- «Die meisten sagen B.» stützt sich auf die Reue-Forschung von Gilovich und Medvec (langfristig wird Nicht-Handeln öfter bereut als Handeln). Falls Thilo das zu absolut findet: im Skript auf «Langfristig meistens B.» ändern.
+- Warum lokal ohne Stimme: HyperFrames-Projekte vom 7. bis 9.12. alle mit Status «failed» (Kontingent Dezember aufgebraucht), daher kein neuer compose-Versuch.
+- Trend-Prinzip: «80-Year-Old Test» bzw. Regret Minimization Framework und «Deathbed Regret List» (Substack, Dan Pink), übertragen auf zwei Satzanfänge zum Ausfüllen statt Lebensbilanz.
+- Qualitätscheck: Frames bei 0.3, 1.3, 3.0, 4.6, 7.0, 8.9, 11.5 s angesehen, kein Überlauf, kein ß, keine Gedankenstriche. Ton: mean -13.6 dB, max -4.1 dB.
+- Empfohlener Zeitpunkt: **Mo 14.12.2026, 20:30** (Montagabend, die Übung ist «heute Abend» machbar; frei gegenüber S0-01 So 13.12., S0-03 Mi 16.12., t75 Do 17.12., S0-04 Fr 18.12., S0-05 Sa 19.12., S0-02 So 20.12.; Türchen-Slot vom Montag prüfen).
+
+Bildtext-Entwurf:
+> Stell dir vor, du bist 80. Was ärgert dich mehr? ⏳
+>
+> A: Ich habe es versucht, es hat nicht geklappt. B: Ich habe es nie versucht. Nimm dir heute Abend 5 Minuten und vervollständige zwei Sätze: «Mit 80 bin ich froh, dass ich …» und «Mit 80 ärgere ich mich, dass ich …». Wenn dein Job im zweiten Satz steht, weisst du, worüber du nachdenken musst. Wenn nicht, ist Bleiben vielleicht genau richtig.
+>
+> Schick das jemandem, der seit Jahren «irgendwann» sagt.
+>
+> A oder B?
+>
+> Wenn du entschieden hast, hilft dir Gleiswechsel bei der Bewerbung. Kommentiere FAHRKARTE.
+>
+> #jobwechsel #entscheidung #komfortzone #karriere #schweizjobs
+
 ## Ideen-Pool (noch nicht produziert)
 - «Würdest du deinen Job heute nochmals nehmen?» (Reel mit Stimme, Prompt liegt bereit, sobald HeyGen-Kontingent am 1.1. zurück ist).
 - «Ich bin nicht faul, ich bin falsch eingesetzt»: zurückgestellt, zu nah an t9 und teilweise durch S0-04 abgedeckt.
