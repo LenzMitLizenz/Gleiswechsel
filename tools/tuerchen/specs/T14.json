@@ -1,0 +1,17 @@
+{
+ "nr": 14,
+ "farbe": "gruen",
+ "ordner": "T14_19-12",
+ "folien": [
+  {"size": 90, "zeilen": ["3 Monate", "Kündigungsfrist?", "*Wer dich will,", "*wartet auf dich."],
+   "sub": ["Die Frist ist kein Grund, nicht zu suchen."]},
+  {"size": 82, "zeilen": ["Woran du es merkst:", "Im Gespräch fragt man", "*nach deinem Startdatum.", "Nicht, warum du", "nicht sofort kannst."],
+   "sub": ["Gute Teams planen mit deiner Frist."]},
+  {"size": 84, "zeilen": ["Rechne rückwärts:", "Kündigung bis", "Ende Januar.", "*Start am 1. Mai."],
+   "sub": ["Bei 3 Monaten auf Monatsende.", "Deine Frist steht im Vertrag."]},
+  {"size": 84, "zeilen": ["Heisst auch:", "Suchen darfst du", "*schon vorher.", "Abend für Abend,", "neben dem Job."],
+   "sub": ["Niemand muss davon wissen."]},
+  {"size": 96, "zeilen": ["Wie viele Monate", "Kündigungsfrist", "hast du?"],
+   "sub": ["Nur die Zahl in die Kommentare.", "Fahrkarte im Profil."]}
+ ]
+}
