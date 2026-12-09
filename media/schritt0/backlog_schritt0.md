@@ -92,8 +92,30 @@ Bildtext-Entwurf:
 >
 > #stärkenfinden #jobwechsel #karriere #komfortzone #schweizjobs
 
+### S0-05 Unbequem oder falsch? (Karussell, 7 Slides) · produziert 9.12.2026
+- Dateien: `media/schritt0/s0_05_unbequem/unbequem_1.png` bis `_7.png`, Skript `tools/schritt0/s0_05_unbequem.py`
+- Übung: 10 Minuten auf Papier, an den aufgeschobenen Schritt denken. F1 «Wenn es sicher klappen würde: Würde ich es tun?» (Ja = unbequem, Nein = vielleicht falsch). F2 «Was ist das Schlimmste, das realistisch passiert?» links, rechts «Was würde ich dann tun?» (lösbar = Angst, nicht tragbar = echtes Nein). F3 «Was kostet mich das Bleiben?» 3 Dinge, nicht in Franken; «Auch Bleiben ist eine Entscheidung». Auswertung: unbequem = kleinster Schritt in 48 h (eine Person fragen, wie sie gewechselt hat), falsch = kein Versagen. Hinweis auf Fachperson.
+- Look: Papier-Creme mit Rost und Petrol, Anton + Inter Display, Skala mit Zeiger als Fortschritt (neu, nicht wie S0-01 Waldgrün, S0-02 Dämmerung, S0-03 Nachtblau, S0-04 Signalgelb). Hook-Typ: Paradox-These «Der richtige Schritt fühlt sich oft falsch an.»
+- Teilen-Hebel neu: «Schick das jemandem, der seit Monaten ‹ja, aber› sagt.»
+- Warum lokal ohne Stimme: HyperFrames-Kontingent Dezember aufgebraucht, compose aus Claude Code gesperrt. Karussell nach Reel S0-04 (Abwechslung).
+- Trend-Prinzip: «Comfort trap: Bleiben ist nicht automatisch sicher» und Worst-Case-plus-Reparatur-Übung (Fear Setting), übertragen auf drei Fragen mit Auswertung.
+- Qualitätscheck: alle 7 Slides angesehen, Kartenabstand unten nachgebessert, kein ß, keine Gedankenstriche.
+- Empfohlener Zeitpunkt: **Sa 19.12.2026, 10:30** (Samstagmorgen, Zeit zum Nachdenken; Mo bis Fr ist mit Türchen, Experimentwoche und S0-03/S0-04 belegt).
+
+Bildtext-Entwurf:
+> Der richtige Schritt fühlt sich oft falsch an. 🧭
+>
+> Unbequem und falsch fühlen sich am Anfang gleich an. Drei Fragen helfen beim Unterscheiden: Würdest du es tun, wenn es sicher klappt? Was ist das Schlimmste, das realistisch passiert, und was würdest du dann tun? Und was kostet dich das Bleiben jeden Monat? Bleiben kann richtig sein. Aber auch Bleiben ist eine Entscheidung.
+>
+> Speichern für heute Abend. Und schick es jemandem, der seit Monaten «ja, aber» sagt.
+>
+> Was ist bei dir das Schlimmste, das realistisch passieren könnte?
+>
+> Wenn du entschieden hast, hilft dir Gleiswechsel bei der Bewerbung. Kommentiere FAHRKARTE.
+>
+> #komfortzone #jobwechsel #entscheidung #karriere #schweizjobs
+
 ## Ideen-Pool (noch nicht produziert)
 - «Würdest du deinen Job heute nochmals nehmen?» (Reel mit Stimme, Prompt liegt bereit, sobald HeyGen-Kontingent am 1.1. zurück ist).
-- Komfortzone: Warum sich der richtige Schritt trotzdem falsch anfühlt.
 - «Ich bin nicht faul, ich bin falsch eingesetzt»: zurückgestellt, zu nah an t9 und teilweise durch S0-04 abgedeckt.
 - Kündigen ist kein Plan: Die 3 Dinge, die vor der Kündigung geklärt sein sollten (Karussell).
