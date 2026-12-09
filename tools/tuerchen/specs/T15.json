@@ -1,0 +1,17 @@
+{
+ "nr": 15,
+ "farbe": "rot",
+ "ordner": "T15_20-12",
+ "folien": [
+  {"size": 88, "zeilen": ["«Ab Januar wieder", "4 Tage im Büro.»", "!Per Mail.", "!Ohne Gespräch."],
+   "sub": ["Kommt gerade in vielen Firmen an."]},
+  {"size": 84, "zeilen": ["Woran du es merkst:", "Die Regel ändert sich,", "die Begründung fehlt."],
+   "sub": ["Und Nachfragen gilt als illoyal."]},
+  {"size": 80, "zeilen": ["Frag im Gespräch:", "*«Wie wurde zuletzt", "*eine Regel fürs Team", "*geändert?»"],
+   "sub": ["Die Antwort zeigt, wie dort entschieden wird."]},
+  {"size": 80, "zeilen": ["Wer dich einbezieht,", "erklärt.", "!Wer dich nur", "!informiert, zeigt", "!es auch."],
+   "sub": ["Beides sagt viel über die Kultur."]},
+  {"size": 96, "zeilen": ["Wie viele Tage", "Homeoffice hast", "du noch?"],
+   "sub": ["Nur die Zahl in die Kommentare.", "Fahrkarte im Profil."]}
+ ]
+}
