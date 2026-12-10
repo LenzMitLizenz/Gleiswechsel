@@ -1,0 +1,17 @@
+{
+ "nr": 18,
+ "farbe": "gruen",
+ "ordner": "T18_23-12",
+ "folien": [
+  {"size": 92, "zeilen": ["Zwischenzeugnis", "verlangen?", "*Kein Verrat.", "*Dein Recht."],
+   "sub": ["In der Schweiz jederzeit möglich."]},
+  {"size": 80, "zeilen": ["Das Obligationen-", "recht sagt:", "*Du kannst jederzeit", "*ein Zeugnis", "*verlangen."],
+   "sub": ["Art. 330a OR. Auch mitten im Job."]},
+  {"size": 88, "zeilen": ["Heisst:", "Du sammelst Belege,", "*bevor du sie", "*brauchst."],
+   "sub": ["Nicht erst nach der Kündigung."]},
+  {"size": 84, "zeilen": ["Guter Anlass", "im Januar:", "*neues Jahr,", "*neuer Chef,", "*neue Rolle."],
+   "sub": ["Ein Satz reicht: «Ich hätte gern", "ein Zwischenzeugnis fürs 2026.»"]},
+  {"size": 96, "zeilen": ["Von wann ist", "dein letztes", "Zeugnis?"],
+   "sub": ["Nur das Jahr in die Kommentare.", "Fahrkarte im Profil."]}
+ ]
+}
