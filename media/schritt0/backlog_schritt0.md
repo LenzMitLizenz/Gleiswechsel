@@ -139,6 +139,29 @@ Bildtext-Entwurf:
 >
 > #jobwechsel #entscheidung #komfortzone #karriere #schweizjobs
 
+### S0-07 Dein Neid weiss mehr als dein Lebenslauf (Karussell, 7 Slides) · produziert 10.12.2026
+- Dateien: `media/schritt0/s0_07_neid/neid_1.png` bis `_7.png`, Skript `tools/schritt0/s0_07_neid.py`
+- Übung: 10 Minuten, Zettel. S1 drei Menschen aufschreiben, deren Arbeitsalltag dich kurz neidisch macht (Neid als Messgerät, nicht als Schuld). S2 pro Person ankreuzen: A Inhalt, B Freiheit, C Leute, D Lohn und Status. S3 Lesehilfe: meist A = Aufgabe, meist B/C = Umfeld (manchmal reicht ein anderes Team), meist D = Geld und Anerkennung (zuerst intern ansprechen, bevor du kündigst; deckt Bequemlichkeit/sicherer Lohn ohne Vorwurf ab). S4 Prüffrage «Würdest du auch ihre schlechten Tage nehmen?» (Nein = du beneidest das Foto, nicht den Job). Abschluss Kompass-Satz «Ich suche mehr ___ und weniger ___.» und kleinster Schritt in 7 Tagen: eine der 3 Personen nach ihrem Dienstag fragen.
+- Look: Anthrazit mit Limettengrün (Anspielung «grün vor Neid») und Koralle für D/Nein, Kompass unten rechts, dessen Nadel pro Slide weiterdreht und auf Slide 7 nach oben zeigt (neu, erster dunkler Look der Säule). Hook-Typ: provokante Umdeutung eines negativen Gefühls (nicht Paradox wie S0-05, nicht Zähler wie S0-06).
+- Teilen-Hebel neu: «Schick das der Person, die du gerade beneidest. Und frag sie nach ihrem Dienstag.» Macht das Teilen selbst zur Übung.
+- Warum lokal ohne Stimme: HyperFrames-Kontingent Dezember aufgebraucht (Projekte 7. bis 9.12. «failed»), compose aus Claude Code gesperrt. Karussell nach Reel S0-06 (Abwechslung).
+- Trend-Prinzip: «Career Envy als Kompass» (Psychology Today «Using envy to your advantage», UCL Careers «Career Envy», Fast Company), übertragen auf eine Ankreuzübung mit vier Kategorien und Gegenprobe statt Reflexionstext.
+- Qualitätscheck: alle 7 Slides angesehen, Überlappung auf Slide 4 korrigiert, kein ß, keine Gedankenstriche.
+- Empfohlener Zeitpunkt: **Di 15.12.2026, 19:30** (Dienstagabend passt zur «Dienstag»-Frage; einziger freier Abend zwischen S0-06 Mo 14.12. und S0-03 Mi 16.12.; Türchen-Slot vom Dienstag prüfen, mindestens 2 h Abstand).
+
+Bildtext-Entwurf:
+> Dein Neid weiss mehr als dein Lebenslauf. 🧭
+>
+> Schreib heute Abend 3 Menschen auf, deren Arbeitsalltag dich kurz neidisch macht. Dann kreuz an, was genau: der Inhalt, die Freiheit, die Leute oder Lohn und Status. Die Kreuze zeigen, ob dir die Aufgabe fehlt, das Umfeld oder die Anerkennung. Und die Gegenprobe: Würdest du auch ihre schlechten Tage nehmen?
+>
+> Speichern für heute Abend. Und schick es der Person, die du gerade beneidest.
+>
+> Bei dir eher A, B, C oder D?
+>
+> Wenn du entschieden hast, hilft dir Gleiswechsel bei der Bewerbung. Kommentiere FAHRKARTE.
+>
+> #stärkenfinden #jobwechsel #karriere #entscheidung #schweizjobs
+
 ## Ideen-Pool (noch nicht produziert)
 - «Würdest du deinen Job heute nochmals nehmen?» (Reel mit Stimme, Prompt liegt bereit, sobald HeyGen-Kontingent am 1.1. zurück ist).
 - «Ich bin nicht faul, ich bin falsch eingesetzt»: zurückgestellt, zu nah an t9 und teilweise durch S0-04 abgedeckt.
