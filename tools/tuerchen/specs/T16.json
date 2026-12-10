@@ -1,0 +1,17 @@
+{
+ "nr": 16,
+ "farbe": "gruen",
+ "ordner": "T16_21-12",
+ "folien": [
+  {"size": 96, "zeilen": ["Probezeit?", "*Die gilt auch", "*für die Firma."],
+   "sub": ["Du prüfst sie genauso wie sie dich."]},
+  {"size": 84, "zeilen": ["In der Probezeit", "kündigst du in der", "*Regel mit 7 Tagen.", "Nicht mit 3 Monaten."],
+   "sub": ["So sieht es das Obligationenrecht vor,", "wenn dein Vertrag nichts anderes sagt."]},
+  {"size": 90, "zeilen": ["Heisst:", "Ein neuer Job ist", "*kein Entscheid", "*für immer."],
+   "sub": ["Du darfst prüfen, ob er passt."]},
+  {"size": 84, "zeilen": ["Prüf in den", "ersten Wochen:", "*Hält das Team,", "*was es versprach?"],
+   "sub": ["Feierabend, Ferien, der Ton im Meeting."]},
+  {"size": 96, "zeilen": ["Schon mal in", "der Probezeit", "gekündigt?"],
+   "sub": ["Ja oder Nein in die Kommentare.", "Fahrkarte im Profil."]}
+ ]
+}
