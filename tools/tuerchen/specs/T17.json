@@ -1,0 +1,17 @@
+{
+ "nr": 17,
+ "farbe": "rot",
+ "ordner": "T17_22-12",
+ "folien": [
+  {"size": 84, "zeilen": ["Dank fürs Jahr:", "ein Panettone", "auf dem Pult.", "!Lohngespräch:", "!«nächstes Jahr»."],
+   "sub": ["Kommt dir bekannt vor?"]},
+  {"size": 84, "zeilen": ["Woran du es merkst:", "Danke gibt es oft,", "Entwicklung selten."],
+   "sub": ["Und «nächstes Jahr» hat kein Datum."]},
+  {"size": 80, "zeilen": ["Frag im Gespräch:", "*«Woran merkt man", "*bei euch, dass gute", "*Arbeit zählt?»"],
+   "sub": ["Gute Firmen nennen ein Beispiel, kein Motto."]},
+  {"size": 80, "zeilen": ["Wertschätzung", "zeigt sich im Plan.", "!Nicht auf", "!dem Pult."],
+   "sub": ["Ein Panettone ist nett. Ein Plan ist besser."]},
+  {"size": 96, "zeilen": ["Was lag dieses", "Jahr auf deinem", "Pult?"],
+   "sub": ["Ein Wort in die Kommentare.", "Fahrkarte im Profil."]}
+ ]
+}
