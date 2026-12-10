@@ -162,6 +162,29 @@ Bildtext-Entwurf:
 >
 > #stärkenfinden #jobwechsel #karriere #entscheidung #schweizjobs
 
+### S0-08 Der 3-Wort-Test (Reel, 12 s, ohne Stimme) · produziert 10.12.2026
+- Dateien: `media/schritt0/s0_08_dreiwort/s0_08_dreiwort.mp4` (phonk-Beat plus Effekte) und `_sfx.mp4` (nur Effekte, für Instagram-Musik). Skript `tools/schritt0/s0_08_dreiwort.py`
+- Übung: Job in 3 Wörtern beschreiben, ohne nachzudenken. Beispiel «Sicher. Bezahlt. Nah.» = «Alles Gründe zu bleiben. Keins sagt, was du an der Arbeit gern machst.» Dann zählen: Wie viele Wörter handeln von der Arbeit selbst? 0 = «Dann hält dich die Sicherheit, nicht der Job. Das darf sein. Aber entscheide es bewusst.» Deckt Bequemlichkeit / sicherer Lohn ohne Vorwurf ab.
+- Look: Petrolblau mit Kreide-Weiss und Bernstein, drei Wortkacheln, die von oben einfallen, roter Zähler «0» (neu gegenüber S0-01 bis S0-07). Hook-Typ: direkter Auftrag «BESCHREIB DEINEN JOB IN 3 WÖRTERN.» mit leeren Platzhaltern (nicht Frage, Zähler oder These). Musik phonk (bisher trap, house, pop).
+- Teilen-Hebel neu: «Schick das jemandem, dessen 3 Wörter du schon kennst.»
+- Warum lokal ohne Stimme: HyperFrames-Kontingent Dezember aufgebraucht (Projekte 7. bis 9.12. «failed»), compose aus Claude Code gesperrt. Reel nach Karussell S0-07 (Abwechslung).
+- Trend-Prinzip: «Golden Handcuffs»-Selbstchecks (Hate the job, love the salary; viel diskutiert bei Psychologen-Listen und Karriere-Blogs), übertragen auf eine 3-Wort-Zählübung statt Checkliste.
+- Qualitätscheck: Frames bei 0.3, 1.5, 3.6, 4.6, 8.8, 11.5 s angesehen; Kachel «Bezahlt.» und gelbe Karte nach Überlauf verkleinert bzw. verbreitert. Kein ß, keine Gedankenstriche. Ton: mean -13.3 dB, max -3.7 dB.
+- Empfohlener Zeitpunkt: **Do 17.12.2026, 21:00** prüfen (t75 belegt Do 17.12., mindestens 2 h Abstand) oder **Mo 21.12.2026, 19:30** (erster freier Abend nach S0-02 So 20.12.; Wochenstart, wenn «sicher, bezahlt, nah» am stärksten wirkt). Empfehlung: Mo 21.12., 19:30.
+
+Bildtext-Entwurf:
+> Beschreib deinen Job in 3 Wörtern. Ohne nachzudenken. 🧩
+>
+> Viele sagen etwas wie «sicher, bezahlt, nah». Alles gute Gründe zu bleiben. Aber keins davon sagt, was du an der Arbeit gern machst. Zähl heute Abend: Wie viele deiner 3 Wörter handeln von der Arbeit selbst? Bei 0 hält dich die Sicherheit, nicht der Job. Das darf sein. Aber entscheide es bewusst.
+>
+> Schick das jemandem, dessen 3 Wörter du schon kennst.
+>
+> Und deine 3 Wörter?
+>
+> Wenn du entschieden hast, hilft dir Gleiswechsel bei der Bewerbung. Kommentiere FAHRKARTE.
+>
+> #jobwechsel #komfortzone #entscheidung #karriere #schweizjobs
+
 ## Ideen-Pool (noch nicht produziert)
 - «Würdest du deinen Job heute nochmals nehmen?» (Reel mit Stimme, Prompt liegt bereit, sobald HeyGen-Kontingent am 1.1. zurück ist).
 - «Ich bin nicht faul, ich bin falsch eingesetzt»: zurückgestellt, zu nah an t9 und teilweise durch S0-04 abgedeckt.
