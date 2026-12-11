@@ -185,7 +185,29 @@ Bildtext-Entwurf:
 >
 > #jobwechsel #komfortzone #entscheidung #karriere #schweizjobs
 
+### S0-09 Kündigen ist kein Plan (Karussell, 7 Slides) · produziert 11.12.2026
+- Dateien: `media/schritt0/s0_09_keinplan/keinplan_1.png` bis `_7.png`, Skript `tools/schritt0/s0_09_keinplan.py`
+- Übung: 15 Minuten, ein Zettel, drei Fragen abhaken. F1 «Wovon weg? Wohin hin?» (beide Sätze vervollständigen; nur der erste geht = zuerst suchen, nicht kündigen). F2 «Wie viele Monate trägst du?» (Erspartes geteilt durch Fixkosten, Kündigungsfrist im Vertrag, Hinweis: wer selbst kündigt, bekommt oft erst später Taggeld, beim RAV fragen; keine Frankenbeträge). F3 «Was kannst du testen, ohne zu kündigen?» (Kaffee mit jemandem aus dem Zielberuf, Schnuppertag, Abendkurs, internes Projekt). Auswertung: 3 Haken = Schritt mit Plan, 1 oder 2 = offene Frage ist der Auftrag der Woche, Bleiben ist auch erlaubt. Hinweis auf Fachperson.
+- Look: Kraftpapier-Sand mit Tinte, Signalrot und Tannengrün; drei Kästchen unten, die pro Frage rot abgehakt werden (neu gegenüber S0-01 bis S0-08). Hook-Typ: Widerspruch zu einem Satz, den man selbst sagt («KÜNDIGEN IST KEIN PLAN.»).
+- Teilen-Hebel neu: «Schick das jemandem, der morgen kündigen will. Nicht, um ihn aufzuhalten. Damit er gut landet.»
+- Warum lokal ohne Stimme: HyperFrames-Projekte vom 7. bis 9.12. weiterhin alle «failed» (Kontingent Dezember), daher kein neuer compose-Versuch. Karussell nach Reel S0-08 (Abwechslung), Idee aus dem Pool.
+- Trend-Prinzip: «Things to do before you quit your job»-Checklisten (NPR «How to quit your job», Finanz-Checklisten von FinanceBuzz, MoneyTalksNews), übertragen auf drei Abhak-Fragen mit Schweizer Bezug (Kündigungsfrist, RAV) statt Finanzratgeber.
+- Qualitätscheck: alle 7 Slides angesehen, kein Überlauf, kein ß, keine Gedankenstriche. Taggeld-Satz bewusst vage («oft erst später»), keine Zahl zu Einstelltagen.
+- Empfohlener Zeitpunkt: **Mo 28.12.2026, 19:30** (zwischen den Jahren, wenn viele «im Januar kündige ich» denken; Kündigungstermine Ende Monat sind nah). Alternative: Di 22.12., 19:30 (erster freier Abend nach S0-08 Mo 21.12.).
+
+Bildtext-Entwurf:
+> Kündigen ist kein Plan. Es ist der letzte Schritt. ✅
+>
+> Bevor du die Kündigung abschickst, die du im Kopf schon zehnmal geschrieben hast: drei Fragen, ein Zettel, 15 Minuten. Wovon willst du weg, und wohin willst du hin? Wie viele Monate trägt dich dein Erspartes? Und was kannst du testen, ohne zu kündigen? Jede offene Frage ist kein Nein, sondern dein Auftrag für diese Woche.
+>
+> Speichern für heute Abend. Und schick es jemandem, der morgen kündigen will. Damit er gut landet.
+>
+> Welche der drei Fragen kannst du heute noch nicht abhaken?
+>
+> Wenn du entschieden hast, hilft dir Gleiswechsel bei der Bewerbung. Kommentiere FAHRKARTE.
+>
+> #kündigen #jobwechsel #entscheidung #karriere #schweizjobs
+
 ## Ideen-Pool (noch nicht produziert)
 - «Würdest du deinen Job heute nochmals nehmen?» (Reel mit Stimme, Prompt liegt bereit, sobald HeyGen-Kontingent am 1.1. zurück ist).
 - «Ich bin nicht faul, ich bin falsch eingesetzt»: zurückgestellt, zu nah an t9 und teilweise durch S0-04 abgedeckt.
-- Kündigen ist kein Plan: Die 3 Dinge, die vor der Kündigung geklärt sein sollten (Karussell).
