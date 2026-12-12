@@ -1,0 +1,8 @@
+t87 Die 5 häufigsten Kündigungsgründe: Sprechtext (Sekunde + Satz)
+0.0  Die fünf häufigsten Kündigungsgründe. Wie viele hakst du ab?
+0.9  Zu tiefer Lohn.
+2.35 Toxische Kultur.
+3.8  Keine Work-Life-Balance.
+5.25 Kein Vertrauen in die Führung.
+6.7  Nichts wird besser.
+8.5  Drei oder mehr? Kein schlechter Montag. Das ist ein Muster.
