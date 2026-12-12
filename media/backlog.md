@@ -47,3 +47,10 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 
 ## Korrekturen
 - 10.12. Mittag: t11 Kassenzettel zeigte «Woche 49», Fr 11.12. ist aber KW 50. Neu gerendert als media/reels/trial/t11_kassenzettel_kw50.mp4 (gleiche Tonspur, nur Kopfzeile geändert, Skript tools/reels/t11_kassenzettel_kw50.py); Buffer-Post 6b16a0c88263a50bd96a28d8 auf die neue Datei umgestellt.
+
+## Reel-Vorrat (ab 12.12.2026, Routine: morgens Bild, 2 bis 3 Reels pro Tag)
+Neue Reels nur mit Hausklang tools/music3.py (ruhig, aufbruch, hell). Spalten: Stück | Dateien | Format | Säule | Look | Klang | Dauer | Cover | Tag/Zeit | Bildtext 1-1-1 | Status
+| t86 Sonntag, 22:47 | media/reels/trial/t86_sonntag_2247.mp4, _sfx.mp4, _voice_lines.txt | F1 Tipp-Reel | Motivation / Schritt 0 | dunkler Editor, Mono-Schrift, Grün-Akzent | aufbruch, Wendepunkt 6.6 s | 13.5 s | 12500 ms | So 13.12. oder Sonntagabend, 20:30 (Text nennt Sonntag 22:47) | Die Kündigung ist schnell getippt. Abgeschickt wird sie selten. / Wie viele Entwürfe hast du schon gelöscht? Nur die Zahl. / Schick das der Person, die jeden Sonntag «nächste Woche kündige ich» sagt. / Erst den nächsten Schritt planen: FAHRKARTE kommentieren. / #jobwechsel #kündigen #sonntagabend #neuanfang | TEST, wartet auf Thilos Urteil zum Hausklang |
+| t85 Der freie Tag | t85_freier_tag_sfx_soft.mp4 | F2 | branchenoffen | | weich, nur Effekte | 9.9 s | 9000 | | | EINGEPLANT Sa 12.12. 12:30, Erinnerung |
+| t80 Die Tasse | t80_tasse_sfx_soft.mp4 | F4 | Humor | | weich, nur Effekte | 11 s | 10000 | | | EINGEPLANT Sa 12.12. 16:55, Erinnerung |
+| t76 Die 7:12 | t76_die_712.mp4 und _sfx.mp4 | F2 | Pendeln | | alt (music2), _sfx verwenden und vorher weich nachmischen (soft_sfx_only.py-Muster) | 9.5 s | 8500 | Werktag morgens | siehe Tabelle oben | VORRAT |
