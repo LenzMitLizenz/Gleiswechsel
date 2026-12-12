@@ -1,0 +1,6 @@
+t86 Sonntag, 22:47: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Sonntag, zweiundzwanzig Uhr siebenundvierzig. Hiermit kündige ich ...
+3.3  Gelöscht. Zum zwölften Mal.
+4.0  Dir fehlt nicht der Mut.
+6.6  Dir fehlt der nächste Schritt.
+9.6  Erst die Bewerbung. Dann die Kündigung. Kommentiere Fahrkarte.
