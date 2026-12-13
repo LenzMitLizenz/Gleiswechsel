@@ -69,6 +69,12 @@ Neue Reels nur mit Hausklang tools/music3.py (ruhig, aufbruch, hell). Spalten: S
 ## Analyst-Hinweise
 (Analyst, montags ab 14.12.2026)
 
+### Hinweis von Thilo 13.12.2026 (gilt sofort, Vorrang)
+1. Zu viele Stücke drehen sich um Sonntagabend und Montag. Ab sofort: kein neues Stück mit Sonntag, Montag oder Wochenende als Hauptmotiv, bis der Analyst es wieder freigibt.
+2. Jedes Karussell muss einen konkreten Nutzen haben, den man heute anwenden kann: ein Satz zum Sagen, eine Frage zum Stellen, eine Zahl zum Nachschauen, ein Schritt zum Machen. Nur Wiedererkennung reicht nicht.
+3. Nutzen-Themen mit Vorrang: Lohngespräch vorbereiten (Marktwert, Einstiegssatz, Antwort auf «kein Budget»), Mitarbeitergespräch (Fragen an den Chef), Arbeitszeugnis lesen, Kündigung sauber planen (Fristen, Ferien, Zeugnis), Stärken finden. Schweizer Fakten nur nach Prüfung an einer offiziellen Quelle (admin.ch, BFS), mit Quellenzeile, ohne Rechtsberatung.
+4. Kritiker: Stücke ohne konkreten Nutzen bekommen bei Kriterium (f) höchstens 2.
+
 ## Agenten-Team (seit 13.12.2026)
 Produzent 00:13 und 03:13 (Status PRÜFEN) · Kritiker 04:41 (VORRAT oder VERWORFEN) · Marketing-Sprint 05:47 und 23:47 (plant nur VORRAT ein) · Analyst Mo 04:17. Neue Stücke nie direkt auf VORRAT setzen.
 
