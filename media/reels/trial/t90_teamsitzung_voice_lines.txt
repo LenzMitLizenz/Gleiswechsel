@@ -1,0 +1,8 @@
+t90 Die Teamsitzung: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Teamsitzung, zehn Leute.
+1.5  Wie viele sind wirklich dabei? Tipp eine Zahl.
+4.7  Einer ist voll dabei.
+5.6  Acht machen Dienst nach Vorschrift.
+6.9  Einer hat innerlich gekündigt.
+8.8  Und du? Grün, Grau oder Rot?
+10.7 Grau ist kein Urteil. Aber ein Signal.
