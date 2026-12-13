@@ -1,0 +1,7 @@
+t88 Das Austrittsgespräch: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Austrittsgespräch. Grund der Kündigung: neue Herausforderung.
+2.4  Was dahinter steckt:
+3.6  Stress und Überlastung. Keine Entwicklung. Schlechte Führung.
+6.9  Und rund ein Viertel der Gründe wird gar nicht genannt.
+9.2  Hast du so einen Grund? Ja oder Nein.
+11.3 Dann ist es kein Detail. Dann ist es dein Grund.

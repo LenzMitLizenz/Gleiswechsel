@@ -1,0 +1,7 @@
+t89 Gleiche Zeit, anderes Gleis: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Gleiche Zeit. Anderes Gleis.
+0.3  Gleis eins wartet aufs Lohngespräch.
+2.2  Gleis zwei bereitet es heute vor.
+4.0  Gleis eins hofft, dass es jemand merkt.
+5.7  Gleis zwei schreibt auf: Was ich übernommen habe. Was es dem Team gebracht hat. Was ich vorschlage.
+10.2 Übung für heute: Drei Zeilen aufschreiben. Nicht leer ins Lohngespräch.
