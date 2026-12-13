@@ -56,5 +56,19 @@ Neue Reels nur mit Hausklang tools/music3.py (ruhig, aufbruch, hell). Spalten: S
 | t80 Die Tasse | t80_tasse_sfx_soft.mp4 | F4 | Humor | | weich, nur Effekte | 11 s | 10000 | | | EINGEPLANT Sa 12.12. 16:55, Erinnerung |
 | t76 Die 7:12 | t76_die_712.mp4 und _sfx.mp4 | F2 | Pendeln | | alt (music2), _sfx verwenden und vorher weich nachmischen (soft_sfx_only.py-Muster) | 9.5 s | 8500 | Werktag morgens | siehe Tabelle oben | EINGEPLANT Mo 14.12. 12:15, Erinnerung, alt (Morgenlauf 13.12.: t76_die_712_sfx_soft.mp4, -24 LUFS, Bildtext mit #zürich) |
 
+## Karussell-Vorrat (Tweet-Karussells, seit 13.12.2026, Mo/Do 17:30 automatisch)
+| Name | Dateien | Folien | Bildtext (Kurz) | Status |
+|---|---|---|---|---|
+| K01 Aufhören zu warten | media/posts/K01_warten/gleiswechsel_karussell_warten_1..6.png | 6 | Gleis wechseln heisst nicht kündigen. Es heisst: aufhören zu warten. | EINGEPLANT So 13.12. 17:30, automatisch (Thilo-Freigabe) |
+
+## Kritik
+(Kritiker, ab 14.12.2026)
+
+## Analyst-Hinweise
+(Analyst, montags ab 14.12.2026)
+
+## Agenten-Team (seit 13.12.2026)
+Produzent 00:13 und 03:13 (Status PRÜFEN) · Kritiker 04:41 (VORRAT oder VERWORFEN) · Marketing-Sprint 05:47 und 23:47 (plant nur VORRAT ein) · Analyst Mo 04:17. Neue Stücke nie direkt auf VORRAT setzen.
+
 ## Probleme
 - 13.12. Morgenlauf: Reel-Produktion in beiden Nachtläufen abgebrochen (Repo-Setup fehlgeschlagen), keine neuen Reels. Status VORRAT jetzt 0. Mo 14.12. hat deshalb zwei alte Reels (t76 12:15, t82 20:30), kein neues. 12:15-Plätze Di 15. bis Fr 18.12. noch leer (Buffer 10/10).
