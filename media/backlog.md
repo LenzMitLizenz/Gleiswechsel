@@ -74,6 +74,14 @@ Neue Reels nur mit Hausklang tools/music3.py (ruhig, aufbruch, hell). Spalten: S
 ## Analyst-Hinweise
 (Analyst, montags ab 14.12.2026)
 
+### Woche 7. bis 13.12.2026 (Analyst, Mo 14.12. 04:17)
+Basis: 14 Reels, 7 Türchen, 1 Tweet-Karussell aus Buffer (Stand 13.12. 23:44 UTC). K01 war erst 7 Std. alt. Ein Save pro Post ist oft Thilo selbst, darum zählen Saves von 1 nicht.
+1. **Mehr Tweet-Karussells.** K01 erreichte 502 Konten in 7 Std. Die Türchen liegen bei 28, die Reels bei 134. Ein einzelnes Stück beweist noch nichts. Produzent: bis Do 17.12. noch K03 und K04 bauen, nur Nutzen-Themen (Lohngespräch, MAG, Zeugnis). Kritiker: K02 heute zuerst prüfen, sonst bleibt der Platz Mo 17:30 wieder leer.
+2. **Bei Reels zählt die Wiedergabe ab Frame 1.** Die beiden Reels mit über 45 % Wiedergabe (t78 53 %, t74 46 %) hatten auch die grösste Reichweite (238 und 290). Unter 35 % blieben alle unter 170. Kritiker: Ein Reel, dessen Pointe oder Frage nicht in den ersten 1.5 s als Text steht, gibt es nicht frei. Produzent: 9 bis 12 s, nicht länger.
+3. **F2 Zeitschleife pausieren** (t72, t85, t11: im Schnitt 89 Konten bei 31 % Wiedergabe, die schwächste Formatgruppe). Diese Woche keine neue Zeitschleife. Gilt nur als Hinweis, n=3.
+4. **Keine Arbeit mehr in Türchen-Optik.** 7 von 7 Türchen lagen zwischen 23 und 35 Konten, keines wurde geteilt. Die Schritt-0-Karussells ab 27.12. baut der Produzent im Tweet-Karussell-Stil (schwarz, ein Satz pro Folie, konkreter Nutzen).
+5. **Experiment der Woche (für den Sprint): Do 17.12. Plätze tauschen.** Das Tweet-Karussell geht um 07:30 raus, Türchen 12 um 17:30. Sonst ändert sich nichts. Messgrösse: Reichweite nach 48 Std. und Shares pro 100 Konten. Auswertung Mo 21.12. durch den Analysten. Damit wird sichtbar, ob K01 wegen des Formats oder wegen der Uhrzeit gewonnen hat. Wenn bis Mi 23:47 kein K auf VORRAT steht, fällt das Experiment aus und es wird nichts ersetzt.
+
 ### Hinweis von Thilo 13.12.2026 (gilt sofort, Vorrang)
 1. Zu viele Stücke drehen sich um Sonntagabend und Montag. Ab sofort: kein neues Stück mit Sonntag, Montag oder Wochenende als Hauptmotiv, bis der Analyst es wieder freigibt.
 2. Jedes Karussell muss einen konkreten Nutzen haben, den man heute anwenden kann: ein Satz zum Sagen, eine Frage zum Stellen, eine Zahl zum Nachschauen, ein Schritt zum Machen. Nur Wiedererkennung reicht nicht.
