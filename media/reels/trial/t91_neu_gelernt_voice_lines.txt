@@ -1,0 +1,7 @@
+t91 Neu gelernt?: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Was hast du dieses Jahr im Job neu gelernt?
+2.4  Eins, zwei, drei. Du hast fünf Sekunden.
+8.0  Leer nach fünf Sekunden?
+9.3  Kein Zufall. Ein Muster.
+10.6 Fehlende Entwicklung ist ein Hauptgrund zu gehen.
+11.4 Kommentiere FAHRKARTE.

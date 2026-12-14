@@ -1,0 +1,7 @@
+t92 Drei Karten fürs Mitarbeitergespräch: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Nächstes Mitarbeitergespräch? Drei Fragen auf eine Karte.
+3.0  Erstens: Was soll ich weniger machen?
+5.4  Zweitens: Wer entscheidet über meinen nächsten Schritt?
+8.3  Drittens: Wohin ging die Person vor mir?
+10.5 Die Antworten zeigen, ob es hier weitergeht.
+11.6 Kommentiere FAHRKARTE.
