@@ -3,6 +3,18 @@
 Buffer-Ideen stehen bei 96 von 100 (Gratis-Plan, Grenze für neue Ideen: 90). Neue Stücke deshalb nur hier und im Repo.
 Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 
+## FERIENMODUS 19.12.2026 bis 3.1.2027 (Thilo 14.12.2026, gilt vor allen anderen Regeln)
+HAUSKLANG_AUTOMATISCH: ja (nur 19.12.2026 bis 3.1.2027)
+Thilo prüft und postet in dieser Zeit nichts. Alles läuft automatisch.
+- Pro Tag genau 1 Bildpost 07:30 und 1 Reel. Reel 20:30, an 24., 25., 26., 31.12. und 1.1. um 12:15. Keine 2. und 3. Reels, keine Tweet-Karussells um 17:30.
+- 07:30: Türchen 14 bis 19 (19. bis 24.12.), ab 25.12. Tweet-Karussells bzw. Schritt-0-Karussells im Tweet-Stil, 1.1. bis 3.1. Launch-Posts (nur belegte Fakten aus dem Marketingplan).
+- Reels nur automatisch mit Hausklang (Hauptdatei aus tools/music3.py). Keine Erinnerungen, keine _sfx-Dateien, keine alten Stücke mit music2/beats-Ton. Alte Stücke nur, wenn sie vorher mit music3.py neu vertont wurden.
+- Keine Stories.
+- CTA: «Link in der Bio» statt FAHRKARTE-Kommentar, weil niemand Kommentare und DMs beantwortet (ManyChat fehlt).
+- Vorrat: 3 Tage freigegeben (3 Reels, 3 Bildposts) ab 16.12., 5 Tage bis Mi 23.12. 23:47. Launch-Posts 1.1. bis 3.1. bis Fr 18.12. auf VORRAT.
+- Neue Reels 9 bis 12 s, Pointe oder Frage als Text in den ersten 1.5 s, immer ein konkreter Schritt für heute.
+- Push an Thilo nur bei Fehlern oder wenn ein Platz in den nächsten 48 Std. leer bleibt.
+
 | Stück | Datei | Typ | Musik | Cover | Vorschlag | Bildtext (Modell 1-1-1) |
 |---|---|---|---|---|---|---|
 | Türchen 9: Der 13. Monatslohn ist eine Fussfessel (rot, 5 Folien) **EINGEPLANT Mo 14.12. 07:30, automatisch (Morgenlauf 12.12.)** | media/tuerchen/T09_14-12/tuerchen9_folie1..5.png | Karussell 1080x1350 | keine (Bild, automatisch) | Folie 1 | Mo 14.12. 17:30 | Kündigen erst nach dem 13. Monatslohn? Folie 3 rechnet anders. / Wartest du gerade auf den 13.? Ja oder Nein. / Speichern für den Abend, an dem du deinen Vertrag liest. / Kein weiteres Jahr absitzen: FAHRKARTE kommentieren, der Link kommt per DM. / #jobwechsel #kündigen #schweiz #arbeitsleben (Fragetyp: A oder B) |
