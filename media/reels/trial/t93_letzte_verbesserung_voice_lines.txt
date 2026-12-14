@@ -1,0 +1,6 @@
+t93 Wann zuletzt?: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Wann wurde zuletzt etwas verbessert, worum du gebeten hast?
+4.4  Kein Monat gefunden?
+5.6  Für 27 Prozent ist genau das ein Kündigungsgrund.
+7.9  Frag beim nächsten Gespräch: Bis wann wird das umgesetzt?
+8.9  Ein Datum statt «schauen wir». Link in der Bio.
