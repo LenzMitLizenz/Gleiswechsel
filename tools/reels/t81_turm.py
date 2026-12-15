@@ -1,6 +1,6 @@
 """t81 Der Turm: Beinahe-Unfall-Hook (Serie nach t79 Ei, t80 Tasse). Säule 2 Realitätscheck.
 Ein Klotzturm wackelt schon in Sekunde 0. Klötze werden gezogen: Pause, Feierabend, Wochenende, Ferien gestrichen.
-Er schwankt und stürzt ein. "Du bist nicht zu schwach. Der Turm war zu hoch." Frage an die Community, FAHRKARTE.
+Er schwankt und stürzt ein. "Nicht du wackelst. Die Firma zieht zu viel raus." (Schlusstext neu 15.12.2026) Frage an die Community, FAHRKARTE.
 Look: Nachtblau mit hellen Holzklötzen. Keine Diagnose, kein Burnout-Begriff.
 Nur Soundeffekte, synthetisiert. Aufruf: python3 t81_turm.py [zielordner] -> t81_turm_sfx.mp4"""
 import sys, os, math
@@ -88,8 +88,8 @@ def draw(t):
         o = f'<rect width="1080" height="1920" fill="{ACC}"/>'
         p = ease((t - 9.6) / .2)
         o += txt(540, 620, "Welchen Block", 130, BG, 400, "middle", p, AN)
-        o += txt(540, 760, "hast du zuletzt", 130, BG, 400, "middle", p, AN)
-        o += txt(540, 900, "gezogen?", 130, WH, 400, "middle", p, AN)
+        o += txt(540, 760, "hat man dir zuletzt", 112, BG, 400, "middle", p, AN)
+        o += txt(540, 900, "gestrichen?", 130, WH, 400, "middle", p, AN)
         o += show(t, 10.2, 540, 1120, "Ein Wort in die Kommentare.", 60, BG, 800, "middle", ID, .2)
         o += show(t, 10.6, 540, 1210, "Oder FAHRKARTE.", 60, BG, 800, "middle", ID, .2)
         o += txt(540, 1780, "@gleis.wechsel", 40, BG, 700, "middle", 1, ID)
@@ -112,9 +112,9 @@ def draw(t):
     elif t < COLLAPSE:
         o += txt(540, 330, "Und dann?", 130, WH, 400, "middle", 1, AN)
     elif t >= 7.4:
-        o += show(t, 7.4, 540, 300, "Du bist nicht", 120, WH, 400, "middle", AN, .2)
-        o += show(t, 7.6, 540, 430, "zu schwach.", 120, WH, 400, "middle", AN, .2)
-        o += show(t, 8.4, 540, 600, "Der Turm war zu hoch.", 88, ACC, 400, "middle", AN, .2)
+        o += show(t, 7.4, 540, 300, "Nicht du", 120, WH, 400, "middle", AN, .2)
+        o += show(t, 7.6, 540, 430, "wackelst.", 120, WH, 400, "middle", AN, .2)
+        o += show(t, 8.4, 540, 600, "Die Firma zieht zu viel raus.", 84, ACC, 400, "middle", AN, .2)
     o += txt(540, 1780, "@gleis.wechsel", 40, "#7C8CA6", 700, "middle", 1, ID)
     return o
 
