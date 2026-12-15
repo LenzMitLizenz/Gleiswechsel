@@ -1,0 +1,7 @@
+t94 Die Pinnwand: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Wie lange hängt dein Wunsch schon?
+1.5  Schauen wir.
+2.7  Nach den Ferien.
+3.9  Nächstes Jahr.
+5.0  Drei Antworten. Kein Datum.
+6.6  Frag beim nächsten Mal: Bis wann entscheidest du das?
