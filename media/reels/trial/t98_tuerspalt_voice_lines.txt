@@ -1,0 +1,7 @@
+t98 Der Türspalt: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Deine beste Freundin will in dein Team. Was sagst du?
+1.9  Eins: Ja, komm sofort.
+3.2  Zwei: Kommt aufs Team an.
+4.5  Drei: Tu dir das nicht an.
+6.0  Was du ihr rätst, gilt auch für dich.
+7.6  Schreib den Satz heute fertig: Ich würde sie holen, wenn ...

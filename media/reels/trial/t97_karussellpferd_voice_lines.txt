@@ -1,0 +1,6 @@
+t97 Das Karussellpferd: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Nächstes Jahr wird es ruhiger.
+1.6  Nächstes Jahr wird es ruhiger.
+3.1  Nächstes Jahr wird es ruhiger.
+5.3  Abgesprungen. Und die Stange?
+7.7  Heute aufschreiben: Was kommt nicht mit in den nächsten Job?
