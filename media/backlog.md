@@ -143,6 +143,33 @@ Basis: 14 Reels, 7 Türchen, 1 Tweet-Karussell aus Buffer (Stand 13.12. 23:44 UT
 3. Nutzen-Themen mit Vorrang: Lohngespräch vorbereiten (Marktwert, Einstiegssatz, Antwort auf «kein Budget»), Mitarbeitergespräch (Fragen an den Chef), Arbeitszeugnis lesen, Kündigung sauber planen (Fristen, Ferien, Zeugnis), Stärken finden. Schweizer Fakten nur nach Prüfung an einer offiziellen Quelle (admin.ch, BFS), mit Quellenzeile, ohne Rechtsberatung.
 4. Kritiker: Stücke ohne konkreten Nutzen bekommen bei Kriterium (f) höchstens 2.
 
+### Ideen-Eingang von Thilo (seit 16.12.2026, Produzent liest das in jedem Lauf)
+Thilo schickt Fundstücke im Chat «Ideen reinposten», Claude verarbeitet sie und trägt sie hier ein. Regeln:
+- Status NEU = frei zum Bauen. Baut der Produzent eine Idee, Status auf «ÜBERNOMMEN als tNN bzw. Kxx» setzen. Das Stück geht normal auf PRÜFEN, der Kritiker entscheidet wie immer.
+- Pro Nacht höchstens 1 Stück aus dem Eingang, älteste NEU-Idee zuerst, ausser bei einer Idee steht ein Termin. Vorratsregel, Ferienmodus und Abwechslung gehen vor.
+- PARKIERT = noch nicht bauen, Grund steht dabei.
+- Nur das Prinzip übernehmen. Keine fremden Bilder, Texte, Musik, Namen oder Marken.
+
+**I01 Das Karussellpferd** | Status NEU | Vorschlag Di 22.12. 20:30 (nächster leerer Reel-Platz, datumsneutral)
+- Fundstück: Schwarzweiss-Bild. Ein Pferd hat sich vom Karussell gelöst und galoppiert in den Nebel, die Haltestange steckt noch in seinem Rücken. Am Karussell hängt eine leere Stange.
+- Kern: Karussell = viel Bewegung, gleicher Ort. Die eigentliche Pointe ist die Stange: Wer geht, nimmt leicht etwas Altes mit (immer Ja sagen, nie nach dem Dienstplan fragen).
+- Risiko: Als stimmungsvolles Nebelbild ist es ein Kalenderspruch und fällt beim Kritiker durch. Darum eigener Cartoon-Look in Farbe, trocken erzählt, mit Schritt für heute.
+- Ablauf (10 bis 11 s): Frame 1 dreht sich das Karussell schon, Text «Viel Bewegung. Gleicher Ort.» / Rundenzähler 1, 2, 3, jedes Mal dieselbe Ansage von oben: «Nächstes Jahr wird es ruhiger.» / Runde 4: ein Pferd springt ab und galoppiert weg, die Stange noch im Rücken / Text «Und die Stange?» / Pferd schüttelt sie ab, Schlusskarte «Schreib heute auf: Was kommt nicht mit in den nächsten Job?»
+- Säule: Auslöser-Fragen. Format: F4 oder F9. Teilen mit: der Person, die seit drei Jahren hört, dass es bald ruhiger wird.
+- Frage im Bildtext: In welcher Runde bist du? Nur die Zahl.
+
+**I02 «Keine Zeit» ist kein Faulheitsproblem** | Status NEU | Vorschlag nach I01, zwischen 27. und 30.12.
+- Fundstück: https://www.instagram.com/reel/Dg-ggGOAmqi/ (garyvee, 15.12.2026, rund 21K Likes, 177 Kommentare). Thema laut Bildtext: ein Business starten, ohne den Job zu kündigen, und was tun, wenn man schon zu viel jongliert. Video nicht gesehen, nur Bildtext und ein Teil der Kommentare gelesen.
+- Kern: Interessant sind die Kommentare. Mehrere widersprechen: keine Zeit, keine Energie, erschöpft. Das sind unsere Leute. Wir drehen es um: nicht «streng dich mehr an», sondern «der Wechsel muss in deine Woche passen, nicht umgekehrt».
+- Risiko: Hustle-Ton (verboten). Keine Schuld beim Zuschauer, kein «du hast doch Zeit, leg das Handy weg».
+- Ablauf (10 bis 12 s): Frame 1 «Keine Zeit für eine Bewerbung? Stimmt.» / Woche füllt sich von selbst: Schicht, Einspringen, Einkauf, Kinder, Schlaf / eine kleine Lücke bleibt: 20 Minuten / Schlusskarte «Heute nur das: 1 Inserat speichern. Mehr nicht.»
+- Brücke: Januar-Challenge «4 Wochen, 4 Abende». Säule: nächster Schritt. Teilen mit: der Person, die nach der Schicht nur noch schlafen will.
+
+**I03 Serie «Ihr fragt, wir antworten»** | Status PARKIERT bis 4.1.2027
+- Fundstück: gleicher Link wie I02. Mechanik: Leute schicken Fragen per DM, die Antwort ist die nächste Folge, wer teilt, erhöht seine Chance auf eine Antwort.
+- Grund: Im Ferienmodus beantwortet niemand DMs, und wir haben noch keine echten Fragen. Fragen nie erfinden.
+- Für Januar: Fragen über einen Frage-Sticker in der Story sammeln (kein «Antwort per DM»), die beste anonym als Tweet-Karussell beantworten.
+
 ## Agenten-Team (seit 13.12.2026)
 Produzent 00:13 und 03:13 (Status PRÜFEN) · Kritiker 04:41 (VORRAT oder VERWORFEN) · Marketing-Sprint 05:47 und 23:47 (plant nur VORRAT ein) · Analyst Mo 04:17. Neue Stücke nie direkt auf VORRAT setzen.
 
