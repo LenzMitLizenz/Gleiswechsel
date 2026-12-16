@@ -170,6 +170,13 @@ Thilo schickt Fundstücke im Chat «Ideen reinposten», Claude verarbeitet sie u
 - Grund: Im Ferienmodus beantwortet niemand DMs, und wir haben noch keine echten Fragen. Fragen nie erfinden.
 - Für Januar: Fragen über einen Frage-Sticker in der Story sammeln (kein «Antwort per DM»), die beste anonym als Tweet-Karussell beantworten.
 
+**I04 Stichwort mit echtem Geschenk («SATZ»)** | Status PARKIERT bis 4.1.2027, Voraussetzung: Kommentare werden beantwortet (ManyChat läuft oder Thilo antwortet selbst)
+- Fundstück: https://www.instagram.com/reel/Dg5wgPJgUSZ/ (sebastiankauffmann, 13.12.2026, 540 Likes, 1'591 Kommentare). Claude lernt aus YouTube-Videos. Wer «LERNEN» kommentiert, bekommt Skill und Installations-Prompt. Video nicht gesehen, nur Bildtext und einige Kommentare.
+- Kern: Rund dreimal so viele Kommentare wie Likes. Alle sichtbaren Kommentare bestehen nur aus dem Stichwort. Vermutung: Es wirkt, weil man sofort etwas Fertiges bekommt. FAHRKARTE verspricht dagegen nur einen Link zur Warteliste.
+- Risiko: Viele Kommentare sind noch keine Kunden, und «folg mir und kommentiere» wirkt schnell billig. Das Thema (KI-Tool) passt nicht zu unserer Zielgruppe, nur die Mechanik übernehmen.
+- Unsere Version: Reel zeigt 1 von 5 Sätzen fürs Lohngespräch, zum Beispiel für die Antwort auf «kein Budget». Wer «SATZ» kommentiert, bekommt die Karte mit allen 5. Die Karte muss fertig sein, bevor das Reel rausgeht.
+- Messen (Vorschlag für den Analyst): Kommentare pro 100 Konten und Einträge auf der Warteliste, «SATZ» gegen «FAHRKARTE».
+
 ## Agenten-Team (seit 13.12.2026)
 Produzent 00:13 und 03:13 (Status PRÜFEN) · Kritiker 04:41 (VORRAT oder VERWORFEN) · Marketing-Sprint 05:47 und 23:47 (plant nur VORRAT ein) · Analyst Mo 04:17. Neue Stücke nie direkt auf VORRAT setzen.
 
