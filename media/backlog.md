@@ -11,7 +11,7 @@ Thilo prüft und postet in dieser Zeit nichts. Alles läuft automatisch.
 - Reels nur automatisch mit Hausklang (Hauptdatei aus tools/music3.py). Keine Erinnerungen, keine _sfx-Dateien, keine alten Stücke mit music2/beats-Ton. Alte Stücke nur, wenn sie vorher mit music3.py neu vertont wurden.
 - Keine Stories.
 - CTA: «Link in der Bio» statt FAHRKARTE-Kommentar, weil niemand Kommentare und DMs beantwortet (ManyChat fehlt).
-- Vorrat: 3 Tage freigegeben (3 Reels, 3 Bildposts) ab 16.12., 5 Tage bis Mi 23.12. 23:47. Launch-Posts 1.1. bis 3.1. bis Fr 18.12. auf VORRAT.
+- Vorrat (Thilo 16.12.): immer 5 Tage freigegebener Inhalt (VORRAT plus eingeplant, ab morgen gezählt, massgeblich ist die neueste Zeile «Vorrat deckt bis» unter «Kritik»). Unter 5 Tagen: Aufbau-Modus, Produzent in allen vier Nachtläufen je 2 Stücke. Ab 5 Tagen: Halte-Modus, nur der Lauf 00:13 produziert den Bedarf eines Tages (Ferienmodus 1 Reel und 1 Bildpost), die anderen Läufe enden ohne Produktion. Launch-Posts 1.1. bis 3.1. sind freigegeben.
 - Neue Reels 9 bis 12 s, Pointe oder Frage als Text in den ersten 1.5 s, immer ein konkreter Schritt für heute.
 - Push an Thilo nur bei Fehlern oder wenn ein Platz in den nächsten 48 Std. leer bleibt.
 
