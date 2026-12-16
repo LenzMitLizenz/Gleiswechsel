@@ -1,0 +1,5 @@
+t95 5 Sekunden still: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Sag deine Zahl. Dann fünf Sekunden nichts.
+2.0  (Stille, nur die Uhr)
+6.5  Okay. Warum 300?
+7.8  Heute Abend üben: Zahl laut sagen, auf fünf zählen.

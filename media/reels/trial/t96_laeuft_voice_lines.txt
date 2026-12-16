@@ -1,0 +1,6 @@
+t96 Läuft.: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Was löschst du, bevor du «Läuft» schreibst?
+2.4  Mein Chef weiss nicht, was ich mache.
+4.7  Er hat auch nie gefragt.
+6.5  Läuft. Bei dir?
+7.4  Heute notieren, im Januar fragen: Weisst du, was ich hier alles mache?
