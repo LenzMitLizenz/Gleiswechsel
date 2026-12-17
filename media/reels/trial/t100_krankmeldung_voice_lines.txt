@@ -1,0 +1,5 @@
+t100 Ich bin heute krank: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Ich bin heute krank. Was kommt bei dir zurück?
+5.5  Gleicher Satz. Zwei Teams.
+7.2  Such heute deine letzte Krankmeldung.
+8.4  Welche Antwort steht darunter?
