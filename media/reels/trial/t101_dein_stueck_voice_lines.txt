@@ -1,0 +1,6 @@
+t101 Dein Stück: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Wie viel von deinem Job stand im Inserat?
+2.6  Kannst du das auch noch?
+4.9  Im Inserat stand nur das rote Stück.
+6.9  Schreib heute ein Stück auf, das nicht im Inserat stand.
+9.2  Und frag im Januar: Was lasse ich dafür weg?
