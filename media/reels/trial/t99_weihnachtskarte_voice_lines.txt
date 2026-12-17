@@ -1,0 +1,5 @@
+t99 Die Weihnachtskarte: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Weihnachtskarte vom Chef: Welcher Satz gilt nur dir?
+3.2  Passt auf alle vier.
+4.9  Schreib einer Kollegin heute einen Satz nur für sie.
+8.7  Und was gehört auf deine?
