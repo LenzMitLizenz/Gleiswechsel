@@ -9,9 +9,11 @@ Buffer-Ideen stehen bei 96 von 100 (Gratis-Plan, Grenze für neue Ideen: 90). Ne
 Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 
 ## JANUAR-VORRAT (Thilo 23.12.2026)
-- Task «Gleiswechsel Vorproduktion Januar» baut vom 23.12. 12:40 bis 25.12. 06:40 alle 6 Stunden 2 Reels und 1 Karussell, Ziel ab 4.1.2027 (1. bis 3.1. sind mit Launch-Karussells und Reels belegt). Status PRÜFEN, der Kritiker entscheidet wie immer.
+- Task «Gleiswechsel Vorproduktion Januar»: jede Stunde 2 Reels bis 25.12. 05:27, nur Reels (Thilo 23.12.2026). Ziel ab 4.1.2027 (1. bis 3.1. sind mit Launch-Karussells und Reels belegt). Status PRÜFEN, der Kritiker entscheidet wie immer.
 - Diese Stücke zählen NICHT für die 5-Tage-Vorratsregel und stoppen den Nacht-Produzenten nicht. Sie sind zeitlos, darum gilt die Höchstgrenze von 5 bis 7 Tagen für sie nicht.
 - Wunsch Thilo: Reels ab Januar zusätzlich als Trial Reels an Nicht-Follower (Buffer: metadata.instagram.trialReelGraduationStrategy, nur automatisch). Erst einplanen, wenn Thilo das Erreichen der Follower-Grenze bestätigt, sonst schlägt das Posten fehl.
+- Apricot-Test (Thilo 23.12.2026): Reels der Vorproduktion ab t110 dürfen Apricot #FFB38A als eine warme Akzentfarbe verwenden. Gilt nur für diesen Vorrat, Abstimmung mit Michael offen.
+- IN ARBEIT t110 Kaffeemaschine zerlegt: ganzer Job oder nur ein Teil?, 24.12. 00:05, Vorproduktion
 
 ## FERIENMODUS 19.12.2026 bis 3.1.2027 (Thilo 14.12.2026, gilt vor allen anderen Regeln)
 - **NEU 23.12. (Thilo), geht vor:** Januar-Pilot mit 5 Personen, 4 Wochen, kostenlos, ohne KI. Offen so sagen. Kein Preis, kein «Gründungsplatz», nirgends.
