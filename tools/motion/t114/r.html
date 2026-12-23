@@ -1,0 +1,4 @@
+<!DOCTYPE html><meta charset="utf-8">
+<canvas id=c width=1080 height=1920></canvas><script src=film.js></script><script>
+const ready=Promise.all(['800 80px "Inter Display"','700 80px "Inter"'].map(f=>document.fonts.load(f))).then(()=>{window.F=createFilm(1080,1920,c);return 1});
+const shot=(t,q)=>{F.draw(t);return c.toDataURL('image/jpeg',q).slice(23)}</script>
