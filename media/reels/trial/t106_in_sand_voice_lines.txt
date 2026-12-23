@@ -1,0 +1,5 @@
+t106 In Sand geschrieben: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Was bleibt vom Lohngespräch?
+3.7  Drei Monate später: weg.
+6.6  Jetzt hältst du es schriftlich fest.
+10.8  Schick heute: Abgemacht ist ...
