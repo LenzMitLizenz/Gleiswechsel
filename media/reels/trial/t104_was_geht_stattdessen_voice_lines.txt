@@ -1,0 +1,6 @@
+t104 Was geht stattdessen: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Beim Lohn geht gerade nichts.
+4.0  Und jetzt? Nicken und gehen?
+7.0  Frag: Was geht stattdessen?
+8.6  Ferien. Kurs. Pensum.
+11.8  Schreib heute drei Dinge auf.

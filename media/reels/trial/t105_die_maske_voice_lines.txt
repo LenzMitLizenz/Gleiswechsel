@@ -1,0 +1,5 @@
+t105 Die Maske: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Wann nimmst du die Maske ab?
+3.4  Zwischen zwei Stockwerken.
+6.0  Weltweit verstecken 62 Prozent im Job einen Teil von sich.
+11.4  Sag heute: Gerade ist es viel.

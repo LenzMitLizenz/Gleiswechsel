@@ -1,0 +1,4 @@
+<!DOCTYPE html><meta charset="utf-8">
+<canvas id=c width=1080 height=1920></canvas><script src=three.min.js></script><script src=film.js></script><script>
+const ready=Promise.all([700,800].map(w=>document.fonts.load(w+' 80px "Inter"'))).then(()=>{window.F=createFilm(THREE,1080,1920,c);return 1});
+const shot=(t,q)=>{F.draw(t);return c.toDataURL('image/jpeg',q).slice(23)}</script>
