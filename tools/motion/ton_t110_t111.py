@@ -5,7 +5,7 @@ from scipy.signal import butter, sosfilt
 K=sys.argv[1]; SR=44100; DUR=14.5; N=int(SR*(DUR+3)); rng=np.random.default_rng(int(K[1:]))
 CFG={'t110':('t110_ein_teil_klemmt','puls','3.05,8.05,9.1,11.75','7.7'),'t111':('t111_normalbetrieb','pizz','3.5,5.0,7.75,11.9','7.0')}
 name,sty,hits,turn=CFG[K]
-V={'t110':(.3,1.7),'t111':(0,0)}[K]
+V={'t110':(.3,1.7),'t111':(.1,1.4)}[K]
 def run(c): return subprocess.run(c,shell=True,capture_output=True,text=True,check=True)
 run(f'python3 music5.py {sty} {DUR} {K}/m.wav {hits} {turn} {K[1:]}')
 run(f'ffmpeg -y -i {K}/m.wav -af "{'acompressor=threshold=-26dB:ratio=3:attack=3:release=140,' if K else ''}acompressor=threshold=-24dB:ratio=2.5:attack=25:release=350:makeup=2,highpass=f=80,equalizer=f=150:t=q:w=1:g=-6,equalizer=f=1200:t=q:w=1.2:g=3,lowpass=f=8500,loudnorm=I=-16:TP=-2:LRA=6" -ar {SR} {K}/mb.wav')
