@@ -1,36 +1,37 @@
 // t108 Drei Wörter zu viel. Ein Papierflieger soll über die Lücke. «vielleicht», «nur», «kurz» hängen dran, er stürzt ab. Wende: ohne Anhang fliegt er rüber.
 function createFilm(THREE,W,H,canvas){
 const G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',WH='#FFFFFF';
+const V2=/b2/.test(location.search); // B.2: Grund Nachtblau statt Blau
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ez=v=>{v=clamp(v);return v*v*v*(v*(6*v-15)+10)},io=(t,a,b)=>ez((t-a)/(b-a)),mix=(a,b,u)=>a+(b-a)*u;
 const back=v=>{v=clamp(v);const c=1.5;return 1+(c+1)*Math.pow(v-1,3)+c*Math.pow(v-1,2)};
-const gl=document.createElement('canvas');const r=new THREE.WebGLRenderer({canvas:gl,antialias:true,preserveDrawingBuffer:true});r.setSize(W,H,false);r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;r.setClearColor(G);
+const gl=document.createElement('canvas');const r=new THREE.WebGLRenderer({canvas:gl,antialias:true,preserveDrawingBuffer:true});r.setSize(W,H,false);r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;r.setClearColor(V2?G:'#3C57C9');
 const s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,W/H,.5,120);
-s.add(new THREE.HemisphereLight(0xeef2f6,0x33465f,1.5));const su=new THREE.DirectionalLight(0xffffff,2.1);su.position.set(-5,12,9);su.castShadow=true;su.shadow.mapSize.set(2048,2048);Object.assign(su.shadow.camera,{left:-10,right:10,top:9,bottom:-9,near:1,far:40});su.shadow.radius=5;su.shadow.bias=-.0006;s.add(su);
+s.add(new THREE.HemisphereLight(0xeef2f6,0xffffff,2.0));const su=new THREE.DirectionalLight(0xffffff,2.1);su.position.set(-5,12,9);su.castShadow=true;su.shadow.mapSize.set(2048,2048);Object.assign(su.shadow.camera,{left:-10,right:10,top:9,bottom:-9,near:1,far:40});su.shadow.radius=5;su.shadow.bias=-.0006;s.add(su);
 const M=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.85,...o});
 const FY=-3.6,EX=2.7;
 const box=(w,h,d,m,x,y,z,p=s)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);b.position.set(x,y,z);b.castShadow=b.receiveShadow=true;p.add(b);return b};
-for(const q of[-1,1]){box(9,24,3.4,M(RA),q*(EX+4.5),-12.02,-1.1);box(9.06,.16,3.46,M(MU),q*(EX+4.5),.0,-1.1)}
-box(2*EX,20,5,M(PU),0,FY-10,-.6);box(30,40,.2,M(G,{roughness:1}),0,-24,-3.3);
+for(const q of[-1,1]){box(9,24,3.4,M('#FFB877'),q*(EX+4.5),-12.02,-1.1);box(9.06,.16,3.46,M('#FFE3C7'),q*(EX+4.5),.0,-1.1)}
+box(2*EX,20,5,M(V2?PU:'#5B7CFF'),0,FY-10,-.6);
 // Figuren
 function fig(x,d,col){const g=new THREE.Group();g.position.set(x,.08,0);s.add(g);
  const b=new THREE.Mesh(new THREE.CapsuleGeometry(.4,.75,8,28),M(col));b.position.y=1.02;b.castShadow=true;g.add(b);
- const k=new THREE.Mesh(new THREE.SphereGeometry(.36,32,24),M(MU));k.position.y=2.12;k.castShadow=true;g.add(k);
- const h=new THREE.Mesh(new THREE.SphereGeometry(.385,32,24,0,7,0,1.45),M(G));h.position.y=2.17;h.rotation.z=d*.35;g.add(h);
+ const k=new THREE.Mesh(new THREE.SphereGeometry(.36,32,24),M('#FFB877'));k.position.y=2.12;k.castShadow=true;g.add(k);
+ const h=new THREE.Mesh(new THREE.SphereGeometry(.385,32,24,0,7,0,1.45),M(V2?IN:G));h.position.y=2.17;h.rotation.z=d*.35;g.add(h);
  for(const z of[.13,.33]){const e=new THREE.Mesh(new THREE.SphereGeometry(.045,12,10),new THREE.MeshBasicMaterial({color:G}));e.position.set(d*(z<.2?.345:.2),2.1,z<.2?.13:.31);g.add(e)}
  for(const q of[-1,1]){const l=new THREE.Mesh(new THREE.CapsuleGeometry(.14,.3,6,12),M(IN));l.position.set(q*.19,.28,0);l.castShadow=true;g.add(l)}
- const arm=new THREE.Group();arm.position.set(0,1.45,.36);g.add(arm);const a=new THREE.Mesh(new THREE.CapsuleGeometry(.12,.62,6,14),M(col));a.position.x=d*.42;a.rotation.z=Math.PI/2;a.castShadow=true;arm.add(a);const ha=new THREE.Mesh(new THREE.SphereGeometry(.14,16,12),M(MU));ha.position.x=d*.86;arm.add(ha);
+ const arm=new THREE.Group();arm.position.set(0,1.45,.36);g.add(arm);const a=new THREE.Mesh(new THREE.CapsuleGeometry(.12,.62,6,14),M(col));a.position.x=d*.42;a.rotation.z=Math.PI/2;a.castShadow=true;arm.add(a);const ha=new THREE.Mesh(new THREE.SphereGeometry(.14,16,12),M('#FFB877'));ha.position.x=d*.86;arm.add(ha);
  return{g,arm,d}}
-const A=fig(-3.75,1,WH),B=fig(3.95,-1,IN);
+const A=fig(-3.75,1,WH),B=fig(3.95,-1,'#FFC533');
 // Flieger, Nase in +x
 const pl=new THREE.Group();s.add(pl);
 const tri=(a,b,c,m)=>{const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute([...a,...b,...c],3));g.computeVertexNormals();const q=new THREE.Mesh(g,m);q.castShadow=true;pl.add(q)};
-const pw=M(WH,{side:2,roughness:.7}),pm=M(LI,{side:2}),pk=M(MU,{side:2});
+const pw=M('#FFFFFF',{side:2,roughness:.7}),pm=M('#FFFFFF',{side:2}),pk=M('#DCE5EE',{side:2});
 for(const q of[1,-1]){tri([1.25,0,0],[-1.05,.1,.07*q],[-1.05,.34,.98*q],q>0?pw:pm);tri([1.25,0,0],[-1.05,.1,.07*q],[-.95,-.46,0],pk)}
 // Zettel mit Klammer
 const CW=1.94,CH=.56;
-const cards=['vielleicht','nur','kurz'].map((w,i)=>{const c=document.createElement('canvas');c.width=776;c.height=224;const x=c.getContext('2d');x.fillStyle=LI;x.fillRect(0,0,776,224);x.fillStyle=G;x.font='800 128px Inter';x.letterSpacing='-4px';x.textAlign='center';x.textBaseline='middle';x.fillText(w,425,108);
+const cards=['vielleicht','nur','kurz'].map((w,i)=>{const c=document.createElement('canvas');c.width=776;c.height=224;const x=c.getContext('2d');x.fillStyle='#FFC533';x.fillRect(0,0,776,224);x.fillStyle='#0B1A2E';x.font='800 128px Inter';x.letterSpacing='-4px';x.textAlign='center';x.textBaseline='middle';x.fillText(w,425,108);
  const tx=new THREE.CanvasTexture(c);tx.colorSpace=THREE.SRGBColorSpace;tx.anisotropy=8;const g=new THREE.Group();s.add(g);
- const mm=[LI,LI,LI,LI].map(q=>M(q));const m=new THREE.Mesh(new THREE.BoxGeometry(CW,CH,.05),[...mm,new THREE.MeshBasicMaterial({map:tx}),M(MU)]);m.castShadow=true;g.add(m);
+ const mm=['#FFC533','#FFC533','#FFC533','#FFC533'].map(q=>M(q));const m=new THREE.Mesh(new THREE.BoxGeometry(CW,CH,.05),[...mm,new THREE.MeshBasicMaterial({map:tx}),M(MU)]);m.castShadow=true;g.add(m);
  const cv=new THREE.CatmullRomCurve3([[-.07,-.14],[-.07,.2],[0,.27],[.07,.2],[.07,-.08],[.02,-.13],[-.03,-.08],[-.03,.12]].map(([a,b])=>new THREE.Vector3(a-.8,b+CH/2,.06)));const k=new THREE.Mesh(new THREE.TubeGeometry(cv,60,.02,8),M(IN,{metalness:.3,roughness:.4}));g.add(k);return g});
 // Flugbahnen
 const V=a=>new THREE.CatmullRomCurve3(a.map(([x,y])=>new THREE.Vector3(x,y,.55)),false,'centripetal');
@@ -47,7 +48,7 @@ const PAN=[[0,3.6,['«Ich wollte vielleicht','nur kurz fragen ...»']],[3.6,6.2,
 const c=canvas.getContext('2d');
 function text(t){c.textAlign='left';c.textBaseline='alphabetic';
  PAN.forEach(([a,b,l],i)=>{if(t<a||t>=b)return;const k=i==0?1:back((t-a)/.4),o=(i==0?1:clamp((t-a)/.22))*(i==3?1:clamp((b-t)/.12));
-  c.globalAlpha=o;c.fillStyle=WH;c.font='800 92px Inter';c.letterSpacing='-3.3px';l.forEach((q,j)=>{window.TW=Math.max(window.TW||0,c.measureText(q).width);c.fillText(q,i==0||i==2?(j?92:62):92,350+j*102+(1-k)*36)});c.globalAlpha=1});
+  c.globalAlpha=o;c.fillStyle='#FFFFFF';c.font='800 92px Inter';c.letterSpacing='-3.3px';l.forEach((q,j)=>{window.TW=Math.max(window.TW||0,c.measureText(q).width);c.fillText(q,i==0||i==2?(j?92:62):92,350+j*102+(1-k)*36)});c.globalAlpha=1});
  if(t>12.2){const k=back((t-12.2)/.4),y=1336+(1-k)*30;c.globalAlpha=clamp((t-12.2)/.25);c.beginPath();c.roundRect(96,y,888,108,18);c.fillStyle=GR;c.fill();
   c.fillStyle=G;c.font='800 40px Inter';c.letterSpacing='-1px';c.fillText('Link in der Bio',136,y+68);c.strokeStyle=G;c.lineWidth=7;c.lineCap='butt';c.lineJoin='miter';c.beginPath();c.moveTo(880,y+54);c.lineTo(938,y+54);c.moveTo(922,y+38);c.lineTo(938,y+54);c.lineTo(922,y+70);c.stroke();c.globalAlpha=1}}
 function plane(t){ // Lage des Fliegers
