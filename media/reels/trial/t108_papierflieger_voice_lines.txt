@@ -1,0 +1,5 @@
+t108 Drei Wörter zu viel: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Ich wollte vielleicht nur kurz fragen ...
+3.6  Drei Wörter zu viel.
+6.2  Ich möchte über meinen Lohn reden.
+9.8  Sag den Satz heute einmal laut.

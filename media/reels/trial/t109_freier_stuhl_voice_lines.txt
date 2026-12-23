@@ -1,0 +1,5 @@
+t109 Der freie Stuhl: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Du kommst rein. Es wird still.
+3.4  Liegt es am Job? Oder am Tisch?
+7.3  Dann rückt jemand den Stuhl.
+10.4  Halt heute jemandem den Platz frei.
