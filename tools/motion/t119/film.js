@@ -53,11 +53,11 @@ const gn=new THREE.InstancedMesh(new THREE.BoxGeometry(.05,.05,.05),new THREE.Me
 // Fragezeichen
 const qb=new THREE.Group();s.add(qb);const qs=new THREE.Shape();qs.absarc(0,0,.62,0,Math.PI*2);const qd=add(new THREE.ExtrudeGeometry(qs,{depth:.1,bevelEnabled:true,bevelSize:.03,bevelThickness:.03,bevelSegments:3,curveSegments:40}),M(G),0,0,0,qb);
 const qt=add(new THREE.PlaneGeometry(.95,.95),new THREE.MeshBasicMaterial({map:mk('?',300,300,270,WH,G)}),0,0,.14,qb);qt.castShadow=false;add(new THREE.SphereGeometry(.12,20,14),M(G),-.5,-.62,.05,qb);
-const PAN=[[0,3.5,['Zu salzig.','Wann willst du','das wissen?'],WH,102],[3.6,7.1,['Einer fragt nach','dem ersten Teller.'],G,102],[7.2,11.05,['Der andere erfährt','es nach zwölf','Monaten.'],G,100],[11.2,15.1,['Frag heute: «Was kann','ich anders machen?»'],WH,82]];
+const PAN=[[0,3.95,['Zu salzig.','Wann willst du','das wissen?'],WH,102],[4.05,7.1,['Einer fragt','sofort nach.'],G,118],[7.2,11.05,['Der andere erfährt','es nach zwölf','Monaten.'],G,100],[11.2,15.1,['Frag heute: «Was kann','ich anders machen?»'],WH,82]];
 const DUR=15,FL=i=>7.35+i*.27; // Blatt i=0..10 -> Monat i+2
 const v=new THREE.Vector3();
 function draw(t){
- const lite=io(t,3.4,3.85)*(1-io(t,10.95,11.35));bg.copy(cP).lerp(cL,lite);wallM.color.copy(cG).lerp(cW,lite);flM.color.copy(cP).lerp(cM,lite);pM.color.copy(cR).lerp(cM,lite);raM.color.copy(cI).lerp(cM,lite);tM.color.copy(cM).lerp(cW,Math.max(lite,io(t,11,11.5)));
+ const lite=io(t,3.85,4.2)*(1-io(t,10.95,11.35));bg.copy(cP).lerp(cL,lite);wallM.color.copy(cG).lerp(cW,lite);flM.color.copy(cP).lerp(cM,lite);pM.color.copy(cR).lerp(cM,lite);raM.color.copy(cI).lerp(cM,lite);tM.color.copy(cM).lerp(cW,Math.max(lite,io(t,11,11.5)));
  cM1.color.copy(cR).lerp(cI,lite);const gq=io(t,5.75,6.35);cM2.color.copy(cR).lerp(cI,lite).lerp(cGr,gq);cM2.emissive.copy(cGr);cM2.emissiveIntensity=.22*gq;
  const end=io(t,10.9,11.5);A.sk.color.copy(cA).lerp(cM,end);B.sk.color.copy(cA).lerp(cW,end);
  // Salzen: beide 0..2.0, links weiter in jedem Monat
