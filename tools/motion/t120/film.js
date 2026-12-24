@@ -1,4 +1,4 @@
-// t120 Pause zerlegt. Ein Sandwich geht auf, die Schichten sind Unterbrüche und fliegen weg, übrig bleibt trockenes Brot. Wende: Käse und grüner Salat fallen hinein, es wird gegessen.
+// t120 Pause zerlegt. Ein Sandwich geht auf, die Schichten sind Unterbrüche und fliegen weg, übrig bleibt trockenes Brot. Wende: Käse und grüner Salat fallen hinein, es wird gegessen. v2: Brot weiss ab der Wendung.
 function createFilm(THREE,W,H,canvas){
 const G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',AP='#FFB38A',WH='#ffffff';
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>{x=clamp(x);return x*x*x*(x*(6*x-15)+10)},io=(t,a,b)=>ez((t-a)/(b-a)),mix=(a,b,u)=>a+(b-a)*u;
@@ -19,7 +19,7 @@ function text(t,PAN,BT){c.textAlign='left';c.textBaseline='alphabetic';const n=P
  if(t>BT){const k=back((t-BT)/.4),y=1336+(1-k)*30;c.globalAlpha=clamp((t-BT)/.25);c.fillStyle=GR;c.beginPath();c.roundRect(96,y,888,108,18);c.fill();
   c.fillStyle=G;c.font='800 42px Inter';c.letterSpacing='-1px';c.fillText('Link in der Bio',136,y+69);c.strokeStyle=G;c.lineWidth=7;c.beginPath();c.moveTo(880,y+54);c.lineTo(938,y+54);c.moveTo(922,y+38);c.lineTo(938,y+54);c.lineTo(922,y+70);c.stroke();c.globalAlpha=1}}
 // Sandwich in Schichten. w = Breite, d = Tiefe
-const DUR=14.5,SW=3.5,SD=2.5;
+const DUR=15,SW=3.5,SD=2.5;
 const ta=new THREE.Mesh(new THREE.PlaneGeometry(90,60).rotateX(-Math.PI/2),new THREE.ShadowMaterial({color:'#0B1A2E',opacity:.22}));ta.position.y=-.22;ta.receiveShadow=true;s.add(ta);
 function sh(w,d,rad,bite=0){const a=w/2,b=d/2,q=new THREE.Shape();q.moveTo(-a+rad,-b);
  // Biss vorne rechts: drei Bögen
@@ -46,10 +46,12 @@ function salad(h,ph,bite){const n=260,m=10,pos=[],ix=[];for(let i=0;i<=n;i++){co
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setIndex(ix);g.computeVertexNormals();return g}
 const SAL=[0,1.05,1.65].map(b=>{const q=new THREE.Group();S.add(q);[.55,.5,.5].forEach((h,i)=>add(salad(h,i*2.1,b),saM,0,.18+i*.17,0,q));return q});
 const kv=[0,1].map(k=>[0,1.05,1.65].map(b=>{const m=add(ex(SW+.1,.24,SD+.08,.2,b,.07),kM,0,0,0,S);return m}));
-const PAN=[[0,3.85,['30 Minuten Pause.','Wie viele isst du?'],WH,104,0],[3.95,6.95,['Der Rest gehört','allen anderen.'],G,104],[7.1,10.4,['«Wer übernimmt,','wenn ich esse?»'],G,104],[10.6,14.6,['Frag das heute','dein Team.'],WH,108]];
-function draw(t){
+const PAN=[[0,4.15,['30 Minuten Pause.','Wie viele isst du?'],WH,104,0],[4.25,7.45,['Der Rest gehört','allen anderen.'],G,104],[7.6,10.9,['«Wer übernimmt,','wenn ich esse?»'],G,104],[11.05,15.1,['Frag das heute','dein Team.'],WH,108]];
+// v2: Zeit zwischen 2.0 und 4.2 gedehnt, damit Tafel 1 und 2 länger stehen (Lesetempo mit Reserve)
+const warp=t=>t<2.2?t:t<4.2?2.2+(t-2.2)*1.55/2:t-.45;
+function draw(T){const t=warp(T);
  const lite=io(t,3.75,4.15)*(1-io(t,10.3,10.75));bg.copy(cG).lerp(cP,0).lerp(cL,lite);ta.material.opacity=mix(.55,.2,lite);trM.color.copy(cGr).lerp(cR,io(t,10.3,10.9));trM.emissiveIntensity=.2*(1-io(t,10.3,10.9));
- brM.color.copy(cA).lerp(cW,io(t,10.35,10.85));
+ brM.color.copy(cA).lerp(cW,io(t,6.45,6.95));// v2: Brot wird weiss, bevor Grün kommt
  const op=[1.0,1.35,1.7].map(a=>back((t-a)/.55,1.1)*(t>a?1:0));
  // Schichten
  const by=.02;const gap=.28;
@@ -84,6 +86,6 @@ function draw(t){
  // Kamera
  const cy=mix(mix(mix(.9,1.9,io(t,1.0,2.2)),.7,io(t,5.2,6.6)),1.0,io(t,7.0,7.7)),D=mix(mix(mix(17.2,20.5,io(t,1.0,2.2)),16.2,io(t,5.2,6.6)),19.4,io(t,7.0,7.7)),en=io(t,10.4,11.4);
  const el=mix(.36,.42,io(t,7,8)),dd=D+en*2.4;cam.position.set(0,cy+Math.sin(el)*dd,Math.cos(el)*dd);cam.lookAt(0,cy,0);cam.setViewOffset(W,H,0,mix(-130,70,en),W,H);
- r.render(s,cam);c.drawImage(gl,0,0);text(t,PAN,11.9);
- if(t<3.85){c.globalAlpha=clamp((3.85-t)/.12);c.fillStyle=MU;c.font='500 34px Inter';c.letterSpacing='0px';c.fillText('Beispiel',96,530);c.globalAlpha=1}}
+ r.render(s,cam);c.drawImage(gl,0,0);text(T,PAN,12.35);
+ if(T<4.15){c.globalAlpha=clamp((4.15-T)/.12);c.fillStyle=MU;c.font='500 34px Inter';c.letterSpacing='0px';c.fillText('Beispiel',96,530);c.globalAlpha=1}}
 return{draw,DUR}}
