@@ -177,7 +177,7 @@ function camSet(t){const yw=.03*Math.sin(t*.6),sh=[[SRUN,.05],[CLAP,.06]].reduce
 function draw3d(t){pose(t);camSet(t);ren.render(scene,cam)}
 const mk=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return c},cv=mk(),x=cv.getContext('2d'),tc=mk(),y=tc.getContext('2d');document.body.append(cv);
 function comp(t){draw3d(t);y.fillStyle=NB;y.fillRect(0,0,W,H);y.drawImage(ren.domElement,0,0)}
-const TX=[[0,4.15,['Wer hört jeden Abend','von deinem Job?'],92],[4.2,7.72,['Nur im Job','weiss es niemand.'],108],[7.8,10.85,['«Können wir','das ändern?»'],116],[END,99,['Sag heute einen','Satz im Job.'],108]];
+const TX=[[0,3.98,['Wer hört jeden Abend','von deinem Job?'],92],[4.02,7.72,['Nur im Job','weiss es niemand.'],108],[7.8,10.85,['«Können wir','das ändern?»'],116],[END,99,['Sag heute einen','Satz im Job.'],108]];
 function draw2d(t){TX.forEach(([a,b,l,fs],i)=>{const o=(a?ss(a,a+.16,t):1)*(1-ss(b-.14,b,t));if(o<=0)return;const k=a?eo((t-a)/.3):1;x.globalAlpha=o;x.fillStyle=WH;x.font=`800 ${fs}px Inter`;x.letterSpacing=-fs*.035+'px';l.forEach((s,j)=>x.fillText(s,92,(i<3?344:322)+j*fs*1.04+(1-k)*30));x.globalAlpha=1});
  const k=t>12.4?back((t-12.4)/.35):0;if(k>0){x.save();x.translate(540,1392);x.scale(k,k);x.fillStyle=GR;x.beginPath();x.roundRect(-448,-58,896,116,18);x.fill();x.fillStyle=NB;x.font='800 46px Inter';x.letterSpacing='-1.2px';x.fillText('Link in der Bio',-404,16);x.strokeStyle=NB;x.lineWidth=9;x.lineCap=x.lineJoin='round';x.beginPath();x.moveTo(330,0);x.lineTo(398,0);x.moveTo(376,-21);x.lineTo(398,0);x.lineTo(376,21);x.stroke();x.restore()}}
 window.frame=(t,sub=1)=>{for(let i=0;i<sub;i++){comp(Math.max(0,t+(i-(sub-1)/2)*(.5/30)/sub));x.globalAlpha=1/(i+1);x.drawImage(tc,0,0)}x.globalAlpha=1;draw2d(t)};
