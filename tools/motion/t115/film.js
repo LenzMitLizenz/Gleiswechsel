@@ -1,6 +1,6 @@
 // t115 Zwei Stunden früher. Die Anzeige springt von 07:00 auf 05:00, der Zug fährt ohne die Person ab. Dann dasselbe im Job: ihre Schicht springt auf dem Dienstplan hin und her, sie rennt nach. Wende: der Plan rastet ein und wird grün.
 function createFilm(THREE,W,H,canvas){
-const DUR=14.5,G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',AP='#FFB38A',WH='#ffffff';
+const DUR=15,G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',AP='#FFB38A',WH='#ffffff';
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>{x=clamp(x);return x*x*x*(x*(6*x-15)+10)},io=(t,a,b)=>ez((t-a)/(b-a)),mix=(a,b,u)=>a+(b-a)*u;
 const back=(x,c=1.4)=>{x=clamp(x);return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const gl=document.createElement('canvas');gl.width=W;gl.height=H;
@@ -44,29 +44,34 @@ const haar=add(new THREE.SphereGeometry(.355,32,20,0,6.3,0,1.45),lM,0,2.12,-.03,
 const arm=[-1,1].map(q=>{const a=new THREE.Group();a.position.set(q*.42,1.5,0);up.add(a);add(new THREE.CapsuleGeometry(.105,.66,6,14),aM,0,-.36,0,a);return a});
 const leg=[-1,1].map(q=>{const a=new THREE.Group();a.position.set(q*.18,.66,0);fg.add(a);add(new THREE.CapsuleGeometry(.125,.42,6,14),lM2,0,-.32,0,a);return a});
 const tas=new THREE.Group();tas.position.set(0,-.78,0);arm[1].add(tas);add(rg(.7,.5,.26,.1),M(WH),0,-.28,0,tas);add(new THREE.TorusGeometry(.17,.035,8,20,3.15),M(MU),0,-.03,0,tas);
-const PAN=[[0,3.8,['Was wäre, wenn','dein Zug','früher fährt?'],WH,100],[3.9,6.95,['Beim Dienstplan','heisst das','«flexibel».'],G,100],[7.05,10.5,['«Ab wann ist','der Plan fix?»'],G,110],[10.65,14.6,['Frag das vor dem','nächsten Plan.'],WH,100]];
+const PAN=[[0,4.12,['Was wäre, wenn','dein Zug','früher fährt?'],WH,100],[4.12,7.5,['Beim Dienstplan','heisst das','«flexibel».'],G,100],[7.5,11.25,['«Ab wann ist','der Plan fix?»'],G,110],[11.25,15.1,['Frag das vor dem','nächsten Plan.'],WH,100]];
 const c=canvas.getContext('2d');
 function text(t){c.textAlign='left';c.textBaseline='alphabetic';
- PAN.forEach(([a,b,l,col,fs],i)=>{if(t<a||t>=b)return;const k=i==0?1:back((t-a)/.4),o=(i==0?1:clamp((t-a)/.2))*(i==3?1:clamp((b-t)/.12));
+ PAN.forEach(([a,b,l,col,fs],i)=>{if(t<a||t>=b)return;const k=i==0||i==3?1:back((t-a)/.4),o=(i==0||i==3?1:clamp((t-a)/.12))*(i==3?1:clamp((b-t)/(i==2?.001:.1)));
   c.globalAlpha=o;c.fillStyle=col;c.font=`800 ${fs}px Inter`;c.letterSpacing=(-fs*.035)+'px';l.forEach((x,j)=>c.fillText(x,92,345+j*fs*1.08+(1-k)*36));c.globalAlpha=1});
- if(t>11.9){const k=back((t-11.9)/.4),y=1336+(1-k)*30;c.globalAlpha=clamp((t-11.9)/.25);c.fillStyle=GR;c.beginPath();c.roundRect(96,y,888,108,18);c.fill();
+ if(t>12.2){const k=back((t-12.2)/.4),y=1336+(1-k)*30;c.globalAlpha=clamp((t-12.2)/.25);c.fillStyle=GR;c.beginPath();c.roundRect(96,y,888,108,18);c.fill();
   c.fillStyle=G;c.font='800 42px Inter';c.letterSpacing='-1px';c.fillText('Link in der Bio',136,y+69);c.strokeStyle=G;c.lineWidth=7;c.beginPath();c.moveTo(880,y+54);c.lineTo(938,y+54);c.moveTo(922,y+38);c.lineTo(938,y+54);c.lineTo(922,y+70);c.stroke();c.globalAlpha=1}}
 const C=x=>new THREE.Color(x),cG=C(G),cL=C(LI),cP=C(PU),cW=C(WH),cR=C(RA),cM=C(MU);
 // Sprünge der Schicht: [Zeit, von, nach]
 const HOP=[[4.35,1,4],[5.35,4,0],[6.35,0,3]];
-function draw(t){
- const lite=io(t,3.7,4.0)*(1-io(t,10.42,10.7));bg.copy(cG).lerp(cL,lite);flM.color.copy(cP).lerp(cW,lite);bedM.color.copy(cR).lerp(cL,lite);kante.color.copy(cW).lerp(cM,lite);
+// v2 (Kritiker 24.12.): harter Schnitt ins Schlussbild bei 11.25 s, längere Tafeln, Haut ab der Wendung weiss, im Schlussbild steht die Person ruhig am Perron
+const TM=[[0,0],[4.05,3.7],[7.45,7.0],[11.25,10.4],[15,14.15]],CUT=11.25;
+const map=t=>{for(let i=1;i<TM.length;i++)if(t<=TM[i][0]){const[a,p]=TM[i-1],[b,q]=TM[i];return p+(q-p)*(t-a)/(b-a)}return 14.15};
+const cAP=C(AP);
+function draw(T0){const zu=T0>=CUT-1e-6;const t=zu?Math.max(10.4,map(T0)):Math.min(10.399,map(T0));
+ aM.color.copy(cAP).lerp(cW,io(t,6.7,7.0));
+ const lite=io(t,3.7,4.0)*(zu?0:1);bg.copy(cG).lerp(cL,lite);flM.color.copy(cP).lerp(cW,lite);bedM.color.copy(cR).lerp(cL,lite);kante.color.copy(cW).lerp(cM,lite);
  // Zug: weg 0.7 bis 3.6, zurück 10.4 bis 12.0
  const u=Math.max(0,t-.75);let zx=t<6?5.5+.35*u*u*1.0+1.9*u*u*u*.55:mix(-34,5.5,1-Math.pow(1-clamp((t-10.2)/2.0),3));
- zug.visible=t<4.2||t>10.2;zug.position.set(zx,Math.sin(t*23)*.012*clamp(u)*(t<6?1:0),0);
+ zug.visible=t<4.2||zu;zug.position.set(zx,Math.sin(t*23)*.012*clamp(u)*(t<6?1:0),0);
  gleis.visible=true;
  // Anzeige
- const as=1-io(t,3.45,3.8)+io(t,10.4,10.8);anz.visible=as>.01;anz.scale.setScalar(Math.max(.01,as));anz.position.set(t<6?-1.1:0,0,t<6?-.75:-.75);
+ const as=1-io(t,3.45,3.8)+(zu?1:0);anz.visible=as>.01;anz.scale.setScalar(Math.max(.01,as));anz.position.set(t<6?-1.1:0,0,t<6?-.75:-.75);
  const fl=clamp((t-.45)/.3);klapp.rotation.x=t<6?(fl<.5?fl*Math.PI:(fl-1)*Math.PI):0;const f5=fl>=.5&&t<6;t5.visible=f5;t7.visible=!f5;
  const ws=t<1.6&&t>.7?Math.sin((t-.7)*26)*.05*Math.exp(-(t-.7)*4):0;tafel.rotation.z=ws;
- weg.visible=t>10.5;const wu=io(t,10.6,11.9);weg.scale.x=Math.max(.001,wu);weg.position.x=-30+30*wu;
+ weg.visible=zu;const wu=io(t,10.6,11.9);weg.scale.x=Math.max(.001,wu);weg.position.x=-30+30*wu;
  // Plan
- const ps=back((t-3.6)/.55,1.1)*(t>3.6?1:0)*(1-io(t,10.25,10.6));plan.visible=ps>.01;plan.scale.setScalar(Math.max(.01,ps*.93));
+ const ps=back((t-3.6)/.55,1.1)*(t>3.6?1:0)*(zu?0:1);plan.visible=ps>.01;plan.scale.setScalar(Math.max(.01,ps*.93));
  let ruck=0;HOP.forEach(h=>{const q=t-h[0]-.42;if(q>0)ruck+=Math.exp(-q*8)*Math.sin(q*30)*.05});const kl=t-7.25;if(kl>0)ruck+=Math.exp(-kl*7)*Math.sin(kl*28)*.09;
  plan.position.set(0,4.27+ruck,-.6);plan.rotation.z=ruck*.25*(t<7.2?1:0);
  let mx=COL[1],my=0,mz=.28,mr=0;HOP.forEach(([a,p,q])=>{if(t>a){const v=io(t,a,a+.42);mx=mix(COL[p],COL[q],v);mz=.28+Math.sin(Math.PI*v)*1.0;my=Math.sin(Math.PI*v)*.55;mr=-Math.sin(Math.PI*2*v)*.25*Math.sign(q-p)}});
@@ -82,11 +87,11 @@ function draw(t){
   HOP.forEach(([a,p,q])=>{const A=a+.22,B=a+.86;if(t>A){px=mix(COL[p]*.92,COL[q]*.92,io(t,A,B));run=vel(A,B);d=Math.sign(q-p)}});
   face=d*Math.PI/2*.85*clamp(run*2.5)+Math.PI*.9*(d>0?1:-1)*(1-clamp(run*2.5))*(t<7?1:1-io(t,7.9,8.5));arr=clamp(run*2)*(1);
   if(t>7){face=mix(Math.PI*.9,.15,io(t,7.7,8.3));if(t>8.8){const v=t-8.8;face=mix(.15,-Math.PI/2*.8,io(t,8.7,9.1));px-=v*v*1.1+v*.8;run=.55*clamp(v*2)}}}
- fg.visible=t<10.3&&px>-6.5;fg.position.set(px,Math.abs(Math.sin(t*13))*.13*run,pz);fg.rotation.y=face;up.rotation.x=.2*run*(t<8.7?1:.2);
+ if(zu){px=-1.35;pz=1.2;run=0;arr=0;face=.35+.12*Math.sin(t*1.1)}fg.visible=px>-6.5;fg.position.set(px,Math.abs(Math.sin(t*13))*.13*run,pz);fg.rotation.y=face;up.rotation.x=.2*run*(t<8.7?1:.2);
  const seuf=io(t,7.5,7.9)*(1-io(t,8.1,8.5));up.scale.set(1+.03*seuf,1-.05*seuf,1+.03*seuf);
  const sw=Math.sin(t*13)*.95*run;leg.forEach((l,k)=>l.rotation.x=(k?1:-1)*sw);
  arm[0].rotation.set(mix(sw*.8,-2.5+Math.sin(t*20)*.2,arr),0,-.14-.1*arr);arm[1].rotation.set(-sw*.5,0,.14);tas.rotation.x=sw*.4;
- const e1=io(t,3.3,4.2),e2=io(t,10.2,11.2);const ang=mix(mix(-.62,.0,e1),-.5,e2)+.05*Math.sin(t*.5),D=mix(mix(23.5,24.5,e1),25.5,e2)-.6*io(t,7,8.5)*(1-e2),cy=mix(mix(2.4,3.35,e1),2.0,e2),el=mix(mix(2.6,1.0,e1),3.4,e2),cx=mix(mix(-.1,0,e1),0,e2);
+ const e1=io(t,3.3,4.2),e2=zu?1:0;const ang=mix(mix(-.62,.0,e1),-.5,e2)+.05*Math.sin(t*.5),D=mix(mix(23.5,24.5,e1),25.5,e2)-.6*io(t,7,8.5)*(1-e2),cy=mix(mix(2.4,3.35,e1),2.0,e2),el=mix(mix(2.6,1.0,e1),3.4,e2),cx=mix(mix(-.1,0,e1),0,e2);
  cam.position.set(cx+Math.sin(ang)*D,cy+el,Math.cos(ang)*D);cam.lookAt(cx,cy,0);cam.setViewOffset(W,H,0,mix(mix(-90,-70,e1),0,e2),W,H);
- r.render(s,cam);c.drawImage(gl,0,0);text(t)}
+ r.render(s,cam);c.drawImage(gl,0,0);text(T0)}
 return{draw,DUR}}
