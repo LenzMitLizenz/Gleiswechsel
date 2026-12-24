@@ -1,5 +1,0 @@
-t107 Ruhige Nacht: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
-0.0  Hattest du eine ruhige Nacht?
-3.1  Im Rapport steht: Nichts passiert.
-7.4  Nichts passiert, weil du überall warst.
-10.8  Sag heute im Rapport, was los war.

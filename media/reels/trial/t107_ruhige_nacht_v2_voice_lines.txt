@@ -1,0 +1,5 @@
+t107 Ruhige Nacht (v2): Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Nichts passiert. Weil du überall warst.
+3.95 Am Morgen: Ruhige Nacht gehabt?
+7.2  Das war nicht ruhig. Das warst du.
+11.35 Erzähl heute, was du verhindert hast. Link in der Bio.
