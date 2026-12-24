@@ -1,4 +1,4 @@
-// t116 Ein Wort fehlt. Hände halten ein Zeugnis, es geht in seine Teile auf. Übrig bleibt ein Satz mit einer Lücke, ohne das Wort sackt er ab. Wende: «stets» fällt hinein, der Satz richtet sich auf und wird Block um Block grün.
+// t116 Ein Wort fehlt (v2: Hook mit Folge, Tafel 2 steht 3.75 s). Hände halten ein Zeugnis, es geht in seine Teile auf. Übrig bleibt ein Satz mit einer Lücke, ohne das Wort sackt er ab. Wende: «stets» fällt hinein, der Satz richtet sich auf und wird Block um Block grün.
 function createFilm(THREE,W,H,canvas){
 const DUR=15,G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',AP='#FFB38A',WH='#ffffff';
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>{x=clamp(x);return x*x*x*(x*(6*x-15)+10)},io=(t,a,b)=>ez((t-a)/(b-a)),mix=(a,b,u)=>a+(b-a)*u;
@@ -29,15 +29,15 @@ const sz=new THREE.Group();s.add(sz);const X0=-2.75,BL=[['stets',3.0,2.3],['zu u
 const blo=BL.map(([w,b,y],i)=>{const g=new THREE.Group();sz.add(g);const m=M(i?G:GR,{emissive:GR,emissiveIntensity:0});const inn=new THREE.Group();inn.position.x=b/2;g.add(inn);add(rg(b,1.36,.5,.16),m,0,0,0,inn);const lw=lab(w,b,1.36,.78,i?WH:G,inn,.256),ld=lab(w,b,1.36,.78,G,inn,.258);return{g,m,lw,ld,b,y,i}});
 // Lücke: Rahmen aus Strichen
 const lu=new THREE.Group();sz.add(lu);const lM=M(IN);{const w=3.0,h=1.36;for(let i=0;i<8;i++)for(const y of[-h/2,h/2])add(new THREE.BoxGeometry(.24,.07,.07),lM,.18+i*(w-.36)/7,y,-.1,lu);for(let i=0;i<3;i++)for(const x of[0,w])add(new THREE.BoxGeometry(.07,.24,.07),lM,x,-.4+i*.4,-.1,lu)}
-const PAN=[[0,3.65,['Welches Wort','fehlt in deinem','Zeugnis?'],WH,104],[4.5,7.55,['Ohne «stets» klingt','Lob schwächer.'],G,96],[7.65,10.65,['«Können wir ‹stets›','ergänzen?»'],G,94],[10.85,15.1,['Lies heute diesen','einen Satz.'],WH,104]];
+const PAN=[[0,3.65,['Ein Wort weniger,','eine Note tiefer.'],WH,112],[3.95,7.7,['Ohne «stets» klingt','Lob schwächer.'],G,96],[8.02,11.0,['«Können wir ‹stets›','ergänzen?»'],G,94],[11.2,15.1,['Lies heute diesen','einen Satz.'],WH,104]];
 const c=canvas.getContext('2d');
 function text(t){c.textAlign='left';c.textBaseline='alphabetic';
  PAN.forEach(([a,b,l,col,fs],i)=>{if(t<a||t>=b)return;const k=i==0?1:back((t-a)/.4),o=(i==0?1:clamp((t-a)/.2))*(i==3?1:clamp((b-t)/.12));
   c.globalAlpha=o;c.fillStyle=col;c.font=`800 ${fs}px Inter`;c.letterSpacing=(-fs*.035)+'px';l.forEach((x,j)=>c.fillText(x,92,345+j*fs*1.08+(1-k)*36));c.globalAlpha=1});
- if(t>12.1){const k=back((t-12.1)/.4),y=1336+(1-k)*30;c.globalAlpha=clamp((t-12.1)/.25);c.fillStyle=GR;c.beginPath();c.roundRect(96,y,888,108,18);c.fill();
+ if(t>12.4){const k=back((t-12.4)/.4),y=1336+(1-k)*30;c.globalAlpha=clamp((t-12.4)/.25);c.fillStyle=GR;c.beginPath();c.roundRect(96,y,888,108,18);c.fill();
   c.fillStyle=G;c.font='800 42px Inter';c.letterSpacing='-1px';c.fillText('Link in der Bio',136,y+69);c.strokeStyle=G;c.lineWidth=7;c.beginPath();c.moveTo(880,y+54);c.lineTo(938,y+54);c.moveTo(922,y+38);c.lineTo(938,y+54);c.lineTo(922,y+70);c.stroke();c.globalAlpha=1}}
 const C=x=>new THREE.Color(x),cG=C(G),cL=C(LI),cGr=C(GR),cI=C(IN),cW=C(WH);
-function draw(t){
+function draw(T0){let t=T0<5.9?T0:T0<7.45?5.9+(T0-5.9)*1.2/1.55:T0-.35;// Mitte gedehnt, damit Tafel 2 lange genug steht
  const lite=io(t,3.5,3.8)*(1-io(t,10.58,10.85));bg.copy(cG).lerp(cL,lite);waM.color.copy(cG).lerp(cW,lite);wand.visible=lite>.02;
  // Zeugnis
  const ex=io(t,.75,2.0),wg=io(t,2.75,3.5),zu=t>10.6;const e=zu?1-io(t,10.7,11.8):ex,w=zu?1-io(t,10.6,11.5):wg;
@@ -48,15 +48,15 @@ function draw(t){
   if(i==5){m.color.copy(cG).lerp(cGr,zu?1:0);m.emissive.copy(cGr);m.emissiveIntensity=zu?.3:0;const q=zu?0:wg;g.scale.set(1+q*.6,1+q*2,1+q);g.position.z=z;}});
  hand.forEach((h,k)=>{const q=k?1:-1;const u=io(t,.7,1.5);h.visible=t<1.7;h.position.set(q*(2.25+u*5),-2.15-u*3+.05*Math.sin(t*2),-.35);h.rotation.z=0});
  // Satz
- sz.visible=t>3.5&&t<10.95;const sag=io(t,5.2,6.0)*(1-back((t-7.5)/.45,2.2)*(t>7.5?1:0));const aus=io(t,10.5,10.9);
+ sz.visible=t>3.36&&t<10.95;const sag=io(t,5.2,6.0)*(1-back((t-7.5)/.45,2.2)*(t>7.5?1:0));const aus=io(t,10.5,10.9);
  sz.position.set(0,-1.35,0);sz.scale.setScalar(Math.max(.01,1-aus));sz.rotation.set(-.08,.16*Math.sin(t*.55-2.4),0);
  const hit=t>7.5?Math.exp(-(t-7.5)*6)*Math.sin((t-7.5)*24):0;
  blo.forEach(({g,m,lw,ld,b,y,i})=>{
-  if(i){const a=3.55+i*.14,k=back((t-a)/.4)*(t>a?1:0);g.visible=k>.01;g.scale.set(Math.max(.01,k),Math.max(.01,k),1);
+  if(i){const a=3.36+i*.05,k=back((t-a)/.28)*(t>a?1:0);g.visible=k>.01;g.scale.set(Math.max(.01,k),Math.max(.01,k),1);
    g.position.set(X0+sag*.12*(i-1),y-sag*[0,.1,.26,.42][i]-hit*.16*(4-i)*.5,-sag*.3);g.rotation.z=-sag*[0,.05,-.035,.06][i]+Math.sin(t*2.3+i)*.006*sag;g.rotation.x=-.35*sag;
    const gu=t>7.7+i*.2?1:0,pu=Math.sin(Math.PI*clamp((t-7.55-i*.2)/.4));g.position.z+=pu*.45;m.color.copy(cG).lerp(cI,sag*.85*(1-gu)).lerp(cGr,gu);m.emissiveIntensity=.3*gu;lw.visible=gu<.5;ld.visible=gu>=.5}
   else{const v=clamp((t-7.08)/.42);g.visible=t>7.08;g.position.set(X0,y+(1-v*v)*8,(1-v)*2.2);g.rotation.z=(1-v)*.35;m.emissiveIntensity=.3;lw.visible=false;const sq=hit*.12;g.scale.set(1+sq,1-sq,1)}});
- lu.visible=t>3.7&&t<7.5;lu.position.set(X0,BL[0][2],0);const pl=1+.035*Math.sin((t-3.7)*6)*(t>4.4?1:0);lu.scale.set(back((t-3.7)/.4)*pl,pl,1);
+ lu.visible=t>3.45&&t<7.5;lu.position.set(X0,BL[0][2],0);const pl=1+.035*Math.sin((t-3.7)*6)*(t>4.4?1:0);lu.scale.set(back((t-3.45)/.3)*pl,pl,1);
  const D=mix(mix(22.5,21.6,io(t,0,3.4)),22.2,io(t,3.4,4))-.7*io(t,7.4,9)+.9*io(t,10.5,11.5);const cx=.25*Math.sin(t*.4);
- cam.position.set(cx,1.2,D);cam.lookAt(0,-.2,0);r.render(s,cam);c.drawImage(gl,0,0);text(t)}
+ cam.position.set(cx,1.2,D);cam.lookAt(0,-.2,0);r.render(s,cam);c.drawImage(gl,0,0);text(T0)}
 return{draw,DUR}}
