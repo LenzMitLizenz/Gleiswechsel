@@ -223,6 +223,13 @@ Thilo schickt Fundstücke im Chat «Ideen reinposten», Claude verarbeitet sie u
 - Unsere Version: Reel zeigt 1 von 5 Sätzen fürs Lohngespräch, zum Beispiel für die Antwort auf «kein Budget». Wer «SATZ» kommentiert, bekommt die Karte mit allen 5. Die Karte muss fertig sein, bevor das Reel rausgeht.
 - Messen (Vorschlag für den Analyst): Kommentare pro 100 Konten und Einträge auf der Warteliste, «SATZ» gegen «FAHRKARTE».
 
+**I05 Morgenwelle (fertiges Reel, 13 s)** | Status PARKIERT bis Thilo und Michael den neuen Look bestätigen. Nicht einplanen, nicht nachbauen.
+- Urteil Thilo 24.12.2026: viel besser als alles bisher. Gilt als Massstab für die Machart, nicht als Freigabe für Farben und Logo.
+- Ablauf: Nachtzug unter einer endlosen Reihe «Montag» / die Weiche klickt, das Gleis wird grün, der Morgen rollt durchs Tal, die Schilder kippen / die Kamera steigt senkrecht, die zwei Gleise werden zum Logo.
+- Texte: «Nächstes Jahr wieder so?» / «Oder du biegst ab.» / «Weniger Bewerbungen, die besser passen.» / «Zeit für einen Gleiswechsel.» / Link in der Bio.
+- Offen: Look aus dem Designbuch-Entwurf 2.0. Hook gilt nur bis 31.12., danach «Dieses Jahr wieder so?». Kein Schritt für heute. Nutzenversprechen gegen den Januar-Piloten prüfen.
+- Datei: Gleiswechsel_Reel_Morgen.mp4, liegt bei Thilo im Chat vom 24.12., noch nicht im Repo.
+
 ## Agenten-Team
 Siehe Claude Doc «Gleiswechsel Organisation».
 
