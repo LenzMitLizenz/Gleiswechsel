@@ -27,6 +27,7 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 - Farbwelten-Test (Thilo 24.12.2026): Reels der Vorproduktion ab t123 wechseln zwischen Nacht, Tag, Apricot, Himmel, Sonne und Flieder. t110 bis t122 bleiben wie gebaut (Nachtblau mit Apricot als Akzent). Gilt nur für diesen Vorrat, Abstimmung mit Michael offen.
 - IN ARBEIT t160 Was sagst du erst beim Kündigen, Rücklauf, 24.12.2026 23:20, von Hand (Thilo im Chat)
 - IN ARBEIT t161 Würdest du deinen Job nochmals nehmen, Hocker, 24.12.2026 23:20, von Hand (Thilo im Chat)
+- IN ARBEIT t162 Läuft dir dein Feierabend davon, Haus auf Beinen, 24.12.2026 23:40, Vorproduktion
 
 ## FERIENMODUS 19.12.2026 bis 3.1.2027 (Thilo 14.12.2026, gilt vor allen anderen Regeln)
 - **NEU 23.12. (Thilo), geht vor:** Januar-Pilot mit 5 Personen, 4 Wochen, kostenlos, ohne KI. Offen so sagen. Kein Preis, kein «Gründungsplatz», nirgends.
