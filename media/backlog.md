@@ -246,7 +246,7 @@ Thilo schickt Fundstücke im Chat «Ideen reinposten», Claude verarbeitet sie u
 Siehe Claude Doc «Gleiswechsel Organisation».
 
 ## Probleme
-- 24.12. 14:40 Chat mit Thilo: Der Prompt der Vorproduktion wurde um 14:32 versehentlich mit einer Fassung vom Vorabend überschrieben und aus Backlog und Filmcode wiederhergestellt (Farbwelten, Massstab t140, Vision und Ton). Der Lauf 14:27 war nicht betroffen. Regeln, die nur im alten Prompt standen, können fehlen: Thilo bitte prüfen.
+- 24.12. 14:32 Chat mit Thilo: Der Prompt der Vorproduktion wurde versehentlich mit einer Fassung vom Vorabend überschrieben (Farbabsatz «Look B.2», ohne Farbwelten, Massstab t140 und Hinweis Vision und Ton). NOCH NICHT repariert, wartet auf Thilos OK. Der Lauf 14:27 war nicht betroffen, der Lauf 15:27 schon, falls bis dahin nichts geändert ist. Die Zeilen von Thilo vom 24.12. in diesem Backlog sind neuer als der Prompt.
 - 24.12. 05:50 Planer: Kompass auf GitHub nicht lesbar (kein add_repo im Lauf), Lesefassung 0.14 benutzt. Buffer 10/10, keine Fehler. Eingeplant: K11 Sa 26.12. 07:30, «Die andere Treppe» Sa 26.12. 12:15.
 - 24.12. Planer: TON-CHECK nur für Repo-Dateien möglich (t99 max. Momentan -13.1). Buffer-Assets (Thilos Reels 25.12., 30.12., 31.12., 3.1., 7.1., Treppe) nicht messbar: Proxy sperrt buffer-media-uploads.s3.amazonaws.com.
 - 24.12. Planer, Widerspruch: Kompass 0.14 Kap. 7 nennt ab 4.1. 10 Reels/Woche (20:30 täglich, Mi/Fr/So 12:15), Auftrag sagt 7. Kompass gilt (Vorschlag), sofern bis 4.1. niemand widerspricht.
