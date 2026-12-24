@@ -96,7 +96,7 @@ function draw(t){
  const up=io(t,3.5,5.0),fw=io(t,6.9,9.6);
  const el=mix(mix(.56,.66,up),mix(.55,.40,en),fw),D=mix(mix(27.5,30,up),mix(24.5,21.8,en),fw),cz=mix(mix(-.4,-.3,up),mix(-2.4,-4.4,en),fw),cy=mix(0,1.0,Math.max(fw*.6,en)),az=mix(.10*Math.sin(t*.45),mix(-.16,-.42,en),fw);
  cam.position.set(Math.sin(az)*Math.cos(el)*D,cy+Math.sin(el)*D,cz+Math.cos(az)*Math.cos(el)*D);cam.lookAt(0,cy,cz);cam.setViewOffset(W,H,0,mix(mix(mix(-238,-238,up),-325,io(t,6.5,7.1)*(1-.45*fw)),-12,en),W,H);
- ME.bM.color.copy(cA).lerp(cW,en);YO.bM.color.copy(cI).lerp(cM,en);
+ ME.bM.color.copy(cA).lerp(cW,io(t,6.6,6.95));YO.bM.color.copy(cI).lerp(cM,en);
  r.render(s,cam);c.drawImage(gl,0,0);text(t,PAN,11.9);
 }
 return{draw,DUR}}
