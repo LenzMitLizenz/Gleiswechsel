@@ -24,6 +24,7 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
   9. **Thilo 24.12., gilt für jeden neuen Bildtext:** Immer Lösungen und Tipps, nummeriert. Reihenfolge: Hook, leichte Frage, ein Satz Einleitung, 3 bis 5 Tipps mit fertigen Sätzen in «», «Schick das der Person ...» mit Link in der Bio, Hashtags. Vorbild: t111.
   10. **Logo-Ende (Thilo 24.12., «gerne rebranden»):** Jedes Reel endet mit tools/motion/logo_ende/ (1.3 s, neues Logo): `python3 logo_ende.py reel.mp4 reel_logo.mp4`. Kein zweites Logo im Film selbst. Lehnt Michael das neue Logo ab: outro.html ändern, outro.py, dann logo_ende.py nochmals auf die Fassungen ohne _logo.
   11. Nicht farblos: mindestens ein grosses Ding in Blau #4F6BFF, Gelb #FFD257 oder Apricot #FF9A5C. Kleine Abweichungen vom Corporate Design sind laut Thilo in Ordnung.
+IN ARBEIT t146 Elefant im Stationszimmer, alle schweigen, er wird grösser, 24.12.2026 16:40, Vorproduktion
 - Farbwelten-Test (Thilo 24.12.2026): Reels der Vorproduktion ab t123 wechseln zwischen Nacht, Tag, Apricot, Himmel, Sonne und Flieder. t110 bis t122 bleiben wie gebaut (Nachtblau mit Apricot als Akzent). Gilt nur für diesen Vorrat, Abstimmung mit Michael offen.
 
 ## FERIENMODUS 19.12.2026 bis 3.1.2027 (Thilo 14.12.2026, gilt vor allen anderen Regeln)
