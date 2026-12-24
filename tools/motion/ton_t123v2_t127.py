@@ -4,7 +4,7 @@ from scipy.io import wavfile
 from scipy.signal import butter, sosfilt
 K=sys.argv[1]; SR=44100; DUR={'t123':15.0,'t127':15.0}[K]; N=int(SR*(DUR+3)); rng=np.random.default_rng(int(K[1:]))
 CFG={'t123':('t123_nur_acht_v2','marimba','1.99,4.38,7.51,9.41,12.15','9.36'),'t127':('t127_leiter_ohne_sprossen','pizz','1.49,3.19,5.72,8.15,9.05,9.95,11.25,12.2','7.7')}
-name,sty,hits,turn=CFG[K]; V={'t123':(0,-.4),'t127':(0,0)}[K]
+name,sty,hits,turn=CFG[K]; V={'t123':(0,-.4),'t127':(0,-.5)}[K]
 if len(sys.argv)>3: V=(float(sys.argv[2]),float(sys.argv[3]))
 def run(c): return subprocess.run(c,shell=True,capture_output=True,text=True,check=True)
 run(f'python3 music5.py {sty} {DUR} {K}/m.wav {hits} {turn} {K[1:]}')
