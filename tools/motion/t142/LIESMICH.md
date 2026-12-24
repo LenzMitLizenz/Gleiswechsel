@@ -1,0 +1,1 @@
+# t142 Auf Augenhöhe: Start wie bei t140 (LIESMICH.md dort). Schriften park800.ttf und Inter-Medium.otf liegen in ../t140/ und müssen in diesen Ordner kopiert werden. Neu hier: Massstabswechsel (Riesen 2.05, Held 0.36, am Schluss alle 1), Schnitte zwischen Frage und Reaktion in shot(t).
