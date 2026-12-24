@@ -1,10 +1,10 @@
-"""Ton für t117 und t118. Aufruf: python3 ton_t117_t118.py t117|t118 (im Ordner mit music5.py, sf/ und <tNN>/stumm.mp4). Baut Hauptdatei (Klangbank, Glättungskette) und _sfx (nur Effekte, -24 LUFS)."""
+"""Ton für t118 v2 und t128. Aufruf: python3 ton_t118v2_t128.py t118|t128 (im Ordner mit music5.py, sf/ und <tNN>/stumm.mp4). Baut Hauptdatei (Klangbank, Glättungskette) und _sfx (nur Effekte, -24 LUFS)."""
 import sys, subprocess, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, sosfilt
-K=sys.argv[1]; SR=44100; DUR={'t117':15.0,'t118':15.0}[K]; N=int(SR*(DUR+3)); rng=np.random.default_rng(int(K[1:]))
-CFG={'t117':('t117_zweite_wand','puls','1.24,4.6,7.35,9.7,12.35','7.3'),'t118':('t118_mitten_im_spiel_v2','lofi','1.42,5.48,8.35,9.15,12.35','8.3')}
-name,sty,hits,turn=CFG[K]; V={'t117':(0,0),'t118':(0,0)}[K]
+K=sys.argv[1]; SR=44100; DUR={'t118':15.0,'t128':15.0}[K]; N=int(SR*(DUR+3)); rng=np.random.default_rng(int(K[1:]))
+CFG={'t128':('t128_neue_kulisse','puls','2.75,3.95,5.0,7.8,8.85,12.05','7.8'),'t118':('t118_mitten_im_spiel_v2','lofi','1.42,5.48,8.35,9.15,12.35','8.3')}
+name,sty,hits,turn=CFG[K]; V={'t128':(0,0),'t118':(0,0)}[K]
 if len(sys.argv)>3: V=(float(sys.argv[2]),float(sys.argv[3]))
 def run(c): return subprocess.run(c,shell=True,capture_output=True,text=True,check=True)
 run(f'python3 music5.py {sty} {DUR} {K}/m.wav {hits} {turn} {K[1:]}')
@@ -16,15 +16,17 @@ def thump(f=75): t=T(.3); return np.sin(2*np.pi*(f*t+2*(1-np.exp(-t*20))))*np.ex
 def ping(f,d=.9): t=T(d); return (np.sin(2*np.pi*f*t)+.3*np.sin(4*np.pi*f*t))*np.exp(-t*5)*np.minimum(1,t/.012)
 def swish(d,f,p=.5): t=T(d)/d; return flt(rng.normal(0,1,len(t)),f)*np.where(t<p,np.sin(np.pi/2*t/p),np.cos(np.pi/2*(t-p)/(1-p)))**2
 def click(f): t=T(.07); return (np.sin(2*np.pi*f*t)*.7+flt(rng.normal(0,1,len(t)),3000)*.4)*np.exp(-t*60)*np.minimum(1,t/.003)
-if K=='t117':
-    for k in range(11): put(thump(120+k*4),.14+k*.11,.45); put(click(600),.14+k*.11,.25)
-    put(swish(.4,700,.4),4.3,.6); put(swish(1.7,600,.4),4.95,.9); put(thump(60),6.5,.8)
-    put(click(500),7.35,.6); put(thump(75),7.35,1.0); put(thump(120),8.13,.6)
-    put(swish(1.0,600,.4),8.35,.9); put(thump(60),9.3,.8)
-    put(swish(.5,1600,.6),9.5,.6)
-    for k,f in enumerate((523,659,784)): put(ping(f),9.72+k*.12,.13)
-    for k in range(4): put(thump(130),11.3+k*.25,.2)
-    put(ping(880),12.35,.08)
+if K=='t128':
+    for k in range(8): put(thump(135),.1+k*.35,.22)          # Schritte
+    put(click(500),2.75,.5); put(swish(.55,700,.7),3.38,.7)  # Tür, Fassade kippt
+    put(thump(55),3.95,1.0); put(thump(90),3.97,.6); put(click(350),4.05,.3)
+    put(click(500),5.0,.5); put(click(420),6.0,.45)          # Tür auf, Tür zu
+    for k in range(4): put(thump(135),6.12+k*.3,.22)
+    for k in range(3): put(click(700),7.38+k*.13,.45)        # Klopfen
+    put(click(500),7.78,.5); put(swish(.7,900,.4),7.85,.6)   # Tür auf, Boden rollt heraus
+    for k,f in enumerate((523,659,784)): put(ping(f),7.95+k*.13,.13)
+    for k in range(3): put(thump(140),8.9+k*.3,.2)
+    put(ping(880),12.05,.08)
 else:
     tok=lambda:(np.sin(2*np.pi*1150*T(.06))+.5*np.sin(2*np.pi*2300*T(.06)))*np.exp(-T(.06)*70)*np.minimum(1,T(.06)/.002)
     for R in((.05,.6,1.15,1.7),(4.0,4.45,4.9,5.35,5.8),(8.35,9.15)):
