@@ -116,7 +116,7 @@ const mk=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;retu
 function comp(t){draw3d(t);y.fillStyle=BG;y.fillRect(0,0,W,H);y.drawImage(ren.domElement,0,0)}
 const TX=[[0,3.85,['Wer von den vier','langweilt sich?'],108],[3.85,7.35,['Fast ein Viertel.','Mindestens manchmal.'],84],[7.45,10.95,['«Was kann ich','Neues lernen?»'],112],[11.0,99,['Frag das heute','dein Team.'],100]];
 function draw2d(t){TX.forEach(([a,b,l,fs],i)=>{const o=(a?ss(a,a+.16,t):1)*(1-ss(b-.14,b,t));if(o<=0)return;const k=a?eo((t-a)/.3):1;x.globalAlpha=o;x.fillStyle=NB;x.font=`800 ${fs}px Inter`;x.letterSpacing=-fs*.035+'px';l.forEach((s,j)=>x.fillText(s,92,(i==3?402:345)+j*fs*1.06+(1-k)*30));if(i==1){x.font='700 30px Inter';x.letterSpacing='-.3px';x.fillText('Angestellte in der Schweiz. Quelle: HR-Barometer 2024',94,496)}x.globalAlpha=1});
- const e=ss(11.0,11.25,t);if(e>0){x.globalAlpha=e;x.drawImage(LG,92,246,72,72);x.fillStyle=NB;x.font='800 40px Inter';x.letterSpacing='-1.2px';x.fillText('Gleiswechsel',182,296);x.globalAlpha=1}
+ const e=ss(11.0,11.25,t);if(e>0){x.globalAlpha=e;x.globalAlpha=1}
  const k=t>11.9?back((t-11.9)/.35):0;if(k>0){x.save();x.translate(540,1392);x.scale(k,k);x.fillStyle=NB;x.beginPath();x.roundRect(-448,-58,896,116,18);x.fill();x.fillStyle=WH;x.font='800 46px Inter';x.letterSpacing='-1.2px';x.fillText('Link in der Bio',-404,16);x.strokeStyle=WH;x.lineWidth=9;x.lineCap=x.lineJoin='round';x.beginPath();x.moveTo(330,0);x.lineTo(398,0);x.moveTo(376,-21);x.lineTo(398,0);x.lineTo(376,21);x.stroke();x.restore()}}
 const LG=new Image();
 window.frame=(t,sub=1)=>{for(let i=0;i<sub;i++){comp(Math.max(0,t+(i-(sub-1)/2)*(.5/30)/sub));x.globalAlpha=1/(i+1);x.drawImage(tc,0,0)}x.globalAlpha=1;draw2d(t)};

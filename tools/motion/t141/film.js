@@ -122,7 +122,7 @@ function comp(t){draw3d(t);y.fillStyle=BG;y.fillRect(0,0,W,H);if(t>CATCH){const[
 const TX=[[0,3.45,['Wo versteckt sich','dein Nein?']],[3.45,6.6,['«Kannst du das','auch noch?»']],[6.6,9.44,['Es ist nur','schüchtern.']],[9.6,12.72,['«Heute nicht.','Morgen gern.»']],[12.76,99,['Sag heute','einmal Nein.']]];
 const LG=new Image();
 function draw2d(t){TX.forEach(([a,b,l],i)=>{const o=(a?ss(a,a+.16,t):1)*(1-ss(b-.14,b,t));if(o<=0)return;const k=a?eo((t-a)/.3):1,Y=i==4?470:360,fs=112;x.globalAlpha=o;x.fillStyle=i>2?WH:NB;x.font=`800 ${fs}px Inter`;x.letterSpacing=-fs*.035+'px';l.forEach((s,j)=>x.fillText(s,92,Y+j*fs*1.06+(1-k)*30));x.globalAlpha=1});
- const e=ss(12.76,13.0,t);if(e>0){x.globalAlpha=e;x.drawImage(LG,92,254,84,84);x.fillStyle=WH;x.font='800 44px Inter';x.letterSpacing='-1.3px';x.fillText('Gleiswechsel',196,312);x.globalAlpha=1}
+ const e=ss(12.76,13.0,t);if(e>0){x.globalAlpha=e;x.globalAlpha=1}
  const k=t>13.2?back((t-13.2)/.35):0;if(k>0){x.save();x.translate(92+340,1384);x.scale(k,k);x.fillStyle=GR;x.beginPath();x.roundRect(-340,-58,680,116,18);x.fill();x.fillStyle=NB;x.font='800 46px Inter';x.letterSpacing='-1.2px';x.textAlign='left';x.fillText('Link in der Bio',-296,16);x.strokeStyle=NB;x.lineWidth=9;x.lineCap=x.lineJoin='round';x.beginPath();x.moveTo(222,0);x.lineTo(290,0);x.moveTo(268,-21);x.lineTo(290,0);x.lineTo(268,21);x.stroke();x.restore()}}
 window.frame=(t,sub=1)=>{for(let i=0;i<sub;i++){comp(Math.max(0,t+(i-(sub-1)/2)*(.5/30)/sub));x.globalAlpha=1/(i+1);x.drawImage(tc,0,0)}x.globalAlpha=1;draw2d(t)};
 window.jpg=(q=.93)=>cv.toDataURL('image/jpeg',q);

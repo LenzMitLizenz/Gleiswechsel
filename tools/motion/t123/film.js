@@ -48,7 +48,7 @@ function num(v){nx.fillStyle=G;nx.fillRect(0,0,768,396);nx.fillStyle=WH;nx.textA
 const CK=new THREE.Group();s.add(CK);add(new THREE.CylinderGeometry(.78,.78,.14,56).rotateX(Math.PI/2),M(G),0,0,0,CK);add(new THREE.CylinderGeometry(.66,.66,.1,56).rotateX(Math.PI/2),M(WH),0,0,.05,CK);
 for(let i=0;i<12;i++){const a=i/12*Math.PI*2;add(new THREE.BoxGeometry(.05,.05,.03),M(IN),Math.cos(a)*.54,Math.sin(a)*.54,.11,CK)}
 const hnd=(w,l)=>{const g=new THREE.Group();g.position.z=.13;CK.add(g);add(new THREE.BoxGeometry(w,l,.03),M(G),0,l/2-.05,0,g);return g};const h1=hnd(.08,.36),h2=hnd(.055,.55);
-const PAN=[[0,4.15,['100 Angestellte.','Wie viele sind','voll dabei?'],WH,100],[4.25,7.25,['Nur acht.'],WH,150],[7.38,10.72,['Wobei vergisst','du die Zeit?'],G,112],[10.82,15.1,['Schreib es auf.','Davon brauchst','du mehr.'],WH,104]];
+const PAN=[[0,4.15,['100 Angestellte.','Wie viele sind','voll dabei?'],WH,100],[4.25,7.25,['Nur acht.'],WH,150],[7.38,10.72,['Wobei vergisst','du die Zeit?'],G,112],[10.82,15.1,['Schreib es auf.','Davon mehr.'],WH,112]];
 const K=new THREE.Color();
 function draw(T){const t=tau(T);
  const lite=io(t,6.95,7.3)*(1-io(t,10.25,10.7)),en=io(t,10.3,11.3),c2=io(t,7.0,8.1);bg.copy(cG).lerp(cW,lite);wallM.color.copy(cG).lerp(cW,lite);flM.color.copy(cP).lerp(cL,lite);
@@ -65,7 +65,7 @@ function draw(T){const t=tau(T);
   hd.position.set(0,1.38-.12*sl,.02+.16*sl);hd.rotation.set(.62*sl*(1-.85*lookUp)-.12*ex*joy-.2*lookUp,he?.0:Math.sin(t*2+i)*.12*ex,0);
   arms.forEach(([p],k)=>{const q=k?1:-1,ar=ex*joy;p.rotation.set(-.25*sl,0,q*(.18+ar*(2.35+.3*Math.sin(ph+k*1.3))))});
   root.updateMatrixWorld(true);iB.setMatrixAt(i,bo.matrixWorld);iH.setMatrixAt(i,hf.matrixWorld);iR.setMatrixAt(i,ha.matrixWorld);arms.forEach(([,m],k)=>iA.setMatrixAt(i*2+k,m.matrixWorld));eyes.forEach((m,k)=>iE.setMatrixAt(i*2+k,m.matrixWorld));legs.forEach((m,k)=>iP.setMatrixAt(i*2+k,m.matrixWorld));
-  if(he)K.copy(cA).lerp(cW,io(t,8.75,9.12));else{K.copy(i%3?cW:cM);if(!e)K.lerp(cI,sl)}
+  if(he)K.copy(cA).lerp(cW,io(t,8.75,9.12));else{K.set(['#ffffff','#8EC5FF','#FFD166','#8FA3FF'][(i*7+Math.floor(i/10))%4]);if(!e)K.lerp(cI,sl)}
   iB.setColorAt(i,K);iA.setColorAt(i*2,K);iA.setColorAt(i*2+1,K);
   if(he)K.copy(cW);else K.copy(cW).lerp(cM,e?0:sl*.8);iH.setColorAt(i,K);K.copy(he?cG:i%2?cI:cR);iR.setColorAt(i,K);K.copy(cG);iE.setColorAt(i*2,K);iE.setColorAt(i*2+1,K);K.copy(cR);iP.setColorAt(i*2,K);iP.setColorAt(i*2+1,K);}
  for(const q of[iB,iH,iR,iA,iE,iP]){q.instanceMatrix.needsUpdate=true;q.instanceColor.needsUpdate=true}

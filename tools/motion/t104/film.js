@@ -6,7 +6,7 @@ const back=x=>{x=clamp(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(
 const gl=document.createElement('canvas');gl.width=W;gl.height=H;
 const r=new THREE.WebGLRenderer({canvas:gl,antialias:true,preserveDrawingBuffer:true});r.setSize(W,H,false);
 r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;r.outputColorSpace=THREE.SRGBColorSpace;
-const s=new THREE.Scene();s.background=new THREE.Color(G);
+const s=new THREE.Scene();s.background=new THREE.Color('#0F1C5C');
 const cam=new THREE.PerspectiveCamera(36,W/H,.5,90);
 s.add(new THREE.HemisphereLight(0xffffff,0x33465f,1.6));
 const sun=new THREE.DirectionalLight(0xffffff,2.5);sun.position.set(-6,13,9);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
@@ -19,7 +19,7 @@ const SW=6.2, PAR=-.9, off=[0,-2.6,2.6,5.2];
 const tx=(i,z)=>{if(!off[i])return 0;const e=PAR-0;const u=clamp((SW-z)/(SW-e));return off[i]*u*u*(3-2*u)};
 const END=-7.5;
 const ang=(i,z)=>Math.atan2(tx(i,z-.02)-tx(i,z+.02),.04);     // Richtung beim Fahren nach -z
-const railM=M(MU,{roughness:.4}), tieM=M(RA);
+const railM=M(MU,{roughness:.4}), tieM=M('#3A50C8');
 const tracks=[0,1,2,3].map(i=>{const g=new THREE.Group();const z0=i?SW:24;
  const n=Math.round((z0-END)/.62);const ties=new THREE.InstancedMesh(new THREE.BoxGeometry(1.5,.09,.24),tieM,n);const m=new THREE.Matrix4(),q=new THREE.Quaternion(),e=new THREE.Euler();
  for(let k=0;k<n;k++){const z=z0-k*.62-.3;e.set(0,-ang(i,z),0);q.setFromEuler(e);m.compose(new THREE.Vector3(tx(i,z),.05+i*.004,z),q,new THREE.Vector3(1,1,1));ties.setMatrixAt(k,m)}
@@ -31,25 +31,25 @@ const tracks=[0,1,2,3].map(i=>{const g=new THREE.Group();const z0=i?SW:24;
 const PICK=2, segs=[];const gm=new THREE.MeshBasicMaterial({color:GR});
 for(let z=SW+.4;z>=END;z-=.1){const b=new THREE.Mesh(new THREE.BoxGeometry(.3,.05,.125),gm);b.position.set(tx(PICK,z),.13,z);b.rotation.y=-ang(PICK,z);b.visible=false;s.add(b);segs.push(b)}
 // Schilder
-function sign(txt,x,z){const c=document.createElement('canvas');c.width=640;c.height=280;const k=c.getContext('2d');k.fillStyle=LI;k.fillRect(0,0,640,280);
+function sign(txt,x,z){const c=document.createElement('canvas');c.width=640;c.height=280;const k=c.getContext('2d');k.fillStyle='#FFD257';k.fillRect(0,0,640,280);
  k.fillStyle=G;k.font='800 '+(txt.length>5?158:178)+'px Inter';k.letterSpacing='-5px';k.textAlign='center';k.textBaseline='middle';k.fillText(txt,320,150);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;
- const g=new THREE.Group(),sd=M(LI);const p=new THREE.Mesh(new THREE.BoxGeometry(2.3,1.03,.12),[sd,sd,sd,sd,new THREE.MeshStandardMaterial({map:t,roughness:.8}),sd]);p.position.y=2.05;p.castShadow=true;g.add(p);
+ const g=new THREE.Group(),sd=M('#FFD257');const p=new THREE.Mesh(new THREE.BoxGeometry(2.3,1.03,.12),[sd,sd,sd,sd,new THREE.MeshStandardMaterial({map:t,roughness:.8}),sd]);p.position.y=2.05;p.castShadow=true;g.add(p);
  for(const q of[-.98,.98]){const l=box(.1,1.6,.1,M(IN));l.position.set(q,.8,-.02);g.add(l)}
  g.position.set(x,0,z);s.add(g);return g}
 const SZ=-4.2;const sg=[sign('Lohn',0,SZ),sign('Ferien',off[1],SZ),sign('Kurs',off[2],SZ),sign('Pensum',off[3],SZ)];
 // Schranke
 const bar=new THREE.Group();bar.position.set(-1.25,1.0,-2.0);s.add(bar);
-for(let k=0;k<7;k++){const b=box(.4,.22,.14,M(k%2?IN:'#ffffff'));b.position.x=.2+k*.4;bar.add(b)}
-const cw=box(.5,.36,.3,M(IN));cw.position.x=-.3;bar.add(cw);
+for(let k=0;k<7;k++){const b=box(.4,.22,.14,M(k%2?'#FF9A5C':'#ffffff'));b.position.x=.2+k*.4;bar.add(b)}
+const cw=box(.5,.36,.3,M('#FF9A5C'));cw.position.x=-.3;bar.add(cw);
 const post=box(.34,1.25,.34,M(MU));post.position.set(-1.25,.62,-2.0);s.add(post);
 const rest=box(.16,.95,.16,M(IN));rest.position.set(1.4,.47,-2.0);s.add(rest);
 // Zug: Lok + Wagen, von hinten gesehen
 function car(len,front){const g=new THREE.Group();const b=box(1.22,1.05,len,M('#ffffff',{roughness:.45}));b.position.y=.92;g.add(b);
- const roof=box(1.06,.14,len-.16,M(MU));roof.position.y=1.5;g.add(roof);
+ const roof=box(1.06,.14,len-.16,M('#4F6BFF'));roof.position.y=1.5;g.add(roof);
  const band=box(1.25,.36,len-.3,M(G,{roughness:.25}));band.position.y=1.08;g.add(band);
  for(let i=-1;i<2;i++){const d=box(1.27,.4,.09,M('#ffffff'));d.position.set(0,1.08,i*len/4);g.add(d)}
  const rear=box(.86,.4,.05,M(G,{roughness:.25}));rear.position.set(0,1.1,len/2+.01);g.add(rear);
- const skirt=box(1.24,.16,len-.02,M(IN));skirt.position.y=.46;g.add(skirt);
+ const skirt=box(1.24,.16,len-.02,M('#2A4BFF'));skirt.position.y=.46;g.add(skirt);
  for(const z of[-len*.3,len*.3]){const w=box(.95,.3,.55,M(PU));w.position.set(0,.3,z);g.add(w)}
  s.add(g);return g}
 const c1=car(2.5),c2=car(2.5),link=box(.3,.2,.5,M(IN));s.add(link);

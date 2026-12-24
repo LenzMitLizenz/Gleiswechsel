@@ -13,7 +13,7 @@ from scipy.io import wavfile
 from t78_znueni_smooth import soft_blip, soft_ping, soft_whoosh, page, SR
 import t88_austrittsgespraech as _t88
 NAME = "t97_karussellpferd"; DUR = 11.8
-BG = "#F9C8D0"; INK = "#2B1B3D"; RED = "#D23B45"; CREAM = "#FFF6E8"; GOLD = "#E9A82B"; GRASS = "#5FA777"
+BG = "#C3D6FF"; INK = "#0B1437"; RED = "#2A4BFF"; CREAM = "#FFFFFF"; GOLD = "#FFC445"; GRASS = "#3D59E8"
 ID = "Inter Display"
 R = 1.55; T_J = 3 * R; T_RUN = T_J + .75; T_OFF = 7.0; T_STEP = 7.7; T_LOOP = 11.4
 YEARS = ["2023", "2024", "2025", "2026"]
@@ -58,17 +58,17 @@ def horse(col, mane, saddle, dark, run=None, wag=0, pole=0, happy=False):
 
 def pole(x, y0, y1, w=16):
     o = f'<rect x="{x-w/2:.1f}" y="{y0:.1f}" width="{w}" height="{y1-y0:.1f}" rx="{w/2}" fill="{GOLD}"/>'
-    return o + f'<rect x="{x-w/2+3:.1f}" y="{y0:.1f}" width="4" height="{y1-y0:.1f}" fill="#FBE3A1"/>'
+    return o + f'<rect x="{x-w/2+3:.1f}" y="{y0:.1f}" width="4" height="{y1-y0:.1f}" fill="#FFE6A3"/>'
 
 
-COLS = [("#FFFFFF", RED, "#3B5BA9", "#DDD3DE"), ("#8A5A3C", "#3A2418", "#E7B23C", "#6E452C"),
-        ("#3F3A52", "#8F86B5", RED, "#2D293D"), ("#E8C08A", "#FFF6E8", "#2F7F74", "#C99F68")]
+COLS = [("#FFFFFF", "#FF9A5C", RED, "#D5DEF6"), ("#FF9A5C", "#0B1437", "#FFFFFF", "#E37F43"),
+        ("#1B2A86", "#8FA3FF", "#FFD257", "#111C5E"), ("#FFD257", "#FFFFFF", RED, "#E3B63D")]
 
 
 def carousel(t):
     """Seitenansicht mit echter Kreisbahn: hinten kleiner und gespiegelt."""
     cx = 540; a0 = 2 * math.pi * min(t, T_J + 2) / R
-    o = f'<ellipse cx="{cx}" cy="1478" rx="470" ry="40" fill="#478A5F"/>'
+    o = f'<ellipse cx="{cx}" cy="1478" rx="470" ry="40" fill="#2C44C4"/>'
     o += f'<path d="M100 1400 H980 V1440 Q540 1500 100 1440 Z" fill="{RED}"/><ellipse cx="{cx}" cy="1400" rx="440" ry="46" fill="{CREAM}"/>'
     items = []
     for k in range(4):
@@ -101,7 +101,7 @@ def carousel(t):
     # Lämpchen
     for j in range(13):
         on = (j + int(t * 5)) % 2
-        o += f'<circle cx="{108+j*72}" cy="818" r="10" fill="{"#FFE9A8" if on else GOLD}"/>'
+        o += f'<circle cx="{108+j*72}" cy="818" r="10" fill="{"#FFF0C2" if on else GOLD}"/>'
     return o
 
 
@@ -113,13 +113,13 @@ def draw(t):
     o = ""
     # Hügel und Wiese, ziehen vorbei
     run = max(0, t - T_J) * 900
-    for (amp, base, col, sp, wl) in ((60, 1330, "#F3AEBB", .18, 760), (34, 1400, "#8CC79B", .45, 540)):
+    for (amp, base, col, sp, wl) in ((60, 1330, "#A9C1FF", .18, 760), (34, 1400, "#7F97FF", .45, 540)):
         pts = " ".join(f"L{x} {base - amp*math.sin((x + run*sp)/wl*2*math.pi):.1f}" for x in range(0, 1081, 40))
         o += f'<path d="M0 1920 {pts} L1080 1920 Z" fill="{col}"/>'
     o += f'<rect x="0" y="1430" width="1080" height="490" fill="{GRASS}"/>'
     for j in range(9):
         x = (j * 157 - run) % 1413 - 120; y = 1500 + (j * 83) % 300
-        o += f'<path d="M{x:.0f} {y} q8 -34 2 -46 M{x+14:.0f} {y} q2 -26 14 -38 M{x-12:.0f} {y} q-2 -22 -12 -30" stroke="#3F8058" stroke-width="7" fill="none" stroke-linecap="round"/>'
+        o += f'<path d="M{x:.0f} {y} q8 -34 2 -46 M{x+14:.0f} {y} q2 -26 14 -38 M{x-12:.0f} {y} q-2 -22 -12 -30" stroke="#2438A8" stroke-width="7" fill="none" stroke-linecap="round"/>'
     if cam < 1:
         o += f'<g transform="translate({-1150*cam:.1f} 0)">{carousel(ct if lo else t)}</g>'
     # Titel: Runde 1 bis 4
@@ -133,7 +133,7 @@ def draw(t):
         o += f'<g opacity="{q:.2f}" transform="translate(540 532) scale({s:.3f}) translate(-540 -532)"><path d="M520 570 L540 612 L566 570 Z" fill="#fff"/><rect x="110" y="480" width="860" height="104" rx="52" fill="#fff"/>'
         o += txt(540, 551, "«Nächstes Jahr wird es ruhiger.»", 54, INK, 800, "middle", 1, ID) + "</g>"
         o += f'<g opacity="{q:.2f}" transform="translate({-1150*cam:.1f} 0)"><g transform="translate(540 738) scale({s:.3f}) translate(-540 -738)"><rect x="330" y="684" width="420" height="104" rx="26" fill="{INK}"/>'
-        o += txt(540, 757, f"Runde {n+1}: {YEARS[n]}", 58, "#FFE08A", 800, "middle", 1, ID) + "</g></g>"
+        o += txt(540, 757, f"Runde {n+1}: {YEARS[n]}", 58, "#FFD257", 800, "middle", 1, ID) + "</g></g>"
     # Das Pferd springt ab und galoppiert
     if t >= T_J and lo < 1:
         p = min(1, (t - T_J) / .75); e = 1 - (1 - p) ** 2
@@ -145,7 +145,7 @@ def draw(t):
         tilt = -16 * math.cos(math.pi * p) if p < 1 else 3.5 * math.sin(2 * math.pi * ph) + shake
         s = 1.04 + .34 * ease((t - T_J) / 1.1)
         ox = 1250 * lo
-        o += f'<ellipse cx="{x+ox:.0f}" cy="1462" rx="{190*s*.8:.0f}" ry="20" fill="#3F8058" opacity="{.5*p:.2f}"/>'
+        o += f'<ellipse cx="{x+ox:.0f}" cy="1462" rx="{190*s*.8:.0f}" ry="20" fill="#2438A8" opacity="{.5*p:.2f}"/>'
         # Stange
         pl = ""
         if t < T_OFF + .9:
@@ -155,7 +155,7 @@ def draw(t):
             if t > T_RUN - .1:
                 a = ease((t - T_RUN + .1) / .25)
                 # Fähnchen an der Stange
-                pl += f'<g opacity="{a:.2f}"><path d="M-12 -238 H-336 L-308 -190 L-336 -142 H-12 Z" fill="{INK}"/>' + txt(-161, -177, "«Klar, mach ich.»", 35, "#FFE08A", 800, "middle", 1, ID) + "</g>"
+                pl += f'<g opacity="{a:.2f}"><path d="M-12 -238 H-336 L-308 -190 L-336 -142 H-12 Z" fill="{INK}"/>' + txt(-161, -177, "«Klar, mach ich.»", 35, "#FFD257", 800, "middle", 1, ID) + "</g>"
             pl += "</g>"
         o += f'<g transform="translate({x+ox:.1f} {y-hop:.1f}) rotate({tilt:.2f}) scale({s:.3f})">{pole(-8, 60, 112) if t < T_OFF else ""}{horse(*COLS[0], run=ph, wag=14*math.sin(2*math.pi*ph), happy=t>T_OFF)}{pl}</g>'
     # Zwischentext
@@ -167,15 +167,15 @@ def draw(t):
     if t >= T_STEP:
         p = ease((t - T_STEP) / .35); v = p * (1 - lo)
         o += f'<g opacity="{v:.2f}" transform="translate(0 {60*(1-p):.1f})"><rect x="70" y="300" width="940" height="590" rx="48" fill="{INK}"/>'
-        o += txt(540, 392, "Heute aufschreiben:", 50, "#F9C8D0", 700, "middle", 1, ID)
+        o += txt(540, 392, "Heute aufschreiben:", 50, "#C3D6FF", 700, "middle", 1, ID)
         o += txt(540, 500, "Was kommt nicht mit", 86, "#fff", 800, "middle", 1, ID)
-        o += txt(540, 600, "in den nächsten Job?", 86, "#FFE08A", 800, "middle", ease((t - T_STEP - .5) / .3), ID)
+        o += txt(540, 600, "in den nächsten Job?", 86, "#FFD257", 800, "middle", ease((t - T_STEP - .5) / .3), ID)
         q = ease((t - T_STEP - 1.2) / .3)
         o += txt(540, 704, "«Klar, mach ich.»", 78, "#fff", 700, "middle", q, "Caveat")
         z = ease((t - T_STEP - 1.6) / .3)
         if z > 0: o += f'<path d="M330 684 q210 -14 {420*z:.0f} -6" stroke="{RED}" stroke-width="10" fill="none" stroke-linecap="round"/>'
         q = ease((t - T_STEP - 2.0) / .3)
-        o += f'<g opacity="{q:.2f}"><rect x="350" y="768" width="380" height="80" rx="40" fill="#fff"/>' + txt(540, 822, "Link in der Bio", 40, INK, 800, "middle", 1, ID) + "</g></g>"
+        o += f'<g opacity="{q:.2f}"><rect x="350" y="768" width="380" height="80" rx="40" fill="#35E06A"/>' + txt(540, 822, "Link in der Bio", 40, INK, 800, "middle", 1, ID) + "</g></g>"
     return o
 
 

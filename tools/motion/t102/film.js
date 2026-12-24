@@ -6,7 +6,7 @@ const back=x=>{x=clamp(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(
 const gl=document.createElement('canvas');gl.width=W;gl.height=H;
 const r=new THREE.WebGLRenderer({canvas:gl,antialias:true,preserveDrawingBuffer:true});r.setSize(W,H,false);
 r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;r.outputColorSpace=THREE.SRGBColorSpace;
-const s=new THREE.Scene();s.background=new THREE.Color(G);
+const s=new THREE.Scene();s.background=new THREE.Color('#0F1C5C');
 const cam=new THREE.PerspectiveCamera(34,W/H,.5,60);
 s.add(new THREE.HemisphereLight(0xffffff,0x33465f,1.7));
 const sun=new THREE.DirectionalLight(0xffffff,2.6);sun.position.set(-5,11,8);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
@@ -18,17 +18,17 @@ const floor=new THREE.Mesh(new THREE.PlaneGeometry(80,80),new THREE.ShadowMateri
 const prof=x=>{const u=clamp((x+2.75)/4.1);return .55+2.1*Math.pow(1-u,1.75)};
 const sh=new THREE.Shape();sh.moveTo(-3.3,0);sh.lineTo(-3.3,prof(-3.3));for(let x=-3.3;x<=2.6;x+=.06)sh.lineTo(x,prof(x));sh.lineTo(2.6,0);sh.closePath();
 const ramp=new THREE.Group();s.add(ramp);
-const body=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:1.7,bevelEnabled:true,bevelSize:.05,bevelThickness:.05,bevelSegments:3}),M(MU));
+const body=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:1.7,bevelEnabled:true,bevelSize:.05,bevelThickness:.05,bevelSegments:3}),M('#4F6BFF'));
 body.position.z=-.85;body.castShadow=body.receiveShadow=true;ramp.add(body);
-const stop=box(.28,.95,1.8,M(IN));stop.position.set(2.62,.95,0);ramp.add(stop);
-const lift=box(5.95,1,1.75,M(RA));s.add(lift);
+const stop=box(.28,.95,1.8,M('#FF9A5C'));stop.position.set(2.62,.95,0);ramp.add(stop);
+const lift=box(5.95,1,1.75,M('#2A3FC0'));s.add(lift);
 // number plates
 function plate(txt,bg,fg){const c=document.createElement('canvas');c.width=640;c.height=300;const x=c.getContext('2d');x.fillStyle=bg;x.fillRect(0,0,640,300);
  x.fillStyle=fg;x.font='800 190px Inter';x.textAlign='center';x.textBaseline='middle';x.fillText(txt,320,162);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;
  const side=M(bg),f=new THREE.MeshStandardMaterial({map:t,roughness:.8});const m=new THREE.Mesh(new THREE.BoxGeometry(1.75,.82,.14),[side,side,side,side,f,side]);m.castShadow=true;return m}
 const hi1=plate("6'400",LI,G),lo1=plate("6'000",LI,G),lo1r=plate("6'000",G,'#ffffff'),hi2=plate("6'800",LI,G),lo2=plate("6'400",LI,G),lo2w=plate("6'400",'#ffffff',G);
 [hi1,lo1,lo1r,hi2,lo2,lo2w].forEach(p=>ramp.add(p));
-const R=.42, ball=new THREE.Group(), bm=new THREE.Mesh(new THREE.SphereGeometry(R,48,32),M('#ffffff',{roughness:.35}));bm.castShadow=true;ball.add(bm);
+const R=.42, ball=new THREE.Group(), bm=new THREE.Mesh(new THREE.SphereGeometry(R,48,32),M('#FFD257',{roughness:.35}));bm.castShadow=true;ball.add(bm);
 const band=new THREE.Mesh(new THREE.TorusGeometry(R*.985,.035,12,60),M(RA));ball.add(band);ramp.add(ball);
 // rolling path: x(t) by simple physics, pre-integrated from the profile
 const X0=-2.55,X1=2.62-.14-R; const path=[];{let x=X0,v=.12;const dt=1/600;for(let i=0;i<600*6;i++){path.push(x);const k=(prof(x+.01)-prof(x-.01))/.02;const a=-9.5*k/(1+k*k)-.12*v;v+=a*dt;if(x>.9)v=Math.max(v-1.1*dt,.05);x+=v*dt;if(x>X1){x=X1;v=-v*.3}if(x>=X1-.001&&Math.abs(v)<.08)v=0}}
@@ -53,7 +53,7 @@ function text(t){
   ctx.fillStyle=G;ctx.font='800 40px Inter';ctx.letterSpacing='-1px';ctx.fillText('Link in der Bio',136,y+68);ctx.strokeStyle=G;ctx.lineWidth=7;ctx.beginPath();ctx.moveTo(880,y+54);ctx.lineTo(938,y+54);ctx.moveTo(922,y+38);ctx.lineTo(938,y+54);ctx.lineTo(922,y+70);ctx.stroke();ctx.globalAlpha=1}
 }
 function draw(t){
- const cw=new THREE.Color('#ffffff'),cg=new THREE.Color(GR);bm.material.color.copy(cw.lerp(cg,io(t,T2-.35,T2)));bm.material.emissive.set(GR);bm.material.emissiveIntensity=.35*io(t,T2-.35,T2);
+ const cw=new THREE.Color('#FFD257'),cg=new THREE.Color(GR);bm.material.color.copy(cw.lerp(cg,io(t,T2-.35,T2)));bm.material.emissive.set(GR);bm.material.emissiveIntensity=.35*io(t,T2-.35,T2);
  const up=1.25*back((t-L0)/(L1-L0));                          // Hub
  const y=t<L0?0:up; ramp.position.y=y;
  lift.scale.y=Math.max(.001,y);lift.position.set(-.35,y/2,0);lift.visible=y>.02;

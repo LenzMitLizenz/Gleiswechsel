@@ -54,7 +54,7 @@ function draw(T0){let t=T0<5.9?T0:T0<7.45?5.9+(T0-5.9)*1.2/1.55:T0-.35;// Mitte 
  blo.forEach(({g,m,lw,ld,b,y,i})=>{
   if(i){const a=3.36+i*.05,k=back((t-a)/.28)*(t>a?1:0);g.visible=k>.01;g.scale.set(Math.max(.01,k),Math.max(.01,k),1);
    g.position.set(X0+sag*.12*(i-1),y-sag*[0,.1,.26,.42][i]-hit*.16*(4-i)*.5,-sag*.3);g.rotation.z=-sag*[0,.05,-.035,.06][i]+Math.sin(t*2.3+i)*.006*sag;g.rotation.x=-.35*sag;
-   const gu=t>7.7+i*.2?1:0,pu=Math.sin(Math.PI*clamp((t-7.55-i*.2)/.4));g.position.z+=pu*.45;m.color.copy(cG).lerp(cI,sag*.85*(1-gu)).lerp(cGr,gu);m.emissiveIntensity=.3*gu;lw.visible=gu<.5;ld.visible=gu>=.5}
+   const gu=0,pu=Math.sin(Math.PI*clamp((t-7.55-i*.2)/.4));g.position.z+=pu*.45;m.color.copy(cG).lerp(cI,sag*.85*(1-gu)).lerp(cGr,gu);m.emissiveIntensity=.3*gu;lw.visible=gu<.5;ld.visible=gu>=.5}
   else{const v=clamp((t-7.08)/.42);g.visible=t>7.08;g.position.set(X0,y+(1-v*v)*8,(1-v)*2.2);g.rotation.z=(1-v)*.35;m.emissiveIntensity=.3;lw.visible=false;const sq=hit*.12;g.scale.set(1+sq,1-sq,1)}});
  lu.visible=t>3.45&&t<7.5;lu.position.set(X0,BL[0][2],0);const pl=1+.035*Math.sin((t-3.7)*6)*(t>4.4?1:0);lu.scale.set(back((t-3.45)/.3)*pl,pl,1);
  const D=mix(mix(22.5,21.6,io(t,0,3.4)),22.2,io(t,3.4,4))-.7*io(t,7.4,9)+.9*io(t,10.5,11.5);const cx=.25*Math.sin(t*.4);

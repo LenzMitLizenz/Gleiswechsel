@@ -13,7 +13,7 @@ from scipy.io import wavfile
 from t78_znueni_smooth import soft_blip, soft_ping, soft_whoosh, page, SR
 import t88_austrittsgespraech as _t88
 NAME = "t101_dein_stueck"; DUR = 11.6
-BG = "#CFE3A1"; INK = "#1C2B20"; RED = "#D0234F"; G1 = "#24382B"; G2 = "#3D5A46"; ID = "Inter Display"
+BG = "#FFD257"; INK = "#0B1437"; RED = "#2A4BFF"; G1 = "#0B1437"; G2 = "#33406F"; ID = "Inter Display"
 T_S = [.45, 1.5, 2.55, 3.6]; T_PAY, T_STEP, T_ASK, T_CTA, T_LOOP = 4.9, 6.9, 8.3, 9.0, 11.2
 EXTRA = [("Neue", "einarbeiten", .22, G1), ("Dienstplan", "schreiben", .23, G2), ("Ware", "bestellen", .20, G1), ("Rekla-", "mationen", .21, G2)]
 R = 400
@@ -80,7 +80,7 @@ def zeile(s1, s2, op, c2=INK, fs=84):
 def draw(t):
     lp_ = ease((t - T_LOOP) / .3) if t > T_LOOP else 0
     o = zeile("Wie viel von deinem Job", "stand im Inserat?", (1 - ease((t - T_PAY) / .2)) if t < T_LOOP else ease((t - T_LOOP - .15) / .2))
-    o += zeile("Im Inserat stand nur", "das rote Stück.", fade(t, T_PAY + .15, T_STEP, .2), RED)
+    o += zeile("Im Inserat stand nur", "das blaue Stück.", fade(t, T_PAY + .15, T_STEP, .2), RED)
     s = ease((t - T_STEP) / .5) * (1 - lp_) if t > T_STEP else 0
     cy = 925 - 345 * s; sc = 1 - .27 * s
     br = 1 + .012 * math.sin(t * 2 * math.pi / DUR * 4)
@@ -97,7 +97,7 @@ def draw(t):
     r = fade(t, T_ASK, T_LOOP, .2)
     if r > 0:
         k = .9 + .1 * r
-        o += (f'<g opacity="{r:.2f}" transform="translate(540 1320) scale({k:.3f}) translate(-540 -1320)">{txt(540, 1240, "Und frag im Januar:", 52, INK, 600, "middle", 1, ID)}'
+        o += (f'<g opacity="{r:.2f}" transform="translate(540 1320) scale({k:.3f}) translate(-540 -1320)">{txt(540, 1240, "Und frag heute:", 52, INK, 600, "middle", 1, ID)}'
               f'{bub(70, 1280, 940, 156, "«Was lasse ich dafür weg?»", 64, RED, "#fff", 110)}</g>')
     c = fade(t, T_CTA, T_LOOP, .2)
     if c > 0: o += f'<g opacity="{c:.2f}"><rect x="340" y="1490" width="400" height="80" rx="40" fill="{INK}"/>{txt(540, 1545, "Link in der Bio", 44, "#fff", 800, "middle", 1, ID)}</g>'
@@ -123,6 +123,6 @@ if __name__ == "__main__":
 2.6  Kannst du das auch noch?
 4.9  Im Inserat stand nur das rote Stück.
 6.9  Schreib heute ein Stück auf, das nicht im Inserat stand.
-9.2  Und frag im Januar: Was lasse ich dafür weg?
+9.2  Und frag heute: Was lasse ich dafür weg?
 """)
     print("ok", out)
