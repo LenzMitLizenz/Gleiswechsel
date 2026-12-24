@@ -13,6 +13,8 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 - Diese Stücke zählen NICHT für die 5-Tage-Vorratsregel und stoppen den Nacht-Produzenten nicht. Sie sind zeitlos, darum gilt die Höchstgrenze von 5 bis 7 Tagen für sie nicht.
 - Wunsch Thilo: Reels ab Januar zusätzlich als Trial Reels an Nicht-Follower (Buffer: metadata.instagram.trialReelGraduationStrategy, nur automatisch). Erst einplanen, wenn Thilo das Erreichen der Follower-Grenze bestätigt, sonst schlägt das Posten fehl.
 - Apricot-Test (Thilo 23.12.2026): Reels der Vorproduktion ab t110 dürfen Apricot #FFB38A als eine warme Akzentfarbe verwenden. Gilt nur für diesen Vorrat, Abstimmung mit Michael offen.
+- IN ARBEIT t119 Zu salzig: zwei Köche, Rückmeldung heute oder in zwölf Monaten, 24.12. 02:36, Vorproduktion
+- IN ARBEIT t120 Pause zerlegt: Sandwich, Unterbrüche als Schichten, was bleibt, 24.12. 02:36, Vorproduktion
 
 ## FERIENMODUS 19.12.2026 bis 3.1.2027 (Thilo 14.12.2026, gilt vor allen anderen Regeln)
 - **NEU 23.12. (Thilo), geht vor:** Januar-Pilot mit 5 Personen, 4 Wochen, kostenlos, ohne KI. Offen so sagen. Kein Preis, kein «Gründungsplatz», nirgends.
