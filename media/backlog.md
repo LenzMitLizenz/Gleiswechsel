@@ -13,6 +13,7 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 - Diese Stücke zählen NICHT für die 5-Tage-Vorratsregel und stoppen den Nacht-Produzenten nicht. Sie sind zeitlos, darum gilt die Höchstgrenze von 5 bis 7 Tagen für sie nicht.
 - Wunsch Thilo: Reels ab Januar zusätzlich als Trial Reels an Nicht-Follower (Buffer: metadata.instagram.trialReelGraduationStrategy, nur automatisch). Erst einplanen, wenn Thilo das Erreichen der Follower-Grenze bestätigt, sonst schlägt das Posten fehl.
 - IN ARBEIT t116 v2 Ein Wort fehlt, Hook mit Folge, Nacht, 24.12. 11:35, Vorproduktion
+- IN ARBEIT t132 Turm aus Hüten, einer gehört dir, Detailhandel, Sonne, 24.12. 11:36, Vorproduktion
 - Farbwelten-Test (Thilo 24.12.2026): Reels der Vorproduktion ab t123 wechseln zwischen Nacht, Tag, Apricot, Himmel, Sonne und Flieder. t110 bis t122 bleiben wie gebaut (Nachtblau mit Apricot als Akzent). Gilt nur für diesen Vorrat, Abstimmung mit Michael offen.
 
 ## FERIENMODUS 19.12.2026 bis 3.1.2027 (Thilo 14.12.2026, gilt vor allen anderen Regeln)
