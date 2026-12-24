@@ -1,0 +1,5 @@
+t134 Wer dreht an der Uhr: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Flexible Arbeitszeiten. Wer dreht an der Uhr?
+4.1  Oben dreht nur der Betrieb.
+7.6  Unten drehst du mit.
+10.8 Frag heute: Wo kann ich mitbestimmen? Link in der Bio.
