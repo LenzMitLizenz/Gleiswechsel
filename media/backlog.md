@@ -166,6 +166,18 @@ Basis: 14 Reels, 7 Türchen, 1 Tweet-Karussell aus Buffer (Stand 13.12. 23:44 UT
 4. **Keine Arbeit mehr in Türchen-Optik.** 7 von 7 Türchen lagen zwischen 23 und 35 Konten, keines wurde geteilt. Die Schritt-0-Karussells ab 27.12. baut der Produzent im Tweet-Karussell-Stil (schwarz, ein Satz pro Folie, konkreter Nutzen).
 5. **Experiment der Woche (für den Sprint): Do 17.12. Plätze tauschen.** Das Tweet-Karussell geht um 07:30 raus, Türchen 12 um 17:30. Sonst ändert sich nichts. Messgrösse: Reichweite nach 48 Std. und Shares pro 100 Konten. Auswertung Mo 21.12. durch den Analysten. Damit wird sichtbar, ob K01 wegen des Formats oder wegen der Uhrzeit gewonnen hat. Wenn bis Mi 23:47 kein K auf VORRAT steht, fällt das Experiment aus und es wird nichts ersetzt.
 
+### Hinweis von Thilo 24.12.2026: Vision, Mission und Ton (gilt sofort, Vorrang, für Scout, Produzent, Vorproduktion und Kritiker)
+Thilo: «Focus more on the mission and vision. Positive, helpful, understanding. But trying to force people to do the next step.» Grundlage: Kompass Kapitel 1 und 6.
+- **Vision:** Arbeit, die zu dir passt, ist kein Glück, sondern eine Entscheidung. **Mission:** Lage reflektieren, neue Möglichkeiten erkennen, den nächsten Schritt selbstbestimmt gehen.
+1. **Bogen für jedes Stück:** Verstehen (die Situation so zeigen, dass man sich gesehen fühlt), Möglichkeit (die Wendung zeigt, was besser wird, wenn man handelt), Schritt (eine Sache für heute). Probleme höchstens in der ersten Hälfte, die zweite Hälfte gehört der Lösung.
+2. **Verständnisvoll:** Der Zuschauer hat einen guten Grund, warum er noch wartet. Nie vorwerfen, belehren, beschämen oder Angst machen. Mindestens ein Satz im Bild oder Bildtext, den ein guter Kollege sagen würde («Das ist schwer zu fragen. Dieser Satz hilft.»).
+3. **Positiv und hilfreich:** Das Schlussbild zeigt jemanden, der es getan hat und dem es sichtbar besser geht, nicht nur die Aufgabe. Zuversicht statt «alles schlimm», aber kein Kalenderspruch und kein Versprechen zu Lohn, Job oder Gesundheit.
+4. **Schieben, nicht drängen:** Der Schritt ist ein klarer Auftrag mit Verb und «heute», so klein, dass er in 5 Minuten geht und keine Ausrede übrig bleibt («Schreib heute einen Satz.», «Frag heute eine Person.»). Kein «vielleicht», «könntest du», «denk mal nach». Druck kommt nie über Schuld, Angst oder Verknappung, und nie als «du musst kündigen». Bleiben und verbessern zählt gleich viel.
+5. **Abwechslung beim Schritt:** nicht immer «Schreib heute auf». Wechseln: fragen, sagen, schicken, nachschauen, üben, jemanden um Rückmeldung bitten, einen Termin setzen.
+6. **Vorher und nachher:** statt «Nach drei Gesprächen: Funkstille.» und Aufgabe besser «Warten nervt. Nachfragen ist erlaubt.», dann der Satz, dann jemand, der die Antwort bekommt.
+7. **Eintrag im Vorrat:** eine kurze Angabe «Mission: <was die Person danach klarer sieht oder tut>». Fehlt eine ehrliche Antwort, andere Idee.
+8. **Kritiker:** bei (c) Ton höchstens 2, wenn das Stück nur ein Problem zeigt, belehrt oder Druck über Schuld oder Angst macht. Bei (f) höchstens 2, wenn der Schritt nicht heute in 5 Minuten machbar ist. Gilt für neue Stücke ab diesem Hinweis, Freigegebenes bleibt freigegeben.
+
 ### Hinweis von Thilo 13.12.2026 (gilt sofort, Vorrang)
 1. Zu viele Stücke drehen sich um Sonntagabend und Montag. Ab sofort: kein neues Stück mit Sonntag, Montag oder Wochenende als Hauptmotiv, bis der Analyst es wieder freigibt.
 2. Jedes Karussell muss einen konkreten Nutzen haben, den man heute anwenden kann: ein Satz zum Sagen, eine Frage zum Stellen, eine Zahl zum Nachschauen, ein Schritt zum Machen. Nur Wiedererkennung reicht nicht.
