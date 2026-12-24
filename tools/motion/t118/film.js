@@ -1,4 +1,4 @@
-// t118 Mitten im Spiel. Pingpong mit einem Freund: er legt den Schläger hin und geht. Kamera fährt weiter: gleicher Tisch, Bewerbungsgespräch, drei Ballwechsel, dann bleibt der Platz leer. Wende: eine Frage, und der Ball kommt grün zurück.
+// t118 v2 (Kritik 24.12.: Figur ab der Wendung weiss, kein Apricot auf dem grünen Tisch; Ball im Schlussbild weiss, damit nur Tisch und Knopf grün sind). Mitten im Spiel. Pingpong mit einem Freund: er legt den Schläger hin und geht. Kamera fährt weiter: gleicher Tisch, Bewerbungsgespräch, drei Ballwechsel, dann bleibt der Platz leer. Wende: eine Frage, und der Ball kommt grün zurück.
 function createFilm(THREE,W,H,canvas){
 const DUR=15,G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',AP='#FFB38A',WH='#ffffff';
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>{x=clamp(x);return x*x*x*(x*(6*x-15)+10)},io=(t,a,b)=>ez((t-a)/(b-a)),mix=(a,b,u)=>a+(b-a)*u;
@@ -33,7 +33,7 @@ const wd=M(WH),pl=M(MU);{const g=new THREE.Group();g.position.set(TX,0,-3.1);s.a
 {const g=new THREE.Group();g.position.set(0,0,-3.2);s.add(g);add(new THREE.BoxGeometry(3.0,.2,.7),pl,0,.72,0,g);add(rg(3.0,.6,.2,.08),pl,0,.85,-.35,g);for(const x of[-1.2,1.2])add(new THREE.BoxGeometry(.15,.65,.5),wd,x,.33,0,g);const fr_=M(IN);for(const[x,y,w,h]of[[-.75,2.75,1.0,1.1],[.6,2.85,.8,.8]]){add(new THREE.BoxGeometry(w,h,.06),wd,x,y,-.7,g);add(new THREE.BoxGeometry(w-.24,h-.24,.07),pl,x,y,-.69,g)}}
 // grünes Tischfeld
 const gT=new THREE.Mesh(new THREE.PlaneGeometry(1,2.3),new THREE.MeshBasicMaterial({color:GR}));gT.rotation.x=-Math.PI/2;s.add(gT);
-const PAN=[[0,3.85,['Er geht mitten','im Spiel.','Wartest du?'],0,108],[3.95,7.3,['Nach drei','Gesprächen:','Funkstille.'],1,104],[7.4,11.0,['«Bis wann höre ich','von Ihnen?»'],1,104],[11.2,15.1,['Frag heute nach.','Warten musst du nicht.'],0,82]];
+const PAN=[[0,4.12,['Er geht mitten','im Spiel.','Wartest du?'],0,108],[4.22,7.3,['Nach drei','Gesprächen:','Funkstille.'],1,104],[7.4,11.12,['«Bis wann höre ich','von Ihnen?»'],1,104],[11.2,15.1,['Frag heute nach,','statt zu warten.'],0,104]];
 const c=canvas.getContext('2d');
 function text(t){c.textAlign='left';c.textBaseline='alphabetic';
  PAN.forEach(([a,b,l,hell,fs],i)=>{if(t<a||t>=b)return;const k=i==0?1:back((t-a)/.4),o=(i==0?1:clamp((t-a)/.2))*(i==3?1:clamp((b-t)/.12));
@@ -52,7 +52,7 @@ function pose(f,t,x,z,face,wk,ready,hit,sit){f.g.position.set(x,Math.abs(Math.si
  f.arm[0].rotation.x=mix(sw*.8,-.7,ready);f.arm[0].rotation.z=-.16;f.arm[1].rotation.x=mix(-sw*.8,-1.82-.5*hit,ready);f.arm[1].rotation.z=.16+.25*ready-.6*hit;f.up.rotation.x=.12*ready+.1*hit;f.up.rotation.y=.5*hit}
 const RT=Math.PI/2;
 function draw(t){
- const lite=io(t,3.6,4.1)*(1-io(t,10.85,11.3)),L=(m,a,b)=>m.color.copy(a).lerp(b,lite);bg.copy(cG).lerp(cL,lite);L(flM,cN,cW);L(wM,cN,cL);
+ const lite=io(t,3.95,4.35)*(1-io(t,10.98,11.35)),L=(m,a,b)=>m.color.copy(a).lerp(b,lite);bg.copy(cG).lerp(cL,lite);L(flM,cN,cW);L(wM,cN,cL);
  // Tisch 1: Freund legt den Schläger hin und geht
  rally(ba,R1,t,0,1);const g1=io(t,1.25,1.6),wk1=t>1.55&&t<4.6?clamp((t-1.55)/.2):0,fx=2.55+Math.max(0,t-1.6)*1.25;
  pose(fr,t,wk1?fx:2.55,mix(0,.9,io(t,1.5,2.1)),mix(-RT,RT,io(t,1.25,1.65)),wk1,1-g1,hitS(R1.slice(0,4),t,1),0);fr.g.visible=t<4.4;fr.bat.visible=t<1.42;l1.visible=!fr.bat.visible;l1.position.set(1.62,TH+.05,-.55);
@@ -60,12 +60,12 @@ function draw(t){
  // Tisch 2: drei Runden, dann leer
  const run=t<7.6?1:0;if(t<7.95)rally(ba2,R2,t,TX,1);else if(t<8.35){ba2.visible=false}else rally(ba2,R3,t,TX,0);
  if(t>=9.15){const e=t-9.15;ba2.visible=true;ba2.position.set(TX-1.38,TH+.95+Math.abs(Math.sin(e*4.4))*.75*Math.exp(-e*.25),.05)}
- const gr=t>8.3?1:0;ba2M.color.copy(cW).lerp(cGr,gr);ba2M.emissive.copy(cGr);ba2M.emissiveIntensity=.3*gr;const zz=t>9?1+.9*io(t,9.1,9.4):1;ba2.scale.setScalar(zz);
+ const gr=t>8.3?1-io(t,10.98,11.35):0;ba2M.color.copy(cW).lerp(cGr,gr);ba2M.emissive.copy(cGr);ba2M.emissiveIntensity=.3*gr;const zz=t>9?1+.9*io(t,9.1,9.4):1;ba2.scale.setScalar(zz);
  const gone=io(t,5.3,6.2),came=io(t,7.55,8.15),bx=TX+mix(2.55+4.2*Math.pow(clamp((t-5.55)/1.0),1.3),2.55,came),bw=(t>5.55&&t<6.6)||(t>7.55&&t<8.1)?1:0;
  pose(bo,t,bx,mix(.9*io(t,5.45,5.9),0,came),t<7.4?mix(-RT,RT,io(t,5.38,5.65)):-RT,bw,(t<5.4?1:io(t,8.0,8.25)),Math.max(hitS(R2.slice(0,4),t,1),hitS(R3,t,1)),0);bo.bat.visible=t<5.48||t>8.05;l2.visible=!bo.bat.visible;l2.position.set(TX+1.62,TH+.05,-.55);
  const w2=io(t,6.0,6.4)*(1-io(t,7.2,7.45)),ask=io(t,7.3,7.6)*(1-io(t,8.4,8.7)),nite=io(t,10.85,11.3);pose(me2,t,TX-2.55,0,RT,0,1-w2*.85,hitS(R2,t,-1),0);me2.hd.rotation.y=.35*Math.sin((t-6.4)*3)*w2;me2.arm[0].rotation.x=mix(me2.arm[0].rotation.x,-2.7,ask);if(t>9.1){me2.arm[1].rotation.x=-1.85;me2.arm[1].rotation.z=.1;me2.g.position.y=.35*Math.sin(Math.PI*clamp((t-9.2)/.4))}
  me2.g.visible=t>3.2;
- for(const f of[me,fr,me2,bo]){f.l.color.copy(cM).lerp(cI,lite);f.bm.color.copy(cM).lerp(cG,lite);f.hm.color.copy(cI).lerp(cG,lite)}bo.b.color.copy(cW).lerp(cI,lite);me2.b.color.copy(cA).lerp(cW,nite);
+ for(const f of[me,fr,me2,bo]){f.l.color.copy(cM).lerp(cI,lite);f.bm.color.copy(cM).lerp(cG,lite);f.hm.color.copy(cI).lerp(cG,lite)}bo.b.color.copy(cW).lerp(cI,lite);me2.b.color.copy(cA).lerp(cW,io(t,8.0,8.4));
  for(const x of[T1,T2])x.m.color.copy(cR);[l1,l2].forEach(l=>l.children[0].material.color.copy(cM).lerp(cG,lite));
  // Grün läuft vom Gegenüber über den Tisch
  const gw=io(t,8.4,9.2);gT.visible=gw>.001;gT.scale.x=Math.max(.001,gw*LT*1.72);gT.position.set(TX+LT-gw*LT*.86,TH+.012,0);
