@@ -1,0 +1,5 @@
+t133 Drei Kabinen: Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Neue Stelle. Neuer Beruf?
+4.0  Zu spät dafür?
+7.2  34,5 Prozent. Mehr als jede dritte Person.
+11.25 Frag heute jemanden, wie der Wechsel war. Link in der Bio.
