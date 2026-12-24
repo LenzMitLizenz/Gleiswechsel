@@ -1,4 +1,4 @@
-// t123 Nur acht. 100 Angestellte hüpfen, Reihe um Reihe sackt zusammen, der Zähler fällt von 100 auf 8. Wende: unter den acht wachsen grüne Säulen, am Schluss eine neunte unter der Figur, die weiss, wobei sie die Zeit vergisst.
+// t123 Nur acht (v2). 100 Angestellte hüpfen, Reihe um Reihe sackt zusammen, der Zähler fällt von 100 auf 8, unter den acht wachsen weisse Säulen. Wende: unter der Figur, die weiss, wobei sie die Zeit vergisst, wächst die neunte, als einzige grün. v2: acht Säulen weiss statt grün, Tafel 2 auf Nachtblau, Tafelzeiten mit Reserve.
 function createFilm(THREE,W,H,canvas){
 const G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',AP='#FFB38A',WH='#ffffff';
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>{x=clamp(x);return x*x*x*(x*(6*x-15)+10)},io=(t,a,b)=>ez((t-a)/(b-a)),mix=(a,b,u)=>a+(b-a)*u;
@@ -24,7 +24,7 @@ function sh(w,d,rad,bite=0){const a=w/2,b=d/2,q=new THREE.Shape();q.moveTo(-a+ra
  else{q.lineTo(a-rad,-b);q.quadraticCurveTo(a,-b,a,-b+rad)}
  q.lineTo(a,b-rad);q.quadraticCurveTo(a,b,a-rad,b);q.lineTo(-a+rad,b);q.quadraticCurveTo(-a,b,-a,b-rad);q.lineTo(-a,-b+rad);q.quadraticCurveTo(-a,-b,-a+rad,-b);return q}
 function ex(w,h,d,rad,bite=0,v=.08){const g=new THREE.ExtrudeGeometry(sh(w-2*v,d-2*v,rad,bite),{depth:Math.max(.01,h-2*v),bevelEnabled:true,bevelSize:v,bevelThickness:v,bevelSegments:4,curveSegments:14});g.rotateX(-Math.PI/2);g.translate(0,v,0);return g}
-const tex=(txt,w,h,fs,col,bgc)=>{const q=document.createElement('canvas');q.width=w;q.height=h;const x=q.getContext('2d');x.clearRect(0,0,w,h);x.fillStyle=col;x.font=`800 ${fs}px Inter`;x.textAlign='center';x.textBaseline='middle';x.letterSpacing=(-fs*.03)+'px';x.fillText(txt,w/2,h/2+fs*.04);const T=new THREE.CanvasTexture(q);T.colorSpace=THREE.SRGBColorSpace;T.anisotropy=8;return T};const DUR=14.6;
+const tex=(txt,w,h,fs,col,bgc)=>{const q=document.createElement('canvas');q.width=w;q.height=h;const x=q.getContext('2d');x.clearRect(0,0,w,h);x.fillStyle=col;x.font=`800 ${fs}px Inter`;x.textAlign='center';x.textBaseline='middle';x.letterSpacing=(-fs*.03)+'px';x.fillText(txt,w/2,h/2+fs*.04);const T=new THREE.CanvasTexture(q);T.colorSpace=THREE.SRGBColorSpace;T.anisotropy=8;return T};const DUR=15;const KN=[[0,0],[4.2,4.02],[7.32,7.22],[10.78,10.5],[15,14.7]],tau=x=>{for(let i=1;i<KN.length;i++)if(x<=KN[i][0])return KN[i-1][1]+(x-KN[i-1][0])/(KN[i][0]-KN[i-1][0])*(KN[i][1]-KN[i-1][1]);return 14.7};
 const wallM=new THREE.MeshLambertMaterial({color:G}),flM=M(PU,{roughness:.9});const wall=add(new THREE.PlaneGeometry(120,60),wallM,0,18,-16,s);wall.castShadow=false;const fl=add(new THREE.PlaneGeometry(120,80).rotateX(-Math.PI/2),flM,0,0,20,s);fl.castShadow=false;
 Object.assign(sun.shadow.camera,{left:-11,right:11,top:13,bottom:-11,far:60});sun.shadow.camera.updateProjectionMatrix();sun.target.position.set(0,0,-4);s.add(sun.target);
 // Menge: 100 Personen als Instanzen
@@ -39,7 +39,7 @@ const px=i=>(i%10-4.5)*1.06+(Math.floor(i/10)%2?.26:-.26),pz=i=>-Math.floor(i/10
 const h=i=>{const q=Math.sin(i*127.1+3)*43758.5;return q-Math.floor(q)};
 const drop=i=>1.75+1.9*clamp((Math.floor(i/10)*.55+(i%10)*.35+h(i)*2.2)/10.3);
 // Säulen
-const pG=new THREE.BoxGeometry(1.02,1,1.02),pM=M(GR,{emissive:GR,emissiveIntensity:.22});const PI=[...EIGHT,HERO].map(i=>{const m=add(pG,pM,px(i),0,pz(i),s);return m});
+const pG=new THREE.BoxGeometry(1.02,1,1.02),pM=M(GR,{emissive:GR,emissiveIntensity:.22}),pW=M(WH,{emissive:WH,emissiveIntensity:.3});const PI=[...EIGHT,HERO].map(i=>{const m=add(pG,i===HERO?pM:pW,px(i),0,pz(i),s);return m});
 // Tafel mit Zähler
 const BD=new THREE.Group();s.add(BD);BD.position.set(1.75,1.5,3.0);BD.scale.setScalar(.5);for(const x of[-2.2,2.2])add(new THREE.BoxGeometry(.28,3.6,.2),M(MU),x,-1.6,-.15,BD);BD.rotation.x=-.32;add(new THREE.BoxGeometry(6.4,3.4,.3),M(WH),0,1.7,0,BD);const BZ=0;
 const nc=document.createElement('canvas');nc.width=768;nc.height=396;const nx=nc.getContext('2d'),nT=new THREE.CanvasTexture(nc);nT.colorSpace=THREE.SRGBColorSpace;nT.anisotropy=8;const np=add(new THREE.PlaneGeometry(6.0,3.09),new THREE.MeshBasicMaterial({map:nT}),0,1.7,.17,BD);np.castShadow=np.receiveShadow=false;
@@ -48,10 +48,10 @@ function num(v){nx.fillStyle=G;nx.fillRect(0,0,768,396);nx.fillStyle=WH;nx.textA
 const CK=new THREE.Group();s.add(CK);add(new THREE.CylinderGeometry(.78,.78,.14,56).rotateX(Math.PI/2),M(G),0,0,0,CK);add(new THREE.CylinderGeometry(.66,.66,.1,56).rotateX(Math.PI/2),M(WH),0,0,.05,CK);
 for(let i=0;i<12;i++){const a=i/12*Math.PI*2;add(new THREE.BoxGeometry(.05,.05,.03),M(IN),Math.cos(a)*.54,Math.sin(a)*.54,.11,CK)}
 const hnd=(w,l)=>{const g=new THREE.Group();g.position.z=.13;CK.add(g);add(new THREE.BoxGeometry(w,l,.03),M(G),0,l/2-.05,0,g);return g};const h1=hnd(.08,.36),h2=hnd(.055,.55);
-const PAN=[[0,3.9,['100 Angestellte.','Wie viele sind','voll dabei?'],WH,100],[4.05,7.1,['Nur acht.'],G,150],[7.25,10.35,['Wobei vergisst','du die Zeit?'],G,112],[10.55,14.7,['Schreib es auf.','Davon brauchst','du mehr.'],WH,104]];
+const PAN=[[0,4.15,['100 Angestellte.','Wie viele sind','voll dabei?'],WH,100],[4.25,7.25,['Nur acht.'],WH,150],[7.38,10.72,['Wobei vergisst','du die Zeit?'],G,112],[10.82,15.1,['Schreib es auf.','Davon brauchst','du mehr.'],WH,104]];
 const K=new THREE.Color();
-function draw(t){
- const lite=io(t,3.85,4.2)*(1-io(t,10.25,10.7)),en=io(t,10.3,11.3),c2=io(t,7.0,8.1);bg.copy(cG).lerp(cW,lite);wallM.color.copy(cG).lerp(cW,lite);flM.color.copy(cP).lerp(cL,lite);
+function draw(T){const t=tau(T);
+ const lite=io(t,6.95,7.3)*(1-io(t,10.25,10.7)),en=io(t,10.3,11.3),c2=io(t,7.0,8.1);bg.copy(cG).lerp(cW,lite);wallM.color.copy(cG).lerp(cW,lite);flM.color.copy(cP).lerp(cL,lite);
  let left=0;
  for(let i=0;i<N;i++){const e=isE(i),he=i===HERO,d=drop(i);let sl=e?0:io(t,d,d+.4);if(sl<.5)left++;
   const wake=he?io(t,8.0,8.9):0;sl*=1-wake;
@@ -73,7 +73,7 @@ function draw(t){
  const ck=back((t-7.35)/.4,1.8)*(t>7.35?1:0)*(1-io(t,8.95,9.2));CK.visible=ck>.01;CK.scale.setScalar(Math.max(.01,ck));CK.position.set(px(HERO)+.02,2.95+Math.sin(t*3)*.05,pz(HERO)+.1);const tt=Math.max(0,t-7.5),an=-(tt*1.2+tt*tt*7);h2.rotation.z=an;h1.rotation.z=an/12-1;
  const el=mix(mix(.62,.6,io(t,3.6,5)),mix(.3,.24,en),c2),D=mix(mix(39,37,io(t,0,7)),mix(15,21.5,en),c2),az=mix(mix(-.16,.12,clamp(t/7.2)),mix(.22,-.12,io(t,8.4,11.6)),c2),tx=mix(0,px(HERO),c2),ty=mix(1.0,mix(1.75,1.7,en),c2),tz=mix(-4.2,pz(HERO),c2);
  cam.position.set(tx+Math.sin(az)*Math.cos(el)*D,ty+Math.sin(el)*D,tz+Math.cos(az)*Math.cos(el)*D);cam.lookAt(tx,ty,tz);cam.setViewOffset(W,H,0,mix(-60,mix(-300,-38,en),c2),W,H);
- r.render(s,cam);c.drawImage(gl,0,0);text(t,PAN,11.9);
- if(t>4.2&&t<7.1){c.globalAlpha=clamp((t-4.2)/.3)*clamp((7.1-t)/.12);c.fillStyle=IN;c.font='600 30px Inter';c.letterSpacing='0px';c.fillText('Von 100 Angestellten in der Schweiz sind 8 engagiert.',92,412);c.fillText('Quelle: Gallup, State of the Global Workplace 2026',92,452);c.globalAlpha=1}
+ r.render(s,cam);c.drawImage(gl,0,0);text(T,PAN,12.15);
+ if(T>4.4&&T<7.25){c.globalAlpha=clamp((T-4.4)/.3)*clamp((7.25-T)/.12);c.fillStyle=MU;c.font='600 30px Inter';c.letterSpacing='0px';c.fillText('Von 100 Angestellten in der Schweiz sind 8 engagiert.',92,412);c.fillText('Quelle: Gallup, State of the Global Workplace 2026',92,452);c.globalAlpha=1}
 }
 return{draw,DUR}}

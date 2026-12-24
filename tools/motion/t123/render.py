@@ -1,6 +1,6 @@
 import base64, os, subprocess
 from playwright.sync_api import sync_playwright
-FPS, DUR = 30, 14.6
+FPS, DUR = 30, 15.0
 ff = subprocess.Popen(f"ffmpeg -v error -y -f image2pipe -c:v mjpeg -framerate {FPS} -i - -c:v libx264 -crf 14 -preset veryfast -pix_fmt yuv420p stumm.mp4".split(), stdin=subprocess.PIPE)
 with sync_playwright() as p:
     b = p.chromium.launch(args=["--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader","--allow-file-access-from-files"])
