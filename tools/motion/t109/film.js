@@ -1,7 +1,6 @@
 // t109 Der freie Stuhl. Pausenraum im Lager: Tür auf, die Gespräche hören auf. Wende: jemand rückt den Stuhl.
 function createFilm(W,H,cv){
 const G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',WH='#FFFFFF';
-const V2=/b2/.test(location.search); // B.2: Grund Nachtblau statt Blau
 const x=cv.getContext('2d');
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ez=v=>{v=clamp(v);return v*v*v*(v*(6*v-15)+10)},io=(t,a,b)=>ez((t-a)/(b-a)),L=(a,b,u)=>a+(b-a)*u;
 const back=v=>{v=clamp(v);const c=1.5;return 1+(c+1)*Math.pow(v-1,3)+c*Math.pow(v-1,2)};
@@ -38,11 +37,11 @@ function text(t){x.textAlign='left';x.textBaseline='alphabetic';
 function knopf(t){if(t<=11.4)return;const k=back((t-11.4)/.4),y=1336+(1-k)*30;x.globalAlpha=clamp((t-11.4)/.25);rr(96,y,888,108,18,GR);
   x.fillStyle=G;x.font='800 40px Inter';x.letterSpacing='-1px';x.textAlign='left';x.textBaseline='alphabetic';x.fillText('Link in der Bio',136,y+68);x.strokeStyle=G;x.lineWidth=7;x.lineCap='butt';x.lineJoin='miter';x.beginPath();x.moveTo(880,y+54);x.lineTo(938,y+54);x.moveTo(922,y+38);x.lineTo(938,y+54);x.lineTo(922,y+70);x.stroke();x.globalAlpha=1}
 function draw(tr){const t=uhr(tr);
- x.fillStyle=V2?G:'#3C57C9';x.fillRect(0,0,W,H);
+ x.fillStyle=G;x.fillRect(0,0,W,H);
  const up=io(t,11.4,12.3)*236; // Raum rückt hoch, damit der Knopf frei steht
  x.save();x.translate(0,-up*.55);
  // Raum
- rr(0,TT,W,FL-TT,0,'#FFE3C7');rr(0,FL,W,H,0,V2?G:'#5B7CFF');rr(0,TT,W,12,0,MU);
+ rr(0,TT,W,FL-TT,0,'#FFE3C7');rr(0,FL,W,H,0,G);rr(0,TT,W,12,0,MU);
  // Regal mit Kartons
  rr(44,694,330,14,4,MU);rr(44,820,330,14,4,MU);for(const a of[44,360])rr(a,690,14,200,4,MU);
  for(const[a,b,w,h]of[[66,640+70,92,110],[166,740,78,80],[252,722,98,98]]){rr(a,Math.max(b,712),w,820-Math.max(b,712),5,'#CBD5E1');rr(a+w/2-9,Math.max(b,712),18,34,0,MU)}

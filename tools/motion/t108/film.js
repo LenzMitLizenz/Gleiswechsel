@@ -1,22 +1,21 @@
 // t108 Drei Wörter zu viel. Ein Papierflieger soll über die Lücke. «vielleicht», «nur», «kurz» hängen dran, er stürzt ab. Wende: ohne Anhang fliegt er rüber.
 function createFilm(THREE,W,H,canvas){
 const G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',WH='#FFFFFF';
-const V2=/b2/.test(location.search); // B.2: Grund Nachtblau statt Blau
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ez=v=>{v=clamp(v);return v*v*v*(v*(6*v-15)+10)},io=(t,a,b)=>ez((t-a)/(b-a)),mix=(a,b,u)=>a+(b-a)*u;
 const back=v=>{v=clamp(v);const c=1.5;return 1+(c+1)*Math.pow(v-1,3)+c*Math.pow(v-1,2)};
-const gl=document.createElement('canvas');const r=new THREE.WebGLRenderer({canvas:gl,antialias:true,preserveDrawingBuffer:true});r.setSize(W,H,false);r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;r.setClearColor(V2?G:'#3C57C9');
+const gl=document.createElement('canvas');const r=new THREE.WebGLRenderer({canvas:gl,antialias:true,preserveDrawingBuffer:true});r.setSize(W,H,false);r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;r.setClearColor(G);
 const s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,W/H,.5,120);
 s.add(new THREE.HemisphereLight(0xeef2f6,0xffffff,2.0));const su=new THREE.DirectionalLight(0xffffff,2.1);su.position.set(-5,12,9);su.castShadow=true;su.shadow.mapSize.set(2048,2048);Object.assign(su.shadow.camera,{left:-10,right:10,top:9,bottom:-9,near:1,far:40});su.shadow.radius=5;su.shadow.bias=-.0006;s.add(su);
 const M=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.85,...o});
 const FY=-3.6,EX=2.7;
 const box=(w,h,d,m,x,y,z,p=s)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);b.position.set(x,y,z);b.castShadow=b.receiveShadow=true;p.add(b);return b};
 for(const q of[-1,1]){box(9,24,3.4,M('#FFB877'),q*(EX+4.5),-12.02,-1.1);box(9.06,.16,3.46,M('#FFE3C7'),q*(EX+4.5),.0,-1.1)}
-box(2*EX,20,5,M(V2?PU:'#5B7CFF'),0,FY-10,-.6);
+box(2*EX,20,5,M('#FFE3C7'),0,FY-10,-.6);
 // Figuren
 function fig(x,d,col){const g=new THREE.Group();g.position.set(x,.08,0);s.add(g);
  const b=new THREE.Mesh(new THREE.CapsuleGeometry(.4,.75,8,28),M(col));b.position.y=1.02;b.castShadow=true;g.add(b);
  const k=new THREE.Mesh(new THREE.SphereGeometry(.36,32,24),M('#FFB877'));k.position.y=2.12;k.castShadow=true;g.add(k);
- const h=new THREE.Mesh(new THREE.SphereGeometry(.385,32,24,0,7,0,1.45),M(V2?IN:G));h.position.y=2.17;h.rotation.z=d*.35;g.add(h);
+ const h=new THREE.Mesh(new THREE.SphereGeometry(.385,32,24,0,7,0,1.45),M(IN));h.position.y=2.17;h.rotation.z=d*.35;g.add(h);
  for(const z of[.13,.33]){const e=new THREE.Mesh(new THREE.SphereGeometry(.045,12,10),new THREE.MeshBasicMaterial({color:G}));e.position.set(d*(z<.2?.345:.2),2.1,z<.2?.13:.31);g.add(e)}
  for(const q of[-1,1]){const l=new THREE.Mesh(new THREE.CapsuleGeometry(.14,.3,6,12),M(IN));l.position.set(q*.19,.28,0);l.castShadow=true;g.add(l)}
  const arm=new THREE.Group();arm.position.set(0,1.45,.36);g.add(arm);const a=new THREE.Mesh(new THREE.CapsuleGeometry(.12,.62,6,14),M(col));a.position.x=d*.42;a.rotation.z=Math.PI/2;a.castShadow=true;arm.add(a);const ha=new THREE.Mesh(new THREE.SphereGeometry(.14,16,12),M('#FFB877'));ha.position.x=d*.86;arm.add(ha);
