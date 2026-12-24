@@ -1,0 +1,5 @@
+t105 Die Maske (v2): Sprechtext für eine spätere Stimme (pro Zeile ab Sekunde)
+0.0  Zwischen zwei Stockwerken nimmst du sie ab.
+4.1  62 Prozent verstecken einen Teil von sich.
+8.2  Eine Person reicht.
+10.8 Sag heute einer Person: Ist gerade viel. Link in der Bio.

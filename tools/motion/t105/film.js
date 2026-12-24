@@ -1,18 +1,18 @@
-// t105 Die Maske. Röntgenblick in den Lift: Tür zu, Maske runter. Wende: Eine Person lässt sie unten, die andere zieht nach.
+// t105 v2 Die Maske (Farbwelt Sonne, Änderung des Kritikers 24.12.). Röntgenblick in den Lift: Tür zu, Maske runter. Wende: Eine Person lässt sie unten, die andere zieht nach.
 function createFilm(W,H,cv){
-const DUR=15,G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',WH='#FFFFFF';
+const DUR=15,G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#33465F',WH='#FFFFFF',SO='#FFD166',HI='#8EC5FF',TU=8.2;
 const x=cv.getContext('2d');
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ez=v=>{v=clamp(v);return v*v*v*(v*(6*v-15)+10)},io=(t,a,b)=>ez((t-a)/(b-a)),L=(a,b,u)=>a+(b-a)*u;
 const back=v=>{v=clamp(v);const c=1.5;return 1+(c+1)*Math.pow(v-1,3)+c*Math.pow(v-1,2)};
 const rr=(a,b,w,h,r,f)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fillStyle=f;x.fill()};
 const line=(p,w,c)=>{x.beginPath();x.moveTo(...p[0]);p.length==3?x.quadraticCurveTo(...p[1],...p[2]):x.lineTo(...p[1]);x.lineWidth=w;x.strokeStyle=c;x.lineCap='round';x.stroke()};
 const CX=540,CL=205,CR=875,CT=640,FL=1296;
-const cl0=1.3,cl1=2.1,op0=5.8,op1=6.4,c20=7.5,c21=8.2;
+const cl0=.7,cl1=1.4,op0=5.8,op1=6.4,c20=7.5,c21=8.2;
 const door=t=>t<op0?io(t,cl0,cl1):t<c20?1-io(t,op0,op1):io(t,c20,c21)*(1-io(t,12.0,12.7));
-const fahrt=t=>io(t,2.2,2.8)*(1-io(t,4.8,5.3))+io(t,8.3,8.9)*(1-io(t,11.2,11.8));
+const fahrt=t=>io(t,1.5,2.1)*(1-io(t,4.8,5.3))+io(t,8.3,8.9)*(1-io(t,11.2,11.8));
 let dist=[0];for(let i=1;i<=DUR*60+5;i++)dist.push(dist[i-1]+fahrt(i/60)/60);
 // Maske: 1 = auf dem Gesicht, 0 = unten in der Hand
-const mA=t=>t<4?1-io(t,2.6,3.5):t<7?io(t,5.05,5.6):1-io(t,8.5,9.5), mB=t=>1-io(t,9.9,10.8);
+const mA=t=>t<4?1-io(t,1.7,2.5):t<7?io(t,4.9,5.5):1-io(t,8.45,9.25), mB=t=>1-io(t,9.6,10.5);
 function mask(mx,my,s,rot){x.save();x.translate(mx,my);x.rotate(rot);x.scale(s,s);
  x.beginPath();x.moveTo(-74,-46);x.quadraticCurveTo(0,-72,74,-46);x.quadraticCurveTo(80,50,0,84);x.quadraticCurveTo(-80,50,-74,-46);x.closePath();x.fillStyle=WH;x.fill();x.lineWidth=8;x.lineJoin='round';x.strokeStyle=G;x.stroke();
  for(const q of[-32,32]){x.beginPath();x.arc(q,-10,15,Math.PI*1.08,Math.PI*1.92);x.lineWidth=8;x.lineCap='round';x.stroke()}
@@ -52,36 +52,36 @@ function person(px,d,o){ // d: Seite der Maskenhand
  line([[px+d*92,sy+8],el,hand],46,o.arm);
  if(mp)mask(mp[0],mp[1],sc,rot);
  x.beginPath();x.arc(hand[0],hand[1],25,0,7);x.fillStyle=MU;x.fill()}
-const PAN=[[0,3.4,['Wann nimmst du','die Maske ab?']],[3.4,6.0,['Zwischen zwei','Stockwerken.']],[6.0,11.4,['62 % verstecken','einen Teil von sich.']],[11.4,15.1,['Sag heute:','«Gerade ist es viel.»']]];
+const PAN=[[0,4.1,['Zwischen zwei','Stockwerken','nimmst du sie ab.']],[4.1,8.2,['62 % verstecken','einen Teil von sich.']],[8.2,10.8,['Eine Person','reicht.']],[10.8,15.1,['Sag heute','einer Person:','«Ist gerade viel.»']]];
 function text(t){x.textAlign='left';x.textBaseline='alphabetic';
  PAN.forEach(([a,b,l],i)=>{if(t<a||t>=b)return;const k=i==0?1:back((t-a)/.4),o=(i==0?1:clamp((t-a)/.22))*(i==3?1:clamp((b-t)/.12));
-  x.globalAlpha=o;x.fillStyle=WH;x.font='800 98px Inter';x.letterSpacing='-3.4px';l.forEach((s,j)=>x.fillText(s,92,340+j*106+(1-k)*36));
-  if(i==2){x.font='500 32px Inter';x.letterSpacing='0px';x.fillStyle=MU;x.fillText('Im Job, weltweit. Quelle: Randstad Workmonitor 2025',96,508)}x.globalAlpha=1});
- if(t>12.4){const k=back((t-12.4)/.4),y=1336+(1-k)*30;x.globalAlpha=clamp((t-12.4)/.25);rr(96,y,888,108,18,GR);
+  x.globalAlpha=o;x.fillStyle=t<TU?G:WH;const fs=l.length>2?90:96;x.font=`800 ${fs}px Inter`;x.letterSpacing=(-fs*.035)+'px';l.forEach((s,j)=>x.fillText(s,92,(l.length>2?322:350)+j*(fs+4)+(1-k)*30));
+  if(i==1){x.font='500 32px Inter';x.letterSpacing='0px';x.fillText('Im Job, weltweit. Quelle: Randstad Workmonitor 2025',96,512)}x.globalAlpha=1});
+ if(t>12.2){const k=back((t-12.2)/.4),y=1336+(1-k)*30;x.globalAlpha=clamp((t-12.2)/.25);rr(96,y,888,108,18,GR);
   x.fillStyle=G;x.font='800 40px Inter';x.letterSpacing='-1px';x.fillText('Link in der Bio',136,y+68);x.strokeStyle=G;x.lineWidth=7;x.lineCap='butt';x.lineJoin='miter';x.beginPath();x.moveTo(880,y+54);x.lineTo(938,y+54);x.moveTo(922,y+38);x.lineTo(938,y+54);x.lineTo(922,y+70);x.stroke();x.globalAlpha=1}}
 function draw(t){
  const dr=door(t),op=1-dr,D=dist[Math.min(dist.length-1,Math.floor(t*60))],fz=fahrt(t);
- x.fillStyle=G;x.fillRect(0,0,W,H);
+ const NI=t>=TU;x.fillStyle=NI?G:SO;x.fillRect(0,0,W,H);
  // Schacht: Linien ziehen vorbei, wenn der Lift fährt
  x.globalAlpha=.9*fz;for(let i=0;i<9;i++){const y=600+((i*150+D*620)%1350)-150;if(y>560&&y<1900){const f=clamp((y-560)/80);x.globalAlpha=.9*fz*f;rr(0,y,150,12,0,RA);rr(930,y,150,12,0,RA)}}x.globalAlpha=1;
  // Boden mit Lichtkegel (nur im Stand)
- x.globalAlpha=1-fz;rr(0,FL,W,H-FL,0,PU);x.globalAlpha=(1-fz)*op;x.beginPath();x.moveTo(CL+30,FL);x.lineTo(CR-30,FL);x.lineTo(CR+150,H);x.lineTo(CL-150,H);x.closePath();x.fillStyle=RA;x.fill();x.globalAlpha=1;
+ x.globalAlpha=1;rr(0,FL+fz*(H-FL+10),W,H-FL,0,NI?RA:G);x.globalAlpha=(1-fz)*op;x.beginPath();x.moveTo(CL+30,FL);x.lineTo(CR-30,FL);x.lineTo(CR+150,H);x.lineTo(CL-150,H);x.closePath();x.fillStyle=NI?IN:RA;x.fill();x.globalAlpha=1;
  x.save();x.translate(0,fz?Math.sin(t*31)*1.2*fz:0);
  // Rahmen, Kabine
- rr(CL-34,CT-34,CR-CL+68,FL-CT+34,[26,26,0,0],IN);rr(CL,CT,CR-CL,FL-CT,0,LI);
+ rr(CL-34,CT-34,CR-CL+68,FL-CT+34,[26,26,0,0],t>9.05?GR:NI?IN:G);rr(CL,CT,CR-CL,FL-CT,0,LI);
  x.globalAlpha=.35;for(const q of[CL+168,CX,CR-168])rr(q-2,CT,4,FL-CT,0,MU);x.globalAlpha=1;
  rr(CL,FL-14,CR-CL,14,0,MU);rr(CX-150,CT,300,12,[0,0,8,8],WH);rr(CL+20,1080,CR-CL-40,14,7,MU);
- if(fz>0)rr(CL-34,FL,CR-CL+68,26,[0,0,18,18],IN);
+ if(fz>0)rr(CL-34,FL,CR-CL+68,26,[0,0,18,18],t>9.05?GR:NI?IN:G);
  // Anzeige
- const gi=io(t,9.3,9.7);rr(CX-74,548,148,58,12,PU);
- const fl=t<7?1+Math.min(3,Math.floor(Math.max(0,(t-2.6)/.85)+.001)):4+Math.min(2,Math.floor(Math.max(0,(t-9.0)/1.1)));
- x.fillStyle=gi>.5?GR:WH;x.font='800 40px Inter';x.letterSpacing='0px';x.textAlign='center';x.textBaseline='alphabetic';x.fillText(fl,CX-26,592);
- x.beginPath();x.moveTo(CX+10,588);x.lineTo(CX+30,562);x.lineTo(CX+50,588);x.closePath();x.globalAlpha=.35+.65*fz;x.fill();x.globalAlpha=1;
+ rr(CX-74,552,148,52,12,NI?RA:G);x.save();x.translate(0,2);
+ const fl=t<7?1+Math.min(3,Math.floor(Math.max(0,(t-1.9)/1.0)+.001)):4+Math.min(2,Math.floor(Math.max(0,(t-9.0)/1.1)));
+ x.fillStyle=WH;x.font='800 40px Inter';x.letterSpacing='0px';x.textAlign='center';x.textBaseline='alphabetic';x.fillText(fl,CX-26,592);
+ x.beginPath();x.moveTo(CX+10,588);x.lineTo(CX+30,562);x.lineTo(CX+50,588);x.closePath();x.globalAlpha=.35+.65*fz;x.fill();x.globalAlpha=1;x.restore();
  // Figuren
- const ax=375,bwalk=t>5.9&&t<7.35,bx=L(1230,706,io(t,5.9,7.35)),wv=io(t,-.3,.1)*(1-io(t,1.1,1.6));
+ const ax=375,bwalk=t>5.9&&t<7.35,bx=L(1230,706,io(t,5.9,7.35)),wv=io(t,-.3,.1)*(1-io(t,.35,.85));
  const e1=io(t,9.9,10.9);
- const A={t,m:mA(t),e:io(t,10.6,11.4),lean:0,gaze:io(t,8.9,9.3)*.8,wave:wv,reach:t<4?io(t,2.25,2.6):io(t,8.15,8.5),body:IN,arm:IN,leg:PU,bun:true};
- const B={t,m:mB(t),e:io(t,10.7,11.5),lean:0,gaze:-io(t,8.6,9.2),reach:io(t,9.55,9.9),walk:bwalk?(t-5.9)*9:0,body:RA,arm:RA,leg:IN,apron:true};
+ const A={t,m:mA(t),e:io(t,9.5,10.2),lean:0,gaze:io(t,8.9,9.3)*.8,wave:wv,reach:t<4?io(t,1.35,1.7):io(t,8.1,8.45),body:HI,arm:HI,leg:IN,bun:true};
+ const B={t,m:mB(t),e:io(t,10.35,11.05),lean:0,gaze:-io(t,8.6,9.2),reach:io(t,9.25,9.6),walk:bwalk?(t-5.9)*9:0,body:RA,arm:RA,leg:IN,apron:true};
  if(t<5&&A.m>=1&&t>3)A.reach=0;
  const hx0=A.lean;A.lean=io(t,10.9,11.5)*8;B.lean=-io(t,9.0,9.6)*10;
  person(ax,-1,A);if(t>5.9&&!bwalk)person(706,1,B);
