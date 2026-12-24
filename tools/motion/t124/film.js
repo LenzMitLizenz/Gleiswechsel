@@ -33,10 +33,10 @@ const B3=(w,h,d,m,x,y,z,p)=>add(new THREE.BoxGeometry(w,h,d),m,x,y,z,p);
 // Szene 1: Haus und Feuerwehr
 const S1=new THREE.Group();s.add(S1);const HS=new THREE.Group();S1.add(HS);HS.position.set(-1.15,0,-2.2);
 B3(3.5,2.7,2.6,M(WH),0,1.35,0,HS);const rf=new THREE.Shape();rf.moveTo(-2.1,0);rf.lineTo(0,1.55);rf.lineTo(2.1,0);rf.lineTo(-2.1,0);const rg=new THREE.ExtrudeGeometry(rf,{depth:3,bevelEnabled:false});rg.translate(0,0,-1.5);add(rg,M(IN),0,2.7,0,HS);
-B3(.75,1.5,.1,M(RA),-.95,.75,1.32,HS);const winM=M(AP,{emissive:AP,emissiveIntensity:.55});B3(1.1,.95,.1,winM,.7,1.45,1.32,HS);B3(1.1,.08,.14,M(WH),.7,1.45,1.34,HS);B3(.08,.95,.14,M(WH),.7,1.45,1.34,HS);
-// Flammen: weiche Zungen aus dem Dach und dem Fenster
+B3(.75,1.5,.1,M(RA),-.95,.75,1.32,HS);const winM=M(MU);B3(1.1,.95,.1,winM,.7,1.45,1.32,HS);B3(1.1,.08,.14,M(WH),.7,1.45,1.34,HS);B3(.08,.95,.14,M(WH),.7,1.45,1.34,HS);
+// Flammen: weiche Zungen nur aus dem Dach (v2: Fenster blaugrau, ein Apricot-Motiv)
 const fM=M(AP,{emissive:AP,emissiveIntensity:.4,roughness:1});const fp=[];for(let i=0;i<=20;i++){const u=i/20;fp.push(new THREE.Vector2(Math.max(.001,.42*Math.pow(Math.sin(Math.PI*Math.pow(u,.55)),.9)*(1-u*.25)),u*1.5))}const fG=new THREE.LatheGeometry(fp,20);
-const FL=[[-1.0,3.3,.5,1.0],[-.35,3.75,.2,1.35],[.3,3.75,.3,1.55],[.95,3.35,.5,1.1],[-.65,3.4,.95,.8],[.62,3.4,.95,.9],[.7,1.6,1.4,.5],[.35,1.6,1.4,.35],[1.05,1.6,1.4,.38]].map(([x,y,z,k])=>{const m=add(fG,fM,x,y,z,HS);m.userData=[y,k];return m});
+const FL=[[-1.0,3.3,.5,1.0],[-.35,3.75,.2,1.35],[.3,3.75,.3,1.55],[.95,3.35,.5,1.1],[-.65,3.4,.95,.8],[.62,3.4,.95,.9]].map(([x,y,z,k])=>{const m=add(fG,fM,x,y,z,HS);m.userData=[y,k];return m});
 // Wagen, neutral
 const TK=new THREE.Group();S1.add(TK);TK.scale.setScalar(.82);const wT=M(WH),dT=M(IN);B3(3.6,1.35,1.5,wT,0,1.15,0,TK);B3(1.25,1.0,1.5,wT,2.35,.98,0,TK);B3(.9,.62,1.54,M(G),2.55,1.35,0,TK);B3(3.62,.26,1.54,dT,0,.85,0,TK);B3(5,.2,1.4,dT,.55,.42,0,TK);
 const ld=new THREE.Group();ld.position.set(-.1,2.0,.2);ld.rotation.z=.09;TK.add(ld);for(const z of[-.25,.25])B3(3.9,.1,.08,M(MU),0,0,z,ld);for(let i=0;i<9;i++)B3(.08,.08,.5,M(MU),-1.7+i*.43,0,0,ld);
@@ -59,7 +59,7 @@ const PL=person(IN,WH,MU,RA);const PC=clip(PL);
 // Schraubenschlüssel
 const WR=new THREE.Group();PL.arm[0].add(WR);WR.position.set(0,-.78,.1);B3(.12,.75,.1,M(WH),0,-.3,0,WR);add(new THREE.TorusGeometry(.17,.07,12,24,Math.PI*1.5).rotateZ(-Math.PI*.25+Math.PI),M(WH),0,-.8,0,WR);
 const stM=M(GR,{emissive:GR,emissiveIntensity:.22});const strip=B3(4.0,.05,1,stM,-1.0,.02,0,S2);strip.castShadow=false;
-const PAN=[[0,3.6,['Feuerwehr:','«Wir nehmen','das mal mit.»'],WH,112],[3.8,7.0,['Im Job ist','das normal.'],G,120],[7.15,10.6,['«Wer macht es,','und bis wann?»'],G,112],[10.8,14.6,['Frag das heute','bei einer Sache.'],WH,108]];
+const PAN=[[0,3.6,['Feuerwehr:','«Wir nehmen','das mal mit.»'],WH,112],[3.7,6.95,['Im Job ist','das normal.'],G,120],[7.05,10.7,['«Wer macht es,','und bis wann?»'],G,112],[10.8,14.6,['Frag das heute','bei einer Sache.'],WH,108]];
 const wr=(a,b,u)=>a+(b-a)*u;
 function walk(P,t,on,sp=12){P.legs[0].rotation.x=Math.sin(t*sp)*.55*on;P.legs[1].rotation.x=-Math.sin(t*sp)*.55*on;P.g.position.y=Math.abs(Math.sin(t*sp))*.06*on}
 function draw(t){
@@ -68,7 +68,6 @@ function draw(t){
  let cx,cy,cz,D,el,az,off;
  if(one){
   const gr=.68+io(t,1.7,3.5)*.24;FL.forEach((m,i)=>{const[y,k]=m.userData,f=1+.16*Math.sin(t*13+i*2.1)+.1*Math.sin(t*23+i);m.scale.set(k*gr*(1.05-.08*Math.sin(t*11+i)),k*gr*f,k*gr);m.rotation.z=.12*Math.sin(t*9+i*1.7);m.position.y=y});
-  winM.emissiveIntensity=.5+.25*Math.sin(t*17);
   const dr=Math.pow(clamp((t-1.75)/1.75),1.9)*13;TK.position.set(1.35+dr,Math.abs(Math.sin(t*16))*.03,1.0);TK.rotation.z=t>1.7&&t<2.3?.03*Math.sin((t-1.7)/.6*Math.PI):0;whe.forEach(w=>w.rotation.z=-dr/.42);blM.emissiveIntensity=Math.sin(t*14)>0?.9:0;blM.color.copy(Math.sin(t*14)>0?cW:cM);
   // Feuerwehr notiert, nickt, steigt ein
   const go=io(t,1.15,1.7);FW.g.visible=t<1.72;FW.g.position.set(mix(.35,1.6,go),0,mix(2.7,2.35,go));FW.g.rotation.y=mix(-.35,Math.PI*.5,io(t,1.05,1.3));walk(FW,t,go>0&&go<1?1:0,15);FW.hd.rotation.x=.22+(t>.75&&t<1.15?.25*Math.sin((t-.75)/.4*Math.PI*2):0);FW.arm[0].rotation.x=FW.arm[1].rotation.x=-.95;
