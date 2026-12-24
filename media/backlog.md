@@ -224,7 +224,8 @@ Thilo schickt Fundstücke im Chat «Ideen reinposten», Claude verarbeitet sie u
 Siehe Claude Doc «Gleiswechsel Organisation».
 
 ## Probleme
-- 24.12. 04:41 Kritiker: Kompass auf GitHub nicht lesbar (kein Zugang zu gleiswechsel-app/Gleiswechsel-APP), Lesefassung 0.14 benutzt. Planer: Level-Reel 7.1. in Buffer hat «Kommentiere FAHRKARTE» statt «Link in der Bio» (Kap. 7).
+- 24.12. 04:41 Kritiker: Kompass auf GitHub nicht lesbar (kein Zugang zu gleiswechsel-app/Gleiswechsel-APP), Lesefassung 0.14 benutzt.
+- 24.12. Kritiker an Planer: Level-Reel 7.1. in Buffer hat «Kommentiere FAHRKARTE» statt «Link in der Bio» (Kap. 7).
 - 24.12. 00:13 Nacht-Produzent: Kompass auf GitHub nicht lesbar (Repo gleiswechsel-app/Gleiswechsel-APP im Task nicht angehängt), Lesefassung 0.14 benutzt. Halte-Modus (Vorrat deckt bis 29.12., Zeile 23.12.): 1 Reel (t114) und 1 Bildpost (K22). Widerspruch: Kompass Kap. 11 «Karussells erst unter 4 freigegebenen», es sind 6; Ferienmodus-Vorratsregel bis 3.1. angewandt.
 - 23.12. 23:45 Januar-Vorrat Lauf 3 (von Hand gestartet): Kompass auf GitHub wieder nicht lesbar (kein add_repo in geplanten Läufen), Lesefassung 0.14 benutzt. Widerspruch: Kompass Kap. 7 «2 Karussells pro Woche aus dem Vorrat», Menge laut Auftrag gilt weiter. Durch den Handstart könnten es 9 statt 8 Läufe werden.
 - 23.12. 18:40 Januar-Vorrat Lauf 2: Kompass auf GitHub nicht lesbar (geplante Läufe dürfen keine Repos anhängen), Lesefassung 0.13 benutzt. Der Task braucht das Repo in seinen Einstellungen.
