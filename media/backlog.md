@@ -22,6 +22,7 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
   7. Nur die Machart übernehmen. Farben, Schrift und Logo bleiben laut Auftrag, der neue Look von t140 ist mit Michael noch nicht bestätigt.
   8. Bildtext: 3 bis 5 wirklich nützliche Tipps, die man heute anwenden kann. Beim Format «Würdest du nie akzeptieren» steht dort die ausführliche Lösung.
 - Farbwelten-Test (Thilo 24.12.2026): Reels der Vorproduktion ab t123 wechseln zwischen Nacht, Tag, Apricot, Himmel, Sonne und Flieder. t110 bis t122 bleiben wie gebaut (Nachtblau mit Apricot als Akzent). Gilt nur für diesen Vorrat, Abstimmung mit Michael offen.
+- IN ARBEIT t141 Das schüchterne Nein versteckt sich in der Gärtnerei, Flieder, 24.12.2026 14:36, Vorproduktion
 
 ## FERIENMODUS 19.12.2026 bis 3.1.2027 (Thilo 14.12.2026, gilt vor allen anderen Regeln)
 - **NEU 23.12. (Thilo), geht vor:** Januar-Pilot mit 5 Personen, 4 Wochen, kostenlos, ohne KI. Offen so sagen. Kein Preis, kein «Gründungsplatz», nirgends.
