@@ -1,0 +1,5 @@
+0.0 Welche Zahl hört dein Chef?
+3.6 Die untere.
+6.1 Also: Wunschzahl nach unten.
+9.0 Gleiche Kugel. Andere Landung.
+11.6 Schreib heute deine untere Zahl auf.

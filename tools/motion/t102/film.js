@@ -1,4 +1,4 @@
-// t102 Die untere Zahl. Rampe = Lohnspanne, Kugel = das Angebot. Sie rollt immer nach unten. Wende: die ganze Rampe hebt sich.
+// t102 Die untere Zahl (v2: Unterzeile und Schilder wechseln 1 s vor dem Titel, Tafel 3 steht 2.85 s). Rampe = Lohnspanne, Kugel = das Angebot. Sie rollt immer nach unten. Wende: die ganze Rampe hebt sich.
 function createFilm(THREE,W,H,canvas){
 const DUR=15, G='#0B1A2E', MU='#A9BCD0', GR='#39E06A', LI='#EEF2F6', RA='#33465F', IN='#4D5F78';
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), ez=x=>{x=clamp(x);return x*x*(3-2*x)}, io=(t,a,b)=>ez((t-a)/(b-a));
@@ -34,22 +34,22 @@ const band=new THREE.Mesh(new THREE.TorusGeometry(R*.985,.035,12,60),M(RA));ball
 const X0=-2.55,X1=2.62-.14-R; const path=[];{let x=X0,v=.12;const dt=1/600;for(let i=0;i<600*6;i++){path.push(x);const k=(prof(x+.01)-prof(x-.01))/.02;const a=-9.5*k/(1+k*k)-.12*v;v+=a*dt;if(x>.9)v=Math.max(v-1.1*dt,.05);x+=v*dt;if(x>X1){x=X1;v=-v*.3}if(x>=X1-.001&&Math.abs(v)<.08)v=0}}
 const hitT=path.findIndex(x=>x>=X1-.002)/600;
 const roll=u=>path[Math.min(path.length-1,Math.max(0,Math.floor(u*600)))];
-const T1=1.9,T2=8.95;   // Kugel losgelassen
-const L0=6.2,L1=7.4;    // Rampe hebt sich
+const T1=1.7,T2=7.4;   // Kugel losgelassen
+const L0=4.65,L1=5.85;    // Rampe hebt sich
 const HIT1=T1+hitT,HIT2=T2+hitT;
 const PAN=[ // [von, bis, Zeilen, Farbe]
- [0,4.0,['Welche Zahl','hört dein Chef?'],'#fff'],
- [4.0,6.2,['Die untere.'],'#fff'],
- [6.2,8.8,['Also: Wunschzahl','nach unten.'],'#fff'],
- [8.8,11.4,['Gleiche Kugel.','Andere Landung.'],'#fff'],
- [11.4,15.1,['Schreib heute','deine untere Zahl auf.'],'#fff']];
+ [0,3.55,['Welche Zahl','hört dein Chef?'],'#fff'],
+ [3.55,6.1,['Die untere.'],'#fff'],
+ [6.1,8.95,['Also: Wunschzahl','nach unten.'],'#fff'],
+ [8.95,11.55,['Gleiche Kugel.','Andere Landung.'],'#fff'],
+ [11.55,15.1,['Schreib heute','deine untere Zahl auf.'],'#fff']];
 const ctx=canvas.getContext('2d');
 function text(t){
  ctx.textAlign='left';ctx.letterSpacing='-1px';ctx.textBaseline='alphabetic';
  ctx.font='700 46px Inter';ctx.fillStyle=MU;ctx.fillText(t<L0+.45?"Du sagst zum Beispiel «6'000 bis 6'400»":"Du sagst zum Beispiel «6'400 bis 6'800»",96,330);
  PAN.forEach(([a,b,l,c],i)=>{if(t<a||t>=b)return;const k=i==0?1:back((t-a)/.35),o=(i==0?1:clamp((t-a)/.2))*(i==4?1:clamp((b-t)/.12));
   ctx.globalAlpha=o;ctx.fillStyle=c;ctx.font='800 90px Inter';ctx.letterSpacing='-3.15px';l.forEach((x,j)=>ctx.fillText(x,93,450+j*106+(1-k)*36));ctx.globalAlpha=1});
- if(t>12.5){const k=back((t-12.5)/.4),y=1336+(1-k)*30;ctx.globalAlpha=clamp((t-12.5)/.25);ctx.fillStyle=GR;ctx.beginPath();ctx.roundRect(96,y,888,108,18);ctx.fill();
+ if(t>12.3){const k=back((t-12.3)/.4),y=1336+(1-k)*30;ctx.globalAlpha=clamp((t-12.3)/.25);ctx.fillStyle=GR;ctx.beginPath();ctx.roundRect(96,y,888,108,18);ctx.fill();
   ctx.fillStyle=G;ctx.font='800 40px Inter';ctx.letterSpacing='-1px';ctx.fillText('Link in der Bio',136,y+68);ctx.strokeStyle=G;ctx.lineWidth=7;ctx.beginPath();ctx.moveTo(880,y+54);ctx.lineTo(938,y+54);ctx.moveTo(922,y+38);ctx.lineTo(938,y+54);ctx.lineTo(922,y+70);ctx.stroke();ctx.globalAlpha=1}
 }
 function draw(t){
@@ -60,9 +60,9 @@ function draw(t){
  // Kugel
  let x;
  if(t<T1)x=X0+.05*Math.sin(t*7)*Math.min(1,t*3+.3); else if(t<L0+.1)x=roll(t-T1);
- else {const b=io(t,L0+.1,8.3);x=t<T2?X1+(X0-X1)*b:roll(t-T2)}
+ else {const b=io(t,L0+.1,6.95);x=t<T2?X1+(X0-X1)*b:roll(t-T2)}
  // auf dem Rückweg wird die Kugel im Bogen gehoben
- const arc=(t>L0+.1&&t<8.3)?Math.sin(Math.PI*io(t,L0+.1,8.3))*1.5:0;
+ const arc=(t>L0+.1&&t<6.95)?Math.sin(Math.PI*io(t,L0+.1,6.95))*1.5:0;
  const k=(prof(x+.02)-prof(x-.02))/.04,n=Math.hypot(1,k);
  ball.position.set(x-k/n*R*(arc?0:1),prof(x)+R/(arc?1:n)+.05+arc,.1);ball.rotation.z=-(x-X0)/R;
  // Schilder
@@ -76,7 +76,7 @@ function draw(t){
  [hi2,lo2].forEach(p=>p.scale.set(1,Math.max(.01,f2),1));
  stop.rotation.z=-(t>HIT1&&t<L0?.12*Math.exp(-(t-HIT1)*7)*Math.cos((t-HIT1)*22):t>HIT2?.12*Math.exp(-(t-HIT2)*7)*Math.cos((t-HIT2)*22):0);
  // Kamera
- const a=io(t,0,6),b=io(t,L0,7.6),c=io(t,11,13);
+ const a=io(t,0,6),b=io(t,L0,6.05),c=io(t,11,13);
  cam.position.set(2.2-1.9*a+1.6*b-.9*c,5.2+.4*b,23.4-1.0*a+.9*b);cam.lookAt(-.33,1.8+.25*b,0);
  r.render(s,cam);ctx.drawImage(gl,0,0);text(t);
 }

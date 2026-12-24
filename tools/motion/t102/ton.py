@@ -2,7 +2,7 @@
 import subprocess, glob, os, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, sosfilt, fftconvolve
-SR=44100; DUR=15.0; HITS=[3.40,7.2,10.45]; TURN=8.95; N=int(SR*(DUR+2)); rng=np.random.default_rng(102)
+SR=44100; DUR=15.0; HITS=[3.20,5.1,8.90]; TURN=7.4; N=int(SR*(DUR+2)); rng=np.random.default_rng(102)
 lp=lambda x,f:sosfilt(butter(2,f,'low',fs=SR,output='sos'),x)
 NM={'C':0,'Eb':3,'Gb':6,'A':9}; C={}
 def bank(i):
@@ -37,8 +37,8 @@ E=track(); T=lambda d:np.arange(int(SR*d))/SR
 def thump(): t=T(.4); return np.sin(2*np.pi*(70*t+2*(1-np.exp(-t*20))))*np.exp(-t*11)*np.minimum(1,t/.01)
 def ping(f): t=T(.7); return np.sin(2*np.pi*f*t)*np.exp(-t*6)*np.minimum(1,t/.012)
 def swish(d,f): t=T(d); return lp(rng.normal(0,1,len(t)),f)*np.sin(np.pi*t/d)**2
-for a,b in((1.9,3.4),(8.95,10.45)): put(E,swish(b-a,700),a,.5); put(E,thump(),b,.5)
-put(E,ping(330),3.42,.10); put(E,swish(1.1,1200),6.25,.35); put(E,ping(660),10.47,.12); put(E,ping(880),12.55,.08)
+for a,b in((1.7,3.2),(7.4,8.9)): put(E,swish(b-a,700),a,.5); put(E,thump(),b,.5)
+put(E,ping(330),3.22,.10); put(E,swish(1.1,1200),4.70,.35); put(E,ping(660),8.92,.12); put(E,ping(880),12.35,.08)
 for X in(M,):
     t=np.arange(int(SR*1.4))/SR
     for ch in(0,1): ir=lp(np.random.default_rng(ch).normal(0,1,len(t))*np.exp(-t/.35),4500); ir/=np.sqrt((ir**2).sum()); X[:,ch]+=.35*fftconvolve(X[:,ch],ir)[:N]
