@@ -307,6 +307,32 @@ Thilo 25.12.2026: sollen verwendet werden. Status für alle drei: PARKIERT bis M
 - OFFEN, Thilo entscheidet: Der Hook gibt der Person die Schuld (gegen die Regel «Das System ist schuld»). Vorschlag: «Scrollen fühlt sich an wie suchen.»
 - Bildtext: Scrollen fühlt sich an wie suchen. Ist es aber selten. / Wie viele Stellen hast du diese Woche gespeichert und nie mehr angeschaut? Nur die Zahl. / So wird aus zwanzig Tabs ein Entscheid: / 1. Nimm die eine Stelle, die dir zuerst wieder einfällt. Den Rest lässt du heute zu. / 2. Such im Inserat die drei Punkte, die wirklich zählen. Meistens stehen sie zuoberst. / 3. Schreib hinter jeden: erfüllt, teilweise oder fehlt. Mit einem Beispiel aus deiner Arbeit. / 4. Fehlt etwas? Ruf an und frag, ob es zwingend ist. Ein Anruf ist schneller als eine Bewerbung. / 5. Sag Ja oder Nein und schliess den Tab. Auch ein Nein ist ein Ergebnis. / Schick das der Person mit den zwanzig offenen Tabs. / Im Januar testen wir mit fünf Personen. Auf die Warteliste kommst du über den Link in der Bio. / #stellensuche #bewerbung #jobwechsel #schweiz #gleiswechsel
 
+### Drei kleine Geschichten (I10 bis I12)
+Thilo 25.12.2026: sollen verwendet werden. Sein Urteil zu diesen drei: «Genau so etwas erwarte ich.» Status für alle drei: PARKIERT bis Michael den neuen Look bestätigt. Bis dahin nicht einplanen, nicht nachbauen.
+- Machart: zuerst als Text geschrieben, dann gezeichnet. Ohne Pfiff, die Figur muss dafür nicht bestätigt sein. Eigene Musik je Film.
+- Videos (1080 x 1920, mit Musik), Storyboards und Szenen: https://claude.ai/artifact/MT5TJ1KhGPnbq1418532ry (nur in Thilos Konto sichtbar, Dateien noch nicht im Repo)
+- Offen: weiche Effekte (Bleistift, Flügel, Papier), je eine Fassung ohne Musik, Musik noch von niemandem gehört. Instrumente FluidR3 GM, CC BY 3.0, Nennung gehört auf die Webseite.
+- Reihenfolge (Vorschlag): I10 zuerst. I12 vorher als Trial Reel, weil der Look nah am Kinderbuch ist. Zählen: Shares pro 100 Konten, Wiedergabe, Einträge auf der Warteliste. Likes zählen nicht.
+- Vor dem Posten: Seite hinter dem Link in der Bio an den Piloten anpassen (wie bei I07 bis I09).
+
+**I10 Der Schwarm (17.6 s)** | Datenbild, Abendlicht | Klang: Orchester, fast still beim Abbiegen
+- Ablauf: Ein Punkt / die Kamera fährt zurück, 1'920 Wochen als Raster / das Raster fliegt los / eine Woche biegt ab, die anderen folgen.
+- Texte: «Dieser Punkt ist deine Woche.» / «Und das ist dein Arbeitsleben.» / «Die meisten Wochen fliegen einfach mit.» / «Bis eine abbiegt.» / «Nimm diese.» / Link in der Bio.
+- Schwäche: Das ganze Arbeitsleben auf einen Blick kann beklemmen.
+- Bildtext: Vierzig Jahre Arbeit sind rund 1'920 Wochen. An die meisten erinnert man sich nicht. An die, in denen man abgebogen ist, schon. / An welche Arbeitswoche erinnerst du dich heute noch? Schreib, was passiert ist. / So wird diese eine davon: / 1. Schau in den Kalender. Welcher Termin dieser Woche gehört wirklich dir? / 2. Wähl eine Sache, die du seit Monaten sagen willst. Nur eine. / 3. Schreib den ersten Satz auf, so wie du ihn sagen würdest. / 4. Leg fest, wem du ihn sagst und an welchem Tag. / 5. Am Freitag: Schreib in einer Zeile auf, was anders war. / Rechenbeispiel: 40 Jahre mal 48 Arbeitswochen, bei vier Wochen Ferien pro Jahr (Schweizer Minimum ab 20 Jahren, OR Art. 329a). Schick das der Person, mit der du deine beste Arbeitswoche hattest. / Link in der Bio. / #arbeitsleben #zeit #motivation #jobwechsel #gleiswechsel
+
+**I11 Ein Knick (17.4 s)** | Handzeichnung, ein Strich | Klang: Klavier, ein Ton bis zum Knick
+- Ablauf: Dieselbe Linie zeichnet Tag um Tag / sie steigt zum ersten Mal / die Kamera fährt zurück, das Gekritzel ist das Wort «anders».
+- Texte: «Jeden Tag die gleiche Linie.» / «Dann ein kleiner Knick.» / «Aus der Nähe kaum zu sehen.» / «Von weitem ist alles anders.» / «Mach heute einen kleinen Knick.» / Link in der Bio.
+- Schwäche: Die Auflösung kommt erst nach rund 10 Sekunden.
+- Bildtext: Niemand ändert sein Leben an einem Montag. Man biegt ein kleines Stück ab, und ein Jahr später steht man woanders. / Was war dein letzter kleiner Knick? Ein Wort. / Fünf, die in einen einzigen Tag passen: / 1. Geh heute zur vereinbarten Zeit nach Hause. Ohne Erklärung. / 2. Frag jemanden, dessen Arbeit dich interessiert: «Wie bist du dazu gekommen?» / 3. Sag einmal: «Das schaffe ich diese Woche nicht. Was hat Vorrang?» / 4. Speichere eine Stelle, die dich neugierig macht. Nur anschauen. / 5. Trag einen Termin mit dir selbst ein. 20 Minuten, nächste Woche. / Schick das jemandem, der gerade abbiegt und es noch nicht merkt. / Link in der Bio. / #neuanfang #arbeit #jobwechsel #mut #gleiswechsel
+
+**I12 Der richtige Moment (18.2 s)** | Märchen als Aufklappbuch | Klang: Walzer
+- Ablauf: Jemand wartet auf einer Bank / Jahreszeiten ziehen vorbei / der richtige Moment sitzt hinter der Hecke und wartet auch / jemand geht los.
+- Texte: «Es war einmal jemand, der wartete.» / «Auf den richtigen Moment.» / «Der richtige Moment wartete auch.» / «Da ging jemand los.» / «Schreib heute die erste Zeile.» / Link in der Bio.
+- Schwäche: nah am Kinderbuch.
+- Bildtext: Der richtige Moment kommt selten vorbei und klopft. Meistens sitzt er zwei Meter weiter und denkt dasselbe von dir. / Worauf wartest du gerade? Ein Wort. / Fünf erste Zeilen zum Abschreiben: / 1. Fürs Lohngespräch: «Ich möchte über meinen Lohn reden. Passt dir nächste Woche?» / 2. Für eine neue Aufgabe: «Das würde ich gern übernehmen. Was brauchst du dafür von mir?» / 3. Für mehr Luft: «Ich möchte mein Pensum anschauen. Wann hast du Zeit?» / 4. Für eine Stelle: «Ich habe Ihr Inserat gelesen und eine kurze Frage dazu.» / 5. Für dich: «In einem Jahr möchte ich ...» Und dann ehrlich weiterschreiben. / Schick das jemandem, der noch auf der Bank sitzt. / Link in der Bio. / #mut #neuanfang #lohngespräch #jobwechsel #gleiswechsel
+
 ## Agenten-Team
 Siehe Claude Doc «Gleiswechsel Organisation».
 
