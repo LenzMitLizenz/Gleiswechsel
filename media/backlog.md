@@ -8,6 +8,9 @@
 Buffer-Ideen stehen bei 96 von 100 (Gratis-Plan, Grenze für neue Ideen: 90). Neue Stücke deshalb nur hier und im Repo.
 Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 
+## KALENDER 26.12.2026 bis 9.1.2027 (Thilo 26.12.2026, gilt vor allen anderen Terminen und Mengen in dieser Datei)
+Zwei Wochen lang pro Tag 1 Karussell und 2 Reels, dazu 6 englische Trial Reels vom 26. bis 28.12. Tage, Zeiten und Dateien stehen im Projekt-Doc claude/Kalender_26.12._bis_9.1.2027.md. Stücke, die dort stehen, sind freigegeben (Auswahl von Thilo an Claude abgegeben), auch wenn unten noch «WARTET AUF THILO» steht. Neu im Repo: media/reels/neu/ (elf Filme im neuen Design, sechs englische Fassungen) und media/reels/app/ (zehn App-Reels mit bildtexte.md).
+
 ## JANUAR-VORRAT (Thilo 23.12.2026)
 - Task «Gleiswechsel Vorproduktion Januar»: jede Stunde 2 Reels bis 25.12. 05:27, nur Reels (Thilo 23.12.2026). Ziel ab 4.1.2027 (1. bis 3.1. sind mit Launch-Karussells und Reels belegt). Status PRÜFEN, der Kritiker entscheidet wie immer.
 - **STOPP 25.12.2026 06:28: Vorproduktion beendet, Task deaktiviert.** Bilanz der Reels ab t102 (ohne Thilos Film t103): PRÜFEN 2 (t108 v2, t179), VORRAT 21, VERWORFEN 12 (t102, t107, t109, t114, t116, t119, t125, t127, t133, t134, t141, t143; Zeile von t107 schon entfernt). Dazu WARTET AUF THILO 35: 30 aus der Vorproduktion (t144 bis t167, t173 bis t178) und 5 von Thilo (t140, t142, t170 bis t172). Offen: Logo-Ende, Farben ausserhalb Kompass Kap. 6 und Länge über 15 s.
