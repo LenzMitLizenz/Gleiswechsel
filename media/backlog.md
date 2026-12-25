@@ -25,6 +25,7 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
   10. **Logo-Ende (Thilo 24.12., «gerne rebranden»):** Jedes Reel endet mit tools/motion/logo_ende/ (1.3 s, neues Logo): `python3 logo_ende.py reel.mp4 reel_logo.mp4`. Kein zweites Logo im Film selbst. Lehnt Michael das neue Logo ab: outro.html ändern, outro.py, dann logo_ende.py nochmals auf die Fassungen ohne _logo.
   11. Nicht farblos: mindestens ein grosses Ding in Blau #4F6BFF, Gelb #FFD257 oder Apricot #FF9A5C. Kleine Abweichungen vom Corporate Design sind laut Thilo in Ordnung.
 - Farbwelten-Test (Thilo 24.12.2026): Reels der Vorproduktion ab t123 wechseln zwischen Nacht, Tag, Apricot, Himmel, Sonne und Flieder. t110 bis t122 bleiben wie gebaut (Nachtblau mit Apricot als Akzent). Gilt nur für diesen Vorrat, Abstimmung mit Michael offen.
+- IN ARBEIT t166 Das Navi, das nur «Falsch» sagt, 25.12. 01:36, Vorproduktion
 
 ## FERIENMODUS 19.12.2026 bis 3.1.2027 (Thilo 14.12.2026, gilt vor allen anderen Regeln)
 - **NEU 23.12. (Thilo), geht vor:** Januar-Pilot mit 5 Personen, 4 Wochen, kostenlos, ohne KI. Offen so sagen. Kein Preis, kein «Gründungsplatz», nirgends.
