@@ -1,3 +1,4 @@
+// v2 (Kritiker 25.12.): Tafel 2 steht 3.2 s, alles danach 0.7 s später.
 // t108 Drei Wörter zu viel. Ein Papierflieger soll über die Lücke. «vielleicht», «nur», «kurz» hängen dran, er stürzt ab. Wende: ohne Anhang fliegt er rüber.
 function createFilm(THREE,W,H,canvas){
 const G='#0B1A2E',MU='#A9BCD0',GR='#39E06A',LI='#EEF2F6',RA='#33465F',IN='#4D5F78',PU='#24364F',WH='#FFFFFF';
@@ -36,23 +37,23 @@ const cards=['vielleicht','nur','kurz'].map((w,i)=>{const c=document.createEleme
 const V=a=>new THREE.CatmullRomCurve3(a.map(([x,y])=>new THREE.Vector3(x,y,.55)),false,'centripetal');
 const P1=V([[-2.5,2.05],[-1.6,2.3],[-.6,1.9],[.15,.4],[.42,-1.5],[.55,FY+1.12]]);
 const REST=[.55,FY+1.12],P2=V([REST,[1.0,-1.1],[.9,1.0],[-.35,2.3],[-1.45,1.35],[-.6,.35],[1.0,1.0],[1.75,1.72],[2.4,1.6]]);
-const CR=2.35,FL0=6.3,FL1=9.0;
+const CR=2.35,FL0=7.0,FL1=9.7;
 const trail=new THREE.Mesh(new THREE.TubeGeometry(P2,700,.055,10),new THREE.MeshBasicMaterial({color:GR}));trail.position.z=-.12;s.add(trail);
 const u1=t=>{const v=clamp(t/CR);return .1+.9*(.55*v+.45*v*v*v)},u2=t=>{const v=clamp((t-FL0)/(FL1-FL0));return ez(v)*.5+.5*(1-Math.pow(1-v,1.7))};
 const ang=(c,u)=>{const q=c.getTangentAt(clamp(u,0.001,.999));return Math.atan2(q.y,q.x)};
 const RA0=ang(P1,1);
-const RELE=[4.2,4.8,5.4];
+const RELE=[4.4,5.1,5.8];
 const restC=[[-.95,FY+1.62,.09],[-1.12,FY+1.0,-.07],[-.86,FY+.37,.03]];
-const PAN=[[0,3.6,['«Ich wollte vielleicht','nur kurz fragen ...»']],[3.6,6.2,['Drei Wörter','zu viel.']],[6.2,9.8,['«Ich möchte über','meinen Lohn reden.»']],[9.8,15.1,['Sag den Satz heute','einmal laut.']]];
+const PAN=[[0,3.7,['«Ich wollte vielleicht','nur kurz fragen ...»']],[3.7,6.9,['Drei Wörter','zu viel.']],[6.9,10.7,['«Ich möchte über','meinen Lohn reden.»']],[10.7,15.1,['Sag den Satz heute','einmal laut.']]];
 const c=canvas.getContext('2d');
 function text(t){c.textAlign='left';c.textBaseline='alphabetic';
  PAN.forEach(([a,b,l],i)=>{if(t<a||t>=b)return;const k=i==0?1:back((t-a)/.4),o=(i==0?1:clamp((t-a)/.22))*(i==3?1:clamp((b-t)/.12));
   c.globalAlpha=o;c.fillStyle='#FFFFFF';c.font='800 92px Inter';c.letterSpacing='-3.3px';l.forEach((q,j)=>{window.TW=Math.max(window.TW||0,c.measureText(q).width);c.fillText(q,i==0||i==2?(j?92:62):92,350+j*102+(1-k)*36)});c.globalAlpha=1});
- if(t>12.2){const k=back((t-12.2)/.4),y=1336+(1-k)*30;c.globalAlpha=clamp((t-12.2)/.25);c.beginPath();c.roundRect(96,y,888,108,18);c.fillStyle=GR;c.fill();
+ if(t>12.4){const k=back((t-12.4)/.4),y=1336+(1-k)*30;c.globalAlpha=clamp((t-12.4)/.25);c.beginPath();c.roundRect(96,y,888,108,18);c.fillStyle=GR;c.fill();
   c.fillStyle=G;c.font='800 40px Inter';c.letterSpacing='-1px';c.fillText('Link in der Bio',136,y+68);c.strokeStyle=G;c.lineWidth=7;c.lineCap='butt';c.lineJoin='miter';c.beginPath();c.moveTo(880,y+54);c.lineTo(938,y+54);c.moveTo(922,y+38);c.lineTo(938,y+54);c.lineTo(922,y+70);c.stroke();c.globalAlpha=1}}
 function plane(t){ // Lage des Fliegers
  if(t<CR){const u=u1(t),p=P1.getPointAt(u);return{x:p.x,y:p.y,a:ang(P1,u),b:.12*Math.sin(t*5)}}
- if(t<FL0){const q=t-CR,w=Math.exp(-q*5)*Math.sin(q*26)*.16;let l=0;RELE.forEach(z=>{if(t>z)l+=.1*(1-Math.exp(-(t-z)*7)*Math.cos((t-z)*16))});const up=io(t,5.7,FL0);
+ if(t<FL0){const q=t-CR,w=Math.exp(-q*5)*Math.sin(q*26)*.16;let l=0;RELE.forEach(z=>{if(t>z)l+=.1*(1-Math.exp(-(t-z)*7)*Math.cos((t-z)*16))});const up=io(t,6.4,FL0);
   return{x:REST[0]-up*.02,y:REST[1]+l*.5*(1-up),a:mix(RA0+w+l*1.1,ang(P2,0),up),b:0}}
  const u=u2(t),p=P2.getPointAt(u);let a=ang(P2,u);const ld=io(t,FL1-.35,FL1);return{x:p.x,y:p.y+(t>FL1?hop(t)*1:0),a:mix(a,-.05,0),b:.25*Math.sin((t-FL0)*2.6)*(1-ld)}}
 const hop=t=>{const q=t-FL1;return q>0&&q<1.2?Math.abs(Math.sin(q*Math.PI/.6))*.28*(1-q/1.2):0};
@@ -66,12 +67,12 @@ function draw(t){
   g.visible=e<1.1;g.position.set(x,y,z);g.rotation.set(0,0,ro)});
  trail.visible=t>FL0;trail.geometry.setDrawRange(0,Math.floor(700*clamp(u2(t)-.012))*60);
  // Figuren
- A.g.position.y=.08+Math.max(0,hop(t-.25))*.8;A.arm.rotation.z=mix(.75,-.95,io(t,0,.9))*(t<9?1:1)+io(t,9.2,9.6)*1.8;A.g.rotation.z=-.1*(1-io(t,.2,1))-.1*io(t,2.2,2.6)*(1-io(t,6.5,7.2));
- B.g.position.y=.08+hop(t);B.arm.rotation.z=-mix(-.9,.25,io(t,8.0,8.8));B.g.rotation.z=.1*io(t,8.2,8.9)*(1-io(t,9,9.5));
+ A.g.position.y=.08+Math.max(0,hop(t-.25))*.8;A.arm.rotation.z=mix(.75,-.95,io(t,0,.9))*(1)+io(t,9.9,10.3)*1.8;A.g.rotation.z=-.1*(1-io(t,.2,1))-.1*io(t,2.2,2.6)*(1-io(t,7.2,7.9));
+ B.g.position.y=.08+hop(t);B.arm.rotation.z=-mix(-.9,.25,io(t,8.7,9.5));B.g.rotation.z=.1*io(t,8.9,9.6)*(1-io(t,9.7,10.2));
  // Kamera
- const f1=io(t,3.3,4.3),f2=io(t,6.2,7.6),f3=io(t,9.2,10.9);
+ const f1=io(t,3.3,4.3),f2=io(t,6.9,8.3),f3=io(t,9.9,11.6);
  let fx=mix(p.x-.45,-.25,io(t,1.5,2.6)),fy=mix(p.y-.35,FY+1.75,io(t,1.6,2.7)),d=mix(15,14.5,f1);
- fx=mix(fx,.9,f2);fy=mix(fy,.75,f2);d=mix(d,22,f2);fx=mix(fx,.1,f3);fy=mix(fy,.55,f3);d=mix(d,32.5,f3)-io(t,10.5,15)*.7;
+ fx=mix(fx,.9,f2);fy=mix(fy,.75,f2);d=mix(d,22,f2);fx=mix(fx,.1,f3);fy=mix(fy,.55,f3);d=mix(d,32.5,f3)-io(t,11.2,15)*.7;
  const sh=t>CR?Math.exp(-(t-CR)*7)*Math.sin((t-CR)*48)*.09:0;
  cam.position.set(fx+d*.05,fy+d*.10+sh,d);cam.lookAt(fx,fy+sh,0);r.render(s,cam);c.drawImage(gl,0,0);text(t)}
 return{draw}}
