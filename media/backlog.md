@@ -27,6 +27,7 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
   12. **Jedes Reel sieht anders aus (Thilo 25.12., «super the same way»):** Grundfarbe und Bildaufbau nie gleich wie bei den letzten vier Reels. Nicht mehr: nachtblauer Rahmen mit cremefarbenem Raum. Grundfarben reihum Violett #5A2BD6, Petrol #067F7A, Pink #D42A7C, Orange #D9520E, Blau #2A4BFF, Möbel und Kleidung in einer Gegenfarbe dazu. Schnell umfärben: `python3 tools/motion/farbwelt/bunt.py ein_logo.mp4 aus_bunt.mp4 pink`.
   13. **Stimme (Thilo 25.12.):** Vorbilder t170, t171, t172. Die Stimme ist eine Figur im Film und liest nie den Bildtext vor. Im Bild nur Stichworte, damit es auch ohne Ton klappt. vidIQ kostet Credits: in den stündlichen Läufen nie selbst erzeugen, nur nach einem Ja von Thilo.
 - Farbwelten-Test (Thilo 24.12.2026): Reels der Vorproduktion ab t123 wechseln zwischen Nacht, Tag, Apricot, Himmel, Sonne und Flieder. t110 bis t122 bleiben wie gebaut (Nachtblau mit Apricot als Akzent). Gilt nur für diesen Vorrat, Abstimmung mit Michael offen.
+- IN ARBEIT t175 Dein Job bewirbt sich bei dir am Tisch, 25.12. 03:30, Vorproduktion
 
 ## Thilos Filme (HeyGen und eigene)
 Stand 25.12.2026. Diese Videos liegen nur in Buffer, nicht im Repo, darum fehlten sie im Vorrat unten. Bildtexte: Projekt-Doc claude/motion/Thilos_Filme_Einplanung.md. Nicht nachbauen.
