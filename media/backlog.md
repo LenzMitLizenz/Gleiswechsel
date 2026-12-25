@@ -277,6 +277,34 @@ Thilo schickt Fundstücke im Chat «Ideen reinposten», Claude verarbeitet sie u
 - Abstand zu K08 (2.1.) und t104, Termin frühestens 6.1.2027.
 - Offen: Michaels Pfiff einsetzen, Endfassung (1080 x 1920, Bewegungsunschärfe, Effekte, Fassung ohne Musik), zweiter Hook für Trial Reels: «Unzufrieden im Job? Kündigen ist nur ein Gleis.»
 - Storyboard, Bildtext, Rohfassung und Szene: https://claude.ai/artifact/Smhim9HafP2cvHydQsMrwA (nur für Thilo sichtbar)
+- Thilo 25.12.2026: soll verwendet werden. Sobald der Look bestätigt ist, Endfassung bauen und einplanen.
+
+### Drei Reels zum Mitmachen (I07 bis I09)
+Thilo 25.12.2026: sollen verwendet werden. Status für alle drei: PARKIERT bis Michael den neuen Look bestätigt. Danach Endfassung bauen, Kritiker, einplanen. Bis dahin nicht einplanen, nicht nachbauen.
+- Ziel: Leute auf die Warteliste und in die App bringen. Jedes Reel zeigt einen Bereich der App und ein Gefühl. Entspricht Michaels Test mit drei Ansätzen im gleichen Design.
+- Rohfassungen (720 x 1280, mit Ton), Storyboards, Szenen und Pfiffs Posen: https://claude.ai/artifact/EW5gfLEsnXz6WciERQSb2V (nur in Thilos Konto sichtbar, Dateien noch nicht im Repo)
+- Endfassung: 1080 x 1920, Bewegungsunschärfe, weiche Effekte, je eine Fassung ohne Musik.
+- Test: als Trial Reels, gleiche Uhrzeit, je drei Tage Abstand. Reihenfolge (Vorschlag): I07, I08, I09. Zählen: neue Einträge auf der Warteliste in 48 Stunden pro erreichte Konten, dazu Shares pro 100 Konten und Wiedergabe. Likes zählen nicht. Vom Sieger drei neue Hooks bauen.
+- Vorher klären: Seite hinter dem Link in der Bio passt nicht zum Piloten (nennt Start am 1. Januar und Gründungsplätze für die ersten 10, vereinbart sind 5 Personen, kostenlos). Erster Bildschirm der App für neue Personen: Michael.
+- Pfiff: neue Posen (Laufen in 12 Bildern, Winken, Jubel) sind für weitere Reels nutzbar, sobald Michael die Figur bestätigt.
+
+**I07 Drei Sachen (Rohfassung, 16.6 s)** | Motiv Erleichterung, lösungsorientiert | App: Heute | Klang: lofi, Treffer 3.55/5.1/7.7/8.9/10.1/11.1/13.3, Wende 11.1
+- Ablauf: Nacht, Pfiff neben einem wackelnden Stapel / Wende: Die Blätter fliegen weg und werden Sterne / drei Karten, drei Haken, das Licht geht aus.
+- Texte: «Du musst heute nicht alles schaffen.» / «Drei Sachen reichen.» / «Dann ist Feierabend.» / «Mach heute nur die erste.» / Link in der Bio.
+- Schwäche: trifft vor allem Leute, die schon suchen.
+- Bildtext: Nach der Arbeit noch zwanzig Dinge für die Stellensuche? Musst du nicht. / Was liegt bei dir zuoberst auf dem Stapel? Ein Wort. / So machst du den Stapel heute kleiner: / 1. Schreib alles auf, was offen ist. Eine Minute, ohne Ordnung. / 2. Markiere höchstens drei Dinge, bei denen es ein Datum gibt oder jemand wartet. / 3. Mach heute nur das erste. Stell dir 20 Minuten. / 4. Schreib daneben, was morgen als Erstes kommt. Dann musst du nachts nicht daran denken. / 5. Danach Handy weg. Der Rest wartet. / Schick das jemandem, der nach der Schicht noch Bewerbungen schreibt. / Im Januar testen wir mit fünf Personen. Auf die Warteliste kommst du über den Link in der Bio. / #feierabend #stellensuche #bewerbung #jobwechsel #gleiswechsel
+
+**I08 Der Koffer (Rohfassung, 16.4 s)** | Motiv Stolz, aspirativ | App: Profil | Klang: kino, Treffer 3.55/4.15/5.6/7.05/8.6/13.15, Wende 3.55
+- Ablauf: Pfiff hüpft auf einem Koffer, der nicht zugeht / Wende: Er springt auf, heraus kommen «Neue eingearbeitet», «Streit geschlichtet», «Dienstplan gerettet» / alles wird eingepackt, der Deckel hält.
+- Texte: «Du kannst mehr, als du aufschreibst.» / «Steht das in deinem Lebenslauf?» / «Pack heute drei Dinge ein.» / Link in der Bio.
+- Schwäche: freundlich, wenig Reibung.
+- Bildtext: Dein Lebenslauf sagt, wo du warst. Selten sagt er, was ohne dich nicht gelaufen wäre. / Was hast du diesen Monat gerettet, das in keinem Stellenbeschrieb steht? Schreib es in die Kommentare. / So findest du deine drei Dinge in 5 Minuten: / 1. Denk an letzte Woche: Wann kam jemand mit einem Problem zu dir? / 2. Was hast du übernommen, das am Anfang nicht deine Aufgabe war? / 3. Wem hast du etwas beigebracht? / 4. Schreib jedes als Satz mit Ergebnis: «Zwei neue Kolleginnen eingearbeitet, beide arbeiten heute selbständig.» / 5. Leg die Liste ab. Du brauchst sie fürs Lohngespräch genauso wie für eine Bewerbung. / Schick das der Kollegin, die immer sagt: «Ich mache ja nur meinen Job.» / Im Januar testen wir mit fünf Personen. Auf die Warteliste kommst du über den Link in der Bio. / #lebenslauf #stärken #lohngespräch #arbeit #gleiswechsel
+
+**I09 Du scrollst (Rohfassung, 16.4 s)** | Motiv Unruhe, provokativ | App: Stellencheck | Klang: puls, Treffer 3.6/6.9/7.7/9.9/10.7/11.5/13.2, Wende 6.9
+- Ablauf: Pfiff rennt auf einem Handy wie auf einem Laufband, die Inserate laufen durch / Wende: Er springt ab, eine Stelle bleibt / drei Anforderungen: erfüllt, erfüllt, fehlt / «Ja» wird grün.
+- Texte: «Du suchst keine Stelle. Du scrollst.» / «Viel gesehen. Nichts entschieden.» / «Nimm nur eine.» / «Passt sie zu dir?» / «Entscheide heute über eine Stelle.» / Link in der Bio.
+- OFFEN, Thilo entscheidet: Der Hook gibt der Person die Schuld (gegen die Regel «Das System ist schuld»). Vorschlag: «Scrollen fühlt sich an wie suchen.»
+- Bildtext: Scrollen fühlt sich an wie suchen. Ist es aber selten. / Wie viele Stellen hast du diese Woche gespeichert und nie mehr angeschaut? Nur die Zahl. / So wird aus zwanzig Tabs ein Entscheid: / 1. Nimm die eine Stelle, die dir zuerst wieder einfällt. Den Rest lässt du heute zu. / 2. Such im Inserat die drei Punkte, die wirklich zählen. Meistens stehen sie zuoberst. / 3. Schreib hinter jeden: erfüllt, teilweise oder fehlt. Mit einem Beispiel aus deiner Arbeit. / 4. Fehlt etwas? Ruf an und frag, ob es zwingend ist. Ein Anruf ist schneller als eine Bewerbung. / 5. Sag Ja oder Nein und schliess den Tab. Auch ein Nein ist ein Ergebnis. / Schick das der Person mit den zwanzig offenen Tabs. / Im Januar testen wir mit fünf Personen. Auf die Warteliste kommst du über den Link in der Bio. / #stellensuche #bewerbung #jobwechsel #schweiz #gleiswechsel
 
 ## Agenten-Team
 Siehe Claude Doc «Gleiswechsel Organisation».
