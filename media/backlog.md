@@ -402,6 +402,7 @@ Thilo 25.12.2026: sollen verwendet werden. Sein Urteil zu diesen drei: «Genau s
 Siehe Claude Doc «Gleiswechsel Organisation».
 
 ## Probleme
+- 26.12. 00:13 Nacht-Produzent: Kompass auf GitHub nicht lesbar (gleiswechsel-app/Gleiswechsel-APP nicht im Task), Lesefassung 0.20. Nichts gebaut: Kap. 11 (Reels über 7 Tage, Vorrat bis 26.1.; über 4 Karussells frei) geht vor Vorratsregel. Ferienmodus bis 3.1. voll.
 - 25.12. 05:47 Planer: Kompass auf GitHub nicht lesbar (gleiswechsel-app/Gleiswechsel-APP nicht im Task), Lesefassung 0.16 benutzt. Buffer 10/10, keine Fehler, kein Verstoss gegen Kap. 4. t103 nachgemischt (max. Momentan -8.2 auf -12.4 LUFS), «Ja… aber» So 27.12. 20:30 eingeplant.
 - 25.12. Planer an nächsten Lauf: Bildpost So 27.12. 07:30 noch leer (K12), Platz wird frei, sobald heute K09 und «Ich steig irgendwann um» gesendet sind. Mo 28.12. 20:30: «Feierabend, zerlegt» fehlt als Asset in Buffer, dort t97 oder t101 (beide nur bis 31.12.).
 - 25.12. Planer: Roter Faden, Abschnitt Ferienmodus, nennt noch «Gründungsplatz CHF 190» für die Launch-Posts. Widerspricht Kompass Kap. 4. Nur Lesefehler-Risiko, keine Buffer-Posts betroffen.
