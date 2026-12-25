@@ -270,6 +270,13 @@ Thilo schickt Fundstücke im Chat «Ideen reinposten», Claude verarbeitet sie u
 - Offen: Look aus dem Designbuch-Entwurf 2.0. Hook gilt nur bis 31.12., danach «Dieses Jahr wieder so?». Kein Schritt für heute. Nutzenversprechen gegen den Januar-Piloten prüfen.
 - Datei: Gleiswechsel_Reel_Morgen.mp4, liegt bei Thilo im Chat vom 24.12., noch nicht im Repo.
 
+**I06 Nicht jeder Gleiswechsel ist eine Kündigung (Rohfassung, 16.2 s)** | Status PARKIERT bis Michael den neuen Look bestätigt (Thilo 25.12.2026). Nicht einplanen, nicht nachbauen.
+- Ablauf: Pfiff fährt im blauen Zug an den Stationen «Mehr Lohn», «Neue Stelle», «Bleiben, aber anders» vorbei / Wende: Der Zug hält vor einem leeren Schild, Gleis und Schreiblinie werden grün.
+- Schritt: «Schreib deine Station heute auf.» Link in der Bio. Kandidat zum Anpinnen, weil er den Namen erklärt.
+- Abstand zu K08 (2.1.) und t104, Termin frühestens 6.1.2027.
+- Offen: Michaels Pfiff einsetzen, Endfassung (1080 x 1920, Bewegungsunschärfe, Effekte, Fassung ohne Musik), zweiter Hook für Trial Reels: «Unzufrieden im Job? Kündigen ist nur ein Gleis.»
+- Storyboard, Bildtext, Rohfassung und Szene: https://claude.ai/artifact/Smhim9HafP2cvHydQsMrwA (nur für Thilo sichtbar)
+
 ## Agenten-Team
 Siehe Claude Doc «Gleiswechsel Organisation».
 
