@@ -10,6 +10,7 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 
 ## JANUAR-VORRAT (Thilo 23.12.2026)
 - IN ARBEIT t177 Teilzeit: fünf Aufgaben passen nicht in den 80-%-Koffer, 25.12. 04:32, Vorproduktion
+- IN ARBEIT t178 Sofort Ja: Tierpflegerin wird unter Pinguinen begraben, 25.12. 04:37, Vorproduktion
 - Task «Gleiswechsel Vorproduktion Januar»: jede Stunde 2 Reels bis 25.12. 05:27, nur Reels (Thilo 23.12.2026). Ziel ab 4.1.2027 (1. bis 3.1. sind mit Launch-Karussells und Reels belegt). Status PRÜFEN, der Kritiker entscheidet wie immer.
 - Diese Stücke zählen NICHT für die 5-Tage-Vorratsregel und stoppen den Nacht-Produzenten nicht. Sie sind zeitlos, darum gilt die Höchstgrenze von 5 bis 7 Tagen für sie nicht.
 - Wunsch Thilo: Reels ab Januar zusätzlich als Trial Reels an Nicht-Follower (Buffer: metadata.instagram.trialReelGraduationStrategy, nur automatisch). FREIGEGEBEN: Follower-Grenze bestätigt (Thilo 24.12.2026, 278 Follower am 23.12.). Nur Stücke mit Status VORRAT, ein Trial Reel zählt nicht als Tages-Reel.
