@@ -11,7 +11,7 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 ## JANUAR-VORRAT (Thilo 23.12.2026)
 - Task «Gleiswechsel Vorproduktion Januar»: jede Stunde 2 Reels bis 25.12. 05:27, nur Reels (Thilo 23.12.2026). Ziel ab 4.1.2027 (1. bis 3.1. sind mit Launch-Karussells und Reels belegt). Status PRÜFEN, der Kritiker entscheidet wie immer.
 - Diese Stücke zählen NICHT für die 5-Tage-Vorratsregel und stoppen den Nacht-Produzenten nicht. Sie sind zeitlos, darum gilt die Höchstgrenze von 5 bis 7 Tagen für sie nicht.
-- Wunsch Thilo: Reels ab Januar zusätzlich als Trial Reels an Nicht-Follower (Buffer: metadata.instagram.trialReelGraduationStrategy, nur automatisch). Erst einplanen, wenn Thilo das Erreichen der Follower-Grenze bestätigt, sonst schlägt das Posten fehl.
+- Wunsch Thilo: Reels ab Januar zusätzlich als Trial Reels an Nicht-Follower (Buffer: metadata.instagram.trialReelGraduationStrategy, nur automatisch). FREIGEGEBEN: Follower-Grenze bestätigt (Thilo 24.12.2026, 278 Follower am 23.12.). Nur Stücke mit Status VORRAT, ein Trial Reel zählt nicht als Tages-Reel.
 - **MASSSTAB AB SOFORT (Thilo 24.12.2026, für alle weiteren Läufe):** «We need this kind of videos.» Vorbilder sind t140 Die Runterzieher und t142 Auf Augenhöhe: media/reels/trial/t140_runterzieher.mp4, Code und Bauplan in tools/motion/t140/ (LIESMICH.md zuerst lesen).
   1. Eine Figur mit Gesicht will etwas Einfaches, und man sieht ihr das Gefühl an (Blick, Brauen, Mund, Haltung). Das Problem wird selbst zur Figur oder zu einem Ding, das man anfassen kann.
   2. Es steigert sich: drei bis vier Schläge, jeder grösser als der letzte, dann ein stiller Moment, dann die Wendung. Etwas Lustiges muss passieren.

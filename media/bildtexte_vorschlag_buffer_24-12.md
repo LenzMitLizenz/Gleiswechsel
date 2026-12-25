@@ -1,5 +1,5 @@
 # Vorschläge für eingeplante Reels, 24.12.2026
-Noch NICHT in Buffer geändert. Erst nach einem Ja von Thilo.
+Stand 25.12.: Fr 25.12. 12:15 ist in Buffer übernommen. Bei Do 7.1. wurde nur FAHRKARTE durch «Link in der Bio» ersetzt. Alle anderen Texte sind noch NICHT in Buffer, erst nach einem Ja von Thilo.
 
 ## Fr 25.12. 12:15 · «Ich steig irgendwann um.» (Buffer 6b2aed7fa30292cd8323c977)
 
