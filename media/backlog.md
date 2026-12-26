@@ -427,6 +427,34 @@ Thilo 26.12.2026: «All in the backlog! Amazing videos.» Status für alle drei:
 - Schwäche: «Ein paar Monate» gilt nicht für alle, darum «oft». Nicht in der gleichen Woche wie I10.
 - Bildtext: Von ganz nah ist ein Jobwechsel ein Berg. Geh einmal ein paar Schritte zurück. / Wie viele Arbeitsjahre hast du noch vor dir? Nur die Zahl. / So wird der Berg heute kleiner: / 1. Rechne: 65 minus dein Alter. So lange lebst du mit der Entscheidung. / 2. Teil den Wechsel in Abende. Abend eins: Lebenslauf öffnen und die letzte Stelle nachtragen. / 3. Such eine einzige Stelle, die zu dir passt. Nur anschauen. / 4. Schreib auf, was dich daran reizt. Das ist der Anfang deines Briefs. / Bleiben ist auch eine gute Antwort, wenn du sie selbst gibst. / Schick das der Person, die seit Langem vor dem Berg steht. / Link in der Bio. / #jobwechsel #neuanfang #arbeitsleben #schweiz
 
+### Drei Filme und der Vorstellungsfilm vom 26.12.2026 (I16 bis I19)
+Thilo 26.12.2026: «all in the backlog». Status für alle vier: PARKIERT bis Michael den neuen Look bestätigt. Bis dahin nicht einplanen, nicht nachbauen.
+- Dateien I16 bis I18: media/reels/trial/ (Fassung _stimme mit kleiner Stimme, ohne Zusatz ohne Stimme), 1080 x 1920. Code, Ton und LIESMICH in tools/motion/t188_190/. Storyboards: https://claude.ai/artifact/DEx7H3Nhuvfe7SkPGyuQbr (nur in Thilos Konto sichtbar)
+- Geräusche echte Aufnahmen (CC0). Musik eigen, Instrumente FluidR3 GM, CC BY 3.0, Nennung gehört auf die Webseite. Der Ton ist gemessen, aber noch von niemandem abgehört.
+- Reihenfolge (Vorschlag): I18 zuerst, weil Lohn bisher am besten lief. Abstand zu «Der Kreis» (31.12.), «Lob wiegt nichts» und K22 halten, alle drei handeln auch vom Lohn. Zählen: Shares pro 100 Konten und Wiedergabe.
+- Vergebene Bilder: Goldfischglas mit Beurteilung, Reise nach Jerusalem mit Grammophon, Schneeball mit Velo, Koffer und Kuh.
+
+**I16 Das Glas (t188, 22.3 s)** | 3D, Pult am Fenster, See | Klang: Blasen, Glas, Platschen, Bossa
+- Texte: Beurteilung 2026: «Schwimmt nur im Kreis.» / «Kommt nicht vorwärts.» / «Ach so.» / «Das Glas ist rund.» / «Selber Fisch. Anderes Wasser.» / «Liegt es an dir? Oder am Glas?»
+- Schwäche: Kann als Ausrede gelesen werden (schuld ist immer das Glas), darum die Frage am Schluss. Goldfisch kommt in t165 als Nebenwitz vor, mindestens zwei Wochen Abstand. «2026» steht im ersten Bild: spätestens im Januar bringen oder die Jahreszahl ändern.
+- Bildtext: «Schwimmt nur im Kreis.» Steht in der Beurteilung. Vom Glas steht da nichts. / Was wäre in deiner Beurteilung über das Glas gestanden? Ein Satz. / So findest du heraus, ob es an dir liegt oder am Umfeld: / 1. Schreib drei Momente auf, in denen dir Arbeit leicht fiel. Wo war das, und mit wem? / 2. Schreib drei auf, die dich gebremst haben. Was davon kannst du selbst ändern? / 3. Sprich eine Sache an, die am Umfeld liegt, mit einem konkreten Vorschlag. / 4. Schau in vier Wochen nochmals hin. Hat sich etwas bewegt? / 5. Wenn nicht: Schau dir ein anderes Umfeld an. Nur anschauen. / Schick das der Person, die besser ist als ihre Beurteilung. / Link in der Bio. / #beurteilung #arbeitsalltag #jobwechsel #schweiz
+
+**I17 Stuhltanz (t189, 20.8 s)** | 3D, Zimmer mit Grammophon | Klang: Swing ab Platte, Musik stoppt wirklich, Husten in der Stille
+- Texte: «Alle warten, bis die Musik aufhört.» / «Dann wird es eng.» / «Nochmal.» / «Eine schaut sich schon um.» / «Such, solange die Musik spielt.»
+- Schwäche: Einer bleibt stehen, wer die Stelle verloren hat, kann sich ausgelacht fühlen. Nicht in einer Woche mit grossen Entlassungen bringen.
+- Bildtext: Alle warten, bis die Musik aufhört. Dann suchen alle gleichzeitig einen Stuhl. / Spielt die Musik bei dir gerade noch? Ja oder nein. / Umschauen geht am besten, solange du nicht musst. Das braucht keine Kündigung, nur einen Abend: / 1. Trag deine letzten zwei Jahre im Lebenslauf nach, solange du alles noch weisst. / 2. Verlang ein Zwischenzeugnis. Ein neuer Chef oder eine neue Aufgabe ist ein guter Anlass. / 3. Richte einen einzigen Suchauftrag ein und lies ihn einmal pro Woche. / 4. Trink einen Kaffee mit jemandem aus einer anderen Firma. / 5. Schreib auf, was ein neuer Stuhl haben müsste, damit du aufstehst. / Vielleicht bleibst du sitzen. Dann weisst du wenigstens, warum. / Schick das der Person, die immer sagt: «Im Moment geht es ja noch.» / Link in der Bio. / #jobwechsel #stellensuche #arbeitsleben #schweiz
+
+**I18 Der Schneeball (t190, 25.0 s)** | 2D, Hang mit Zoom nach aussen | Klang: Schritte im Schnee, Zupfmusik wird schneller, Kuh
+- Texte: «200 Franken mehr. Klingt nach wenig.» / «Pro Monat. Jahr für Jahr.» / «Nach 20 Jahren CHF 48’000» / «Alles begann mit einem Satz.» / «Ich möchte über meinen Lohn reden.» / «Sag ihn dieses Jahr.»
+- Fakten: Rechenbeispiel, CHF 200 brutto × 12 Monate × 20 Jahre, ohne Zins und Teuerung, steht im Bild. Nicht als Durchschnitt oder Versprechen ausgeben.
+- Schwäche: Netto bleibt weniger, und die Erhöhung muss bestehen bleiben. Kommentare dazu sind zu erwarten.
+- Bildtext: 200 Franken mehr im Monat. In 20 Jahren sind das 48’000 Franken. Brutto, ohne Zins und Teuerung. / Wann hast du zuletzt nach mehr Lohn gefragt? Nur das Jahr. / So wird aus einem Satz ein Gespräch: / 1. Vergleich deinen Lohn, zum Beispiel mit Salarium, dem Lohnrechner vom Bundesamt für Statistik. / 2. Schreib drei Dinge auf, die dank dir besser laufen. Mit Zahl, wenn es eine gibt. / 3. Bitte um einen eigenen Termin, nicht zwischen Tür und Angel. / 4. Sag eine konkrete Zahl. Danach still sein. / 5. Heisst es nein: Frag, was es bis wann braucht, und halte es schriftlich fest. / Der erste Satz reicht für den Anfang: «Ich möchte über meinen Lohn reden.» / Schick das der Person, die seit Jahren nicht gefragt hat. / Link in der Bio. / #lohn #lohngespräch #arbeitsleben #schweiz
+
+**I19 Alles einsteigen, bitte. (Vorstellungsfilm, 34.2 s)** | Kamerafahrt mit Pfiff, Nacht wird Tag, drei Halte mit App-Ansichten
+- Kein Tages-Reel: zum Anpinnen, für Stories und Webseite. Das Video liegt nicht im Repo, weil es Ansichten aus der noch nicht öffentlichen App zeigt. Film, Storyboard, Bildtext und Szene: https://claude.ai/artifact/HbMgte2psP9i2PAacUUDGJ (nur in Thilos Konto sichtbar)
+- Offen: Erzählstimme (14 vidIQ-Credits, Ja von Thilo nötig), Knopf auf «Probefahrt» wechseln, sobald gleiswechsel.ch öffentlich ist, kurze Fassung von rund 12 s.
+- Schwäche: 34 Sekunden sind lang für Leute, die uns nicht kennen.
+
 ## Agenten-Team
 Siehe Claude Doc «Gleiswechsel Organisation».
 
