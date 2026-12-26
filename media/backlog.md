@@ -459,6 +459,7 @@ Thilo 26.12.2026: «all in the backlog». Status für alle vier: PARKIERT bis Mi
 Siehe Claude Doc «Gleiswechsel Organisation».
 
 ## Probleme
+- 27.12. 00:13 Nacht-Produzent: Kompass auf GitHub nicht lesbar (gleiswechsel-app/Gleiswechsel-APP nicht im Task), Lesefassung 0.20. Nichts gebaut: Kap. 11 (Reels über 7 Tage, Vorrat bis 20.1.; 15 Karussells frei) geht vor Vorratsregel.
 - 26.12. 05:47 Planer: Kompass auf GitHub nicht lesbar (kein add_repo im Lauf), Lesefassung 0.20. Buffer 10/10, keine Fehler, kein Verstoss gegen Kap. 4, kein notification. Alle 26 Buffer-Assets und 182 Repo-Dateien da. Nichts neu eingeplant (kein Platz frei).
 - 26.12. Planer: TON-CHECK (Repo-Kopien, Buffer-Speicher gesperrt): App-Reel Pizza -9.7 und Bart -9.0 LUFS max. Momentan. Leiser gemacht auf -12.8 (media/reels/app/app_pizza_weich.mp4, app_bart_weich.mp4), neue Assets 6b2f487e065091f2aaffc64f und 6b2f487f1f019993af96f4c3 an den Entwürfen. Übrige 11 Reels -15.2 bis -12.9.
 - 26.12. Planer an nächsten Lauf (27.12. 05:47): Heute werden 4 Plätze frei. Dann Mo 28.12. umstellen (Entwürfe, nur edit_post): EN Trial 5 10:00, t126 12:15, EN Trial 6 15:00, Pizza 20:30. Danach Di 29.12. (t112, K10, Bart) erst, wenn Platz frei.
