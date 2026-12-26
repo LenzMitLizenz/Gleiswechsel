@@ -404,6 +404,29 @@ Thilo 25.12.2026: sollen verwendet werden. Sein Urteil zu diesen drei: «Genau s
 - Schwäche: nah am Kinderbuch.
 - Bildtext: Der richtige Moment kommt selten vorbei und klopft. Meistens sitzt er zwei Meter weiter und denkt dasselbe von dir. / Worauf wartest du gerade? Ein Wort. / Fünf erste Zeilen zum Abschreiben: / 1. Fürs Lohngespräch: «Ich möchte über meinen Lohn reden. Passt dir nächste Woche?» / 2. Für eine neue Aufgabe: «Das würde ich gern übernehmen. Was brauchst du dafür von mir?» / 3. Für mehr Luft: «Ich möchte mein Pensum anschauen. Wann hast du Zeit?» / 4. Für eine Stelle: «Ich habe Ihr Inserat gelesen und eine kurze Frage dazu.» / 5. Für dich: «In einem Jahr möchte ich ...» Und dann ehrlich weiterschreiben. / Schick das jemandem, der noch auf der Bank sitzt. / Link in der Bio. / #mut #neuanfang #lohngespräch #jobwechsel #gleiswechsel
 
+### Drei Filme vom 26.12.2026 (I13 bis I15)
+Thilo 26.12.2026: «All in the backlog! Amazing videos.» Status für alle drei: PARKIERT bis Michael den neuen Look bestätigt. Bis dahin nicht einplanen, nicht nachbauen.
+- Dateien: media/reels/trial/ (Fassung _stimme mit kleiner Stimme, ohne Zusatz ohne Stimme), 1080 x 1920. Code, Ton und LIESMICH in tools/motion/t185_187/. Storyboards: https://claude.ai/artifact/Lt779Gffs4BoquCqYgZqEX (nur in Thilos Konto sichtbar)
+- Geräusche echte Aufnahmen (CC0). Musik eigen, Instrumente FluidR3 GM, CC BY 3.0, Nennung gehört auf die Webseite.
+- Reihenfolge (Vorschlag): I14 zuerst als Trial Reel, frühestens 9.1.2027. Zählen: Shares pro 100 Konten und Wiedergabe.
+- Vergebene Bilder: Wartenummer und Schalter, Zug auf wachsenden Stelzen, Berg wird zum Punkt.
+
+**I13 Nummer 800 (t185, 25.4 s)** | 3D, Schalterhalle | Klang: Pizzicato und Klarinette, Rollladen, Zurückspulen
+- Texte: «Und du ziehst Nummer 800.» / «800 Bewerbungen. Eine Stelle.» / «Hier liest ein Mensch.» / «Irgendwann hat er genug.» / «Nochmal. Diesmal früher.» / «Zahlenspiel? Ja.» / «Aber es zählt deine Nummer.» / «Unterlagen bereit, bevor das Inserat kommt.»
+- Fakten: 800 ist im Bild als Beispiel bezeichnet. Rund 70 % mehr gesendete Bewerbungen pro Inserat als im Vorjahr, JobCloud, 3. Quartal 2026, Schweiz. Nicht sagen: «800 im Schnitt», «automatisch aussortiert», «schneller dank KI».
+- Schwäche: 25 Sekunden. Abstand zu t180 mindestens 14 Tage.
+- Bildtext: Wartenummer 800. So fühlt sich Bewerben gerade an. / Auf welche Nummer tippst du bei deiner letzten Bewerbung? Nur die Zahl. / In der Schweiz kommen auf ein Inserat rund 70 % mehr Bewerbungen als vor einem Jahr (JobCloud, 3. Quartal 2026). Auf der anderen Seite sitzt meistens ein Mensch mit wenig Zeit. So ziehst du eine kleinere Nummer: / 1. Halte deinen Lebenslauf bereit, bevor du ein Inserat findest. / 2. Stell Suchaufträge ein und schau jeden Morgen zehn Minuten. / 3. Prüf zuerst die Muss-Punkte. Fehlen zwei, spar dir den Brief. / 4. Schreib die drei wichtigsten Wörter aus dem Inserat in deine ersten drei Zeilen. / 5. Schick sie in den ersten Tagen ab. Dann die nächste, die passt. / Schick das der Person, die gerade viel verschickt und wenig hört. / Link in der Bio. / #bewerbung #stellensuche #jobwechsel #schweiz
+
+**I14 Die Stufe (t186, 12.6 s, Endlosschleife)** | 2D, zwei Bahnsteige | Klang: Zug, Türen, Schritte, leises E-Piano
+- Texte: «Ich überleg’s mir noch.» / «Ich schau mal rein.» Kein Knopf und kein Logo-Ende, sonst bricht die Schleife.
+- Schwäche: Idee nah an t183 «Der Zeh im Wasser» (25.12.), mindestens zwei Wochen Abstand.
+- Bildtext: Der Zug ist jedes Mal derselbe. Nur die Stufe wird höher. / Wer bist du gerade: oben oder unten? Ein Wort. / Reinschauen heisst nicht unterschreiben. So klein kann es anfangen: / 1. Such eine Person, die den Beruf macht, der dich interessiert. / 2. Frag sie: «Darf ich dir einen halben Tag zuschauen?» / 3. Schreib danach zwei Sätze auf: Das hat mich gepackt. Das hat mich abgeschreckt. / 4. War es nichts? Gut, dann weisst du es jetzt. Nächste Tür. / Schick das der Person, die es sich seit einem Jahr überlegt. / Link in der Bio. / #jobwechsel #quereinstieg #schnuppern #schweiz
+
+**I15 Der Berg (t187, 25.8 s)** | 2D, Zoom nach aussen | Klang: Wind, Uhrticken, ein Ton pro Jahr
+- Texte: «So sieht ein Jobwechsel aus.» / «Von ganz nah.» / «Oft sind es ein paar Monate.» / «Und das ist dein Arbeitsleben.» / «So viel kommt noch danach.» / «Der erste Schritt ist klein.» / «Such heute eine Stelle, die zu dir passt.»
+- Schwäche: «Ein paar Monate» gilt nicht für alle, darum «oft». Nicht in der gleichen Woche wie I10.
+- Bildtext: Von ganz nah ist ein Jobwechsel ein Berg. Geh einmal ein paar Schritte zurück. / Wie viele Arbeitsjahre hast du noch vor dir? Nur die Zahl. / So wird der Berg heute kleiner: / 1. Rechne: 65 minus dein Alter. So lange lebst du mit der Entscheidung. / 2. Teil den Wechsel in Abende. Abend eins: Lebenslauf öffnen und die letzte Stelle nachtragen. / 3. Such eine einzige Stelle, die zu dir passt. Nur anschauen. / 4. Schreib auf, was dich daran reizt. Das ist der Anfang deines Briefs. / Bleiben ist auch eine gute Antwort, wenn du sie selbst gibst. / Schick das der Person, die seit Langem vor dem Berg steht. / Link in der Bio. / #jobwechsel #neuanfang #arbeitsleben #schweiz
+
 ## Agenten-Team
 Siehe Claude Doc «Gleiswechsel Organisation».
 
