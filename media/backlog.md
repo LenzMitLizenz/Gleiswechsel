@@ -272,6 +272,14 @@ Punkte: a Hook, b Teilbarkeit, c Ton, d Branchenoffen, e Neuheit, f Bewegung/Nut
 - 27.12. Vorrat deckt bis 20.1.2027 (Kalender Thilo bis 9.1. voll; danach 22 Reels im VORRAT bei 2 pro Tag laut Kap. 7 bis 20.1., Karussells S07 bis S09; bei 1 Reel pro Tag bis 31.1.). Sparlauf: nichts auf PRÜFEN ausser K18/K19 (warten auf Thilo), Kompass unverändert 0.20 (Lesefassung, GitHub ohne Zugang).
 
 ## Analyst-Hinweise
+
+### Neu 27.12.2026: Wiedergabe schlägt Uhrzeit (Auftrag Thilo, für Scout, Produzent und Kritiker)
+Zahlen und Regeln: Projekt-Doc claude/Instagram_Playbook.md. Was schon gepostet ist: claude/Posting_Register.md.
+1. Reels mit mindestens 6 s Wiedergabe im Schnitt: Median 312 Konten und 43 von 57 Shares (9 Reels). Unter 3.5 s: 128 Konten (13 Reels). Hinweis, kein Beweis.
+2. Produzent: Im Briefing in einem Satz beantworten, warum jemand nach Sekunde 3 weiterschaut. Offene Frage, Auflösung erst am Schluss. Dazu die Person nennen, der man es schickt.
+3. Kritiker: Fehlt eine der beiden Antworten oder löst sich das Stück vor der Hälfte auf, höchstens 3 Punkte beim Hook.
+4. Gewinner fortsetzen: «Tag 1: Kurze Frage», «Gleiche Zeit, anders eingesetzt», «Ich steig irgendwann um», «5 Sekunden still», «Bis 21 Uhr blieb». Neues Bild, neuer Einstieg, höchstens drei Fassungen, frühestens nach 7 Tagen.
+5. Keine Experimente mit Uhrzeiten mehr: vor 12, mittags, abends und nach 20 Uhr liegen alle bei rund 150 bis 165 Konten.
 (Analyst, montags ab 14.12.2026)
 
 ### Woche 7. bis 13.12.2026 (Analyst, Mo 14.12. 04:17)
