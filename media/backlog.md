@@ -461,6 +461,18 @@ Thilo 26.12.2026: «all in the backlog». Status für alle vier: PARKIERT bis Mi
 - Offen: Erzählstimme (14 vidIQ-Credits, Ja von Thilo nötig), Knopf auf «Probefahrt» wechseln, sobald gleiswechsel.ch öffentlich ist, kurze Fassung von rund 12 s.
 - Schwäche: 34 Sekunden sind lang für Leute, die uns nicht kennen.
 
+### Film vom 27.12.2026 (I20)
+Thilo 27.12.2026: «Nice put it in the backlog! Thats great.» Status: PARKIERT, bis Thilo Hook und Termin bestätigt. Nicht einplanen, nicht nachbauen.
+- Dateien: media/reels/trial/t191_kopie_von_2026_stimme.mp4 und ohne Stimme t191_kopie_von_2026.mp4, 1080 x 1920. Code und LIESMICH in tools/motion/t191/. Storyboard: https://claude.ai/artifact/6ykkiCQBbo11qhr95KgfDM (nur in Thilos Konto sichtbar)
+- **Haltbar nur bis etwa 10.1.2027**, danach wirkt der Hook alt. Vorschlag: Mi 30.12., 20:30, anstelle von «Derselbe Vorsatz». Wartet auf Thilos Ja.
+- Geräusche echte Aufnahmen (CC0). Musik eigen, Instrumente FluidR3 GM, CC BY 3.0, Nennung gehört auf die Webseite. Ton gemessen (-15.2 LUFS), noch nicht abgehört.
+- Vergebene Bilder: Laptop kopiert das Jahr, Plakate mit Megafon, Stempel, Telefon, Münzen, Filmklappe.
+
+**I20 Kopie von 2026 (t191, 19.0 s)** | 3D-Laptop mit Plakaten | Klang: Klavier und Bass, 122 Schläge, Telefon, Stempel, Klappe
+- Texte: «Dein 2027 ist schon fertig. Es ist eine Kopie von 2026.» / «Dieses Jahr frage ich.» / «Im Moment nicht.» / «Kannst du einspringen?» / «Der Neue verdient mehr.» / «Ausser du schneidest eine Szene raus.» / «Jetzt ist Platz für etwas Neues.» / «Welche Szene aus 2026 drehst du nicht nochmals? Schreib sie heute auf. Ein Satz reicht.»
+- Schwäche: Wendung erst bei 7.9 s. Nähe zu «Arbeitsjahr ausgepackt» (27.12.). Plakatfarben gehen über Variante B hinaus.
+- Bildtext: Dein 2027 ist schon fertig. Es ist eine Kopie von 2026. Ausser du schneidest eine Szene raus. / Welche Szene drehst du nicht nochmals? Ein Wort. / So wird aus einer Szene ein Plan: / 1. Schreib die Szene in einem Satz auf. «Im März habe ich gefragt, die Antwort war: im Moment nicht.» / 2. Frag dich, wer sie ändern kann: du, dein Team oder dein Chef. / 3. Bereite den Satz vor, der beim letzten Mal gefehlt hat. «Was muss passieren, und bis wann?» / 4. Oder beim Einspringen: «Diesmal geht es nicht. Nächste Woche kann ich am Dienstag.» / 5. Trag einen Tag im Januar ein, an dem du ihn sagst. / Bleiben und etwas ändern zählt genauso wie wechseln. / Schick das der Person, die 2026 am häufigsten eingesprungen ist. / Link in der Bio. / #neujahr #arbeitsleben #jobwechsel #schweiz
+
 ## Agenten-Team
 Siehe Claude Doc «Gleiswechsel Organisation».
 
