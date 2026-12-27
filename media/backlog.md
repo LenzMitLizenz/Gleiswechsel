@@ -279,7 +279,7 @@ Zahlen und Regeln: Projekt-Doc claude/Instagram_Playbook.md. Was schon gepostet 
 2. Produzent: Im Briefing in einem Satz beantworten, warum jemand nach Sekunde 3 weiterschaut. Offene Frage, Auflösung erst am Schluss. Dazu die Person nennen, der man es schickt.
 3. Kritiker: Fehlt eine der beiden Antworten oder löst sich das Stück vor der Hälfte auf, höchstens 3 Punkte beim Hook.
 4. Gewinner fortsetzen: «Tag 1: Kurze Frage», «Gleiche Zeit, anders eingesetzt», «Ich steig irgendwann um», «5 Sekunden still», «Bis 21 Uhr blieb». Neues Bild, neuer Einstieg, höchstens drei Fassungen, frühestens nach 7 Tagen.
-5. Keine Experimente mit Uhrzeiten mehr: vor 12, mittags, abends und nach 20 Uhr liegen alle bei rund 150 bis 165 Konten.
+5. Keine Experimente mit Uhrzeiten mehr: alle vier Tageszeiten liegen im Median bei 146 bis 172 Konten.
 (Analyst, montags ab 14.12.2026)
 
 ### Woche 7. bis 13.12.2026 (Analyst, Mo 14.12. 04:17)
