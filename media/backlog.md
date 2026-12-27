@@ -486,6 +486,7 @@ Thilo 27.12.2026: «Also really good. Set these two up for today as trial reels.
 Siehe Claude Doc «Gleiswechsel Organisation».
 
 ## Probleme
+- 28.12. 00:13 Nacht-Produzent: Kompass auf GitHub nicht lesbar (gleiswechsel-app/Gleiswechsel-APP nicht im Task), Lesefassung 0.20. Nichts gebaut: Kap. 11 (Reels über 7 Tage, Vorrat bis 20.1.; über 4 Karussells frei) geht vor Vorratsregel.
 - 27.12. 05:47 Planer: Kompass auf GitHub nicht lesbar (gleiswechsel-app/Gleiswechsel-APP nicht im Task, kein add_repo), Lesefassung 0.20. Keine Fehler in Buffer, kein Verstoss gegen Kap. 4, kein notification. 32 Buffer-Assets und 213 Repo-Dateien da. Ton aller 11 Reels bis 30.12. max. Momentan -12.8 bis -14.5 LUFS.
 - 27.12. Planer: Mo 28.12. eingeplant (EN Trial 5 10:00, t126 12:15, EN Trial 6 15:00, Pizza 20:30). Instagram damit 10/10. Di 29.12. (t112 12:15, K10 17:30, Bart 20:30) und Mi 30.12. (t131, S01, Derselbe Vorsatz) erst im Lauf 28.12., wenn heute 5 Plätze frei werden.
 - 27.12. Planer: In Buffer liegen seit 27.12. 05:25 rund 16 Posts im TikTok-Kanal (in keinem Doc). Nicht angefasst (nur @gleis.wechsel ist Auftrag). Zählen offenbar nicht zur Instagram-Grenze von 10.
