@@ -473,6 +473,15 @@ Thilo 27.12.2026: «Nice put it in the backlog! Thats great.» Status: PARKIERT,
 - Schwäche: Wendung erst bei 7.9 s. Nähe zu «Arbeitsjahr ausgepackt» (27.12.). Plakatfarben gehen über Variante B hinaus.
 - Bildtext: Dein 2027 ist schon fertig. Es ist eine Kopie von 2026. Ausser du schneidest eine Szene raus. / Welche Szene drehst du nicht nochmals? Ein Wort. / So wird aus einer Szene ein Plan: / 1. Schreib die Szene in einem Satz auf. «Im März habe ich gefragt, die Antwort war: im Moment nicht.» / 2. Frag dich, wer sie ändern kann: du, dein Team oder dein Chef. / 3. Bereite den Satz vor, der beim letzten Mal gefehlt hat. «Was muss passieren, und bis wann?» / 4. Oder beim Einspringen: «Diesmal geht es nicht. Nächste Woche kann ich am Dienstag.» / 5. Trag einen Tag im Januar ein, an dem du ihn sagst. / Bleiben und etwas ändern zählt genauso wie wechseln. / Schick das der Person, die 2026 am häufigsten eingesprungen ist. / Link in der Bio. / #neujahr #arbeitsleben #jobwechsel #schweiz
 
+### Zwei Trial Reels vom 27.12.2026 (I21, I22)
+Thilo 27.12.2026: «Also really good. Set these two up for today as trial reels.» Status: EINGEPLANT in Buffer, beide automatisch, Trial Reel, Freigabe an Follower von Hand. Nicht nochmals einplanen, nicht nachbauen.
+- **I21 Die Rechnung (t192, 18.8 s):** So 27.12. 19:00, Post 6b3150703e18cd5004ca75f4, media/reels/trial/t192_rechnung_stimme.mp4. Botschaft: Dein Einsatz gehört ins Lohngespräch.
+- **I22 Kurz übersetzt (t193, 18.4 s):** So 27.12. 20:30, Post 6b3150714276e63d63a1a2e8, media/reels/trial/t193_kurz_uebersetzt_stimme.mp4. Botschaft: Erst fragen. Dann unterschreiben.
+- Bildtexte stehen in den Posts. Code und LIESMICH: tools/motion/t192_193/. Auswertung nach 48 Std. (Di 29.12., 20:30): Wiedergabe in Prozent, Shares pro 100 Konten.
+- Hinweis für die Auswertung: Um 20:30 läuft gleichzeitig «Arbeitsjahr ausgepackt» für die Follower.
+- Vergebene Bilder: Rechnung ans Unternehmen, Wecker, Trillerpfeife, Kaffeebecher «kalt», Tischglocke, Sprechblase, Handy übersetzt Inserat, Feder, Kugelhantel, wegrollender Stuhl, Lupe, Unterschrift.
+- Machart und Regeln für Neues: Projekt-Doc claude/motion/Kreativ_Labor.md.
+
 ## Agenten-Team
 Siehe Claude Doc «Gleiswechsel Organisation».
 
