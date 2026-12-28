@@ -4,7 +4,7 @@ from gw_design import *
 SLIDES = [
     'Wir starten mit *5 Personen*.\n\nUnd das ist okay.',
     'Vier Wochen lang testen sie unsere App in ihrem Alltag. Kostenlos.',
-    'Noch ohne KI. Zuerst muss die Basis stimmen.',
+    'Noch ist nicht alles fertig. Zuerst muss die Basis stimmen.',
     'Wir fragen jede Person: Was hilft? Was nervt? Was fehlt?',
     'Fragen kannst du heute auch: Schreib drei Leuten, die mit dir gearbeitet haben: «Wofür würdest du mich weiterempfehlen?»',
     'Wir erzählen hier, was klappt und was nicht.\n\nWillst du später dabei sein? Komm auf die Warteliste.',
