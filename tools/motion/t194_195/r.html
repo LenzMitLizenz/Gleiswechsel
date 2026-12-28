@@ -1,0 +1,3 @@
+<!DOCTYPE html><meta charset=utf-8><canvas id=cv width=1080 height=1920></canvas><script src=logo.js></script><script src=film.js></script><script>
+c=cv.getContext('2d');const ready=Promise.all(['800 90px "Inter Display"','900 90px "Inter Display"','800 40px Inter','700 40px Inter','500 40px Inter'].map(f=>document.fonts.load(f)).concat(new Promise(r=>{if(!LOGO)return r();logo.onload=logo.onerror=r;logo.src='data:image/svg+xml,'+encodeURIComponent(LOGO)})));
+const size=w=>{cv.width=w;cv.height=w*16/9};const shot=(v,t,q)=>{draw(v,t);return cv.toDataURL('image/jpeg',q).slice(23)}</script>

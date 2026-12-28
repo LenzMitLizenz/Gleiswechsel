@@ -8,8 +8,11 @@
 Buffer-Ideen stehen bei 96 von 100 (Gratis-Plan, Grenze für neue Ideen: 90). Neue Stücke deshalb nur hier und im Repo.
 Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 
-## KALENDER 26.12.2026 bis 9.1.2027 (Thilo 26.12.2026, gilt vor allen anderen Terminen und Mengen in dieser Datei)
-Zwei Wochen lang pro Tag 1 Karussell und 2 Reels, dazu 6 englische Trial Reels vom 26. bis 28.12. Tage, Zeiten und Dateien stehen im Projekt-Doc claude/Kalender_26.12._bis_9.1.2027.md. Stücke, die dort stehen, sind freigegeben (Auswahl von Thilo an Claude abgegeben), auch wenn unten noch «WARTET AUF THILO» steht. Neu im Repo: media/reels/neu/ (elf Filme im neuen Design, sechs englische Fassungen) und media/reels/app/ (zehn App-Reels mit bildtexte.md).
+## ROADMAP 28.12.2026 bis 17.1.2027 (Thilo 28.12.2026, gilt vor allen anderen Terminen und Mengen in dieser Datei)
+Pro Tag 1 Reel und 1 Post, alles aus dem Backlog. Termine, Dateien, Ersatz und offene Ja stehen im Projekt-Doc claude/Roadmap_Januar_2027.md. Das ersetzt den Kalender vom 26.12. (2 Reels und 1 Karussell pro Tag). Stücke, die dort ohne Stern stehen, sind freigegeben. Stücke mit Stern brauchen das Ja, das dort unter «Offen» steht.
+- Produzent: keine neuen Reels bis 17.1. Einziger AUFTRAG: 5 Bildposts für Mi 13. bis So 17.1., 17:30, 1080 x 1080, ein Satz auf Nachtblau, der Satz aus einem schon gelaufenen Reel. Status PRÜFEN bis Sa 9.1., Kritiker bis Mo 11.1.
+- Neue Trial Reels: t194 Vier Wörter (Mo 28.12. 22:30) und t195 Werkstatt, 16:50 (Di 29.12. 15:00), neue Fassungen von t95, EINGEPLANT (Chat Thilo). Nicht nochmals einplanen. Dateien: media/reels/trial/.
+- Neu im Repo seit 26.12.: media/reels/neu/ (neues Design und englische Fassungen) und media/reels/app/ (App-Reels mit bildtexte.md).
 
 ## JANUAR-VORRAT (Thilo 23.12.2026)
 - Task «Gleiswechsel Vorproduktion Januar»: jede Stunde 2 Reels bis 25.12. 05:27, nur Reels (Thilo 23.12.2026). Ziel ab 4.1.2027 (1. bis 3.1. sind mit Launch-Karussells und Reels belegt). Status PRÜFEN, der Kritiker entscheidet wie immer.
