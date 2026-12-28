@@ -273,6 +273,14 @@ Punkte: a Hook, b Teilbarkeit, c Ton, d Branchenoffen, e Neuheit, f Bewegung/Nut
 
 ## Analyst-Hinweise
 
+### Woche 21. bis 27.12.2026 (Analyst, Mo 28.12. 04:17)
+Basis: 13 Reels, 7 Bildposts aus Buffer (Stand 27.12. 09:47 UTC). 7 Shares in der Woche, 5 davon von «Niemand hat gesehen». Hinweis, kein Beweis.
+1. **Gewinner zuerst variieren:** «Ich steig irgendwann um» (1'177 Konten, 50 %) und «Niemand hat gesehen» (752, 5 Shares) trugen 66 % der Reel-Reichweite. Produzent: nächste Bauten sind Varianten dieser zwei (neues Bild, neuer Einstieg, frühestens 7 Tage nach dem Original).
+2. **Kritiker: Teilen braucht eine bestimmte Person.** Freigabe nur, wenn Bild oder Bildtext jemanden mit konkretem Detail nennt («die bis 21 Uhr blieb»), nicht «Schick das jemandem».
+3. **Karussells nicht ausbauen:** 7 Bildposts 16 bis 46 Konten, 0 Shares; Tweet-Karussell und Türchen gleich. Nur der Kalender wird bedient, keine neuen Karussells, bis eines über 100 Konten kommt. Suchwort in Zeile 1 gilt nicht mehr als Hebel.
+4. **Längenregel bis Mo 4.1. nicht ändern:** Ab 15 s Median 236 Konten, unter 15 s 102 (vermischt mit Thilos Filmen). Das prüft das Experiment der Woche: Reels im Kalender 28.12. bis 3.1. nach Länge getrennt, Messgrösse Median Konten und Sekunden geschaut nach 48 Std.
+5. **Sprint/Planer: nichts mit VERWORFEN einplanen.** t107 war am 24.12. verworfen und lief am 25.12. trotzdem als Trial. Vor jedem Einplanen den Status hier prüfen.
+
 ### Neu 27.12.2026: Wiedergabe schlägt Uhrzeit (Auftrag Thilo, für Scout, Produzent und Kritiker)
 Zahlen und Regeln: Projekt-Doc claude/Instagram_Playbook.md. Was schon gepostet ist: claude/Posting_Register.md.
 1. Reels mit mindestens 6 s Wiedergabe im Schnitt: Median 312 Konten und 43 von 57 Shares (9 Reels). Unter 3.5 s: 128 Konten (13 Reels). Hinweis, kein Beweis.
