@@ -10,7 +10,7 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 
 ## ROADMAP 28.12.2026 bis 17.1.2027 (Thilo 28.12.2026, gilt vor allen anderen Terminen und Mengen in dieser Datei)
 Pro Tag 1 Reel und 1 Post, alles aus dem Backlog. Termine, Dateien, Ersatz und offene Ja stehen im Projekt-Doc claude/Roadmap_Januar_2027.md. Das ersetzt den Kalender vom 26.12. (2 Reels und 1 Karussell pro Tag). Stücke, die dort ohne Stern stehen, sind freigegeben. Stücke mit Stern brauchen das Ja, das dort unter «Offen» steht.
-- Produzent: keine neuen Reels bis 17.1. Einziger AUFTRAG: 5 Bildposts für Mi 13. bis So 17.1., 17:30, 1080 x 1080, ein Satz auf Nachtblau, der Satz aus einem schon gelaufenen Reel. Status PRÜFEN bis Sa 9.1., Kritiker bis Mo 11.1.
+- Produzent: keine neuen Reels bis 17.1. Einziger AUFTRAG (gilt auch, wenn der Vorrat mehr als 7 Tage deckt): 5 Bildposts für Mi 13. bis So 17.1., 17:30, 1080 x 1080, ein Satz auf Nachtblau, der Satz aus einem schon gelaufenen Reel. Status PRÜFEN bis Sa 9.1., Kritiker bis Mo 11.1.
 - Neue Trial Reels: t194 Vier Wörter (Mo 28.12. 22:30) und t195 Werkstatt, 16:50 (Di 29.12. 15:00), neue Fassungen von t95, EINGEPLANT (Chat Thilo). Nicht nochmals einplanen. Dateien: media/reels/trial/.
 - Neu im Repo seit 26.12.: media/reels/neu/ (neues Design und englische Fassungen) und media/reels/app/ (App-Reels mit bildtexte.md).
 
