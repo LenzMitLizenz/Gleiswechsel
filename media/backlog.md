@@ -316,6 +316,16 @@ Thilo: «Focus more on the mission and vision. Positive, helpful, understanding.
 3. Nutzen-Themen mit Vorrang: Lohngespräch vorbereiten (Marktwert, Einstiegssatz, Antwort auf «kein Budget»), Mitarbeitergespräch (Fragen an den Chef), Arbeitszeugnis lesen, Kündigung sauber planen (Fristen, Ferien, Zeugnis), Stärken finden. Schweizer Fakten nur nach Prüfung an einer offiziellen Quelle (admin.ch, BFS), mit Quellenzeile, ohne Rechtsberatung.
 4. Kritiker: Stücke ohne konkreten Nutzen bekommen bei Kriterium (f) höchstens 2.
 
+### Ideen-Eingang (Scout)
+- Scout 28.12. | Höchstens 45 oder 50 Stunden? Wie viele waren deine? | Reel | Pflege | Kollegin, die nie pünktlich geht | Letzte Woche Stunden notieren | Ständerat 14.12.26, CH, noch offen
+- Scout 28.12. | Die Maschine bekommt 2027 ihren Service. Und du? | Reel | Werkstatt | Kollege, der alles flickt | Heute um 20 Minuten mit dem Chef bitten
+- Scout 28.12. | Alle tauschen jetzt um. Was tauschst du im Job? | Reel | Laden, Umtauschkasse | Kollegin an der Kasse nebenan | Eine Sache zum Ändern aufschreiben
+- Scout 28.12. | Alle hatten ihren Abend. Wann ist deiner? | Reel | Restaurant, nach Feierabend | wer jede Festtagsschicht nahm | Heute einen freien Januarabend eintragen
+- Scout 28.12. | Was wurde dir für 2027 zugesagt? Weisst du es noch? | Reel | alle Berufe, Garderobe | wer «nächstes Jahr» gehört hat | Zusage mit Datum aufschreiben
+- Scout 28.12. | Jede vierte Person sorgt sich um den Job. Du auch? | Reel | alle Berufe, Pendelzug | wer gerade eine Reorganisation erlebt | Eine Zeile im CV ergänzen | Angestellte Schweiz 2026, CH
+- Scout 28.12. | Bleiben ist auch eine Entscheidung. Hast du sie getroffen? | Karussell | alle Berufe | wer seit Monaten zweifelt | Einen Grund zum Bleiben und eine Bedingung notieren
+- Scout 28.12. | «Schauen wir im neuen Jahr.» Das neue Jahr ist da. | Reel | Büro | wer auf seinen Termin wartet | Heute Terminanfrage mit zwei Daten schicken
+
 ### Ideen-Eingang von Thilo (seit 16.12.2026, Produzent liest das in jedem Lauf)
 Thilo schickt Fundstücke im Chat «Ideen reinposten», Claude verarbeitet sie und trägt sie hier ein. Regeln:
 - Status NEU = frei zum Bauen. Baut der Produzent eine Idee, Status auf «ÜBERNOMMEN als tNN bzw. Kxx» setzen. Das Stück geht normal auf PRÜFEN, der Kritiker entscheidet wie immer.
@@ -494,6 +504,7 @@ Thilo 27.12.2026: «Also really good. Set these two up for today as trial reels.
 Siehe Claude Doc «Gleiswechsel Organisation».
 
 ## Probleme
+- 28.12. 05:12 Scout: Kompass auf GitHub nicht lesbar (Repo nicht im Task, kein add_repo), Lesefassung 0.20 benutzt. 8 Ideen im Eingang.
 - 28.12. 00:13 Nacht-Produzent: Kompass auf GitHub nicht lesbar (gleiswechsel-app/Gleiswechsel-APP nicht im Task), Lesefassung 0.20. Nichts gebaut: Kap. 11 (Reels über 7 Tage, Vorrat bis 20.1.; über 4 Karussells frei) geht vor Vorratsregel.
 - 27.12. 05:47 Planer: Kompass auf GitHub nicht lesbar (gleiswechsel-app/Gleiswechsel-APP nicht im Task, kein add_repo), Lesefassung 0.20. Keine Fehler in Buffer, kein Verstoss gegen Kap. 4, kein notification. 32 Buffer-Assets und 213 Repo-Dateien da. Ton aller 11 Reels bis 30.12. max. Momentan -12.8 bis -14.5 LUFS.
 - 27.12. Planer: Mo 28.12. eingeplant (EN Trial 5 10:00, t126 12:15, EN Trial 6 15:00, Pizza 20:30). Instagram damit 10/10. Di 29.12. (t112 12:15, K10 17:30, Bart 20:30) und Mi 30.12. (t131, S01, Derselbe Vorsatz) erst im Lauf 28.12., wenn heute 5 Plätze frei werden.
