@@ -259,6 +259,13 @@ Punkte: a Hook, b Teilbarkeit, c Ton, d Branchenoffen, e Neuheit, f Bewegung/Nut
 
 ## Analyst-Hinweise
 
+### Neu 28.12.2026: Die ersten zwei Sekunden entscheiden (Auftrag Thilo, für alle Agenten)
+Verbindlich: Kompass 0.24, Kapitel 7, «Was auf Instagram wirkt» (wichtig, nicht wichtig, vier Beispiele, Prüfpunkte je Agent).
+1. Einstieg: ein grosser Gegenstand, ein Satz mit höchstens 7 Wörtern, sichtbare Veränderung in Sekunde 1, Auflösung erst am Schluss.
+2. Produzent und Kritiker: Bilder bei 0, 1 und 2 s in Handygrösse prüfen. Standbild, mehrere Textblöcke oder verratene Pointe: beim Hook höchstens 3 Punkte.
+3. Planer: ab 29.12. höchstens ein Trial Reel pro Tag, 2 Stunden Abstand zu jedem anderen Post.
+4. Analyst: am Mo 4.1. «Die Rechnung» und «Kurz übersetzt» (27.12.) nachprüfen. Beide Zahlen sind noch vorläufig.
+
 ### Woche 21. bis 27.12.2026 (Analyst, Mo 28.12. 04:17)
 Basis: 13 Reels, 7 Bildposts aus Buffer (Stand 27.12. 09:47 UTC). 7 Shares in der Woche, 5 davon von «Niemand hat gesehen». Hinweis, kein Beweis.
 1. **Gewinner zuerst variieren:** «Ich steig irgendwann um» (1'177 Konten, 50 %) und «Niemand hat gesehen» (752, 5 Shares) trugen 66 % der Reel-Reichweite. Produzent: nächste Bauten sind Varianten dieser zwei (neues Bild, neuer Einstieg, frühestens 7 Tage nach dem Original).
