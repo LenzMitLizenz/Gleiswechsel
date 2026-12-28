@@ -269,7 +269,7 @@ Punkte: a Hook, b Teilbarkeit, c Ton, d Branchenoffen, e Neuheit, f Bewegung/Nut
 - 26.12. t108 Drei Wörter zu viel v2: a4 b5 c4 d5 e4 f4 g5 · FREIGEGEBEN (marimba, ohne Logo-Ende). Tafeln 3.6/2.9/3.5/4.1 s gemessen, Zettel fallen sichtbar ab. Verbesserung: «Lohn» schon in Tafel 1 zeigen.
 - 26.12. t179 Was hält dich noch im Job?: a5 b4 c4 d5 e4 f4 g5 · WARTET AUF THILO (bunter Look, Kap. 6). Tafeln 3.8/2.8/3.3/3.3 s ok. Bildtext: «Schick das» ans Ende verschoben (Reihenfolge Thilo 24.12.).
 - 26.12. Kalibrierung: letzte 7 Tage rund 66 Urteile, 29 verworfen (44 %). Im Rahmen.
-- 27.12. Vorrat deckt bis 20.1.2027 (Kalender Thilo bis 9.1. voll; danach 22 Reels im VORRAT bei 2 pro Tag laut Kap. 7 bis 20.1., Karussells S07 bis S09; bei 1 Reel pro Tag bis 31.1.). Sparlauf: nichts auf PRÜFEN ausser K18/K19 (warten auf Thilo), Kompass unverändert 0.20 (Lesefassung, GitHub ohne Zugang).
+- 28.12. Vorrat deckt bis 20.1.2027 (Kalender Thilo bis 9.1. voll; danach 22 Reels im VORRAT bei 2 pro Tag laut Kap. 7 bis 20.1., Karussells S07 bis S09; bei 1 Reel pro Tag bis 31.1.). Sparlauf: nichts auf PRÜFEN ausser K18/K19 (warten auf Thilo), Produzent 28.12. nichts gebaut, Kompass unverändert 0.20 (Lesefassung, GitHub ohne Zugang: gleiswechsel-app/Gleiswechsel-APP nicht im Task).
 
 ## Analyst-Hinweise
 
