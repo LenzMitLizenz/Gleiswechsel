@@ -504,6 +504,20 @@ Thilo 27.12.2026: «Also really good. Set these two up for today as trial reels.
 - Vergebene Bilder: Rechnung ans Unternehmen, Wecker, Trillerpfeife, Kaffeebecher «kalt», Tischglocke, Sprechblase, Handy übersetzt Inserat, Feder, Kugelhantel, wegrollender Stuhl, Lupe, Unterschrift.
 - Machart und Regeln für Neues: Projekt-Doc claude/motion/Kreativ_Labor.md.
 
+### Film vom 29.12.2026 (I23)
+Thilo 29.12.2026: «Backlog». Status: PARKIERT, bis Thilo einen Termin bestätigt. Nicht einplanen, nicht nachbauen.
+- Dateien: media/reels/trial/t199_nein_ja.mp4, Cover t199_nein_ja_cover.jpg, Storyboard t199_nein_ja_storyboard.jpg, 1080 x 1920. Code, Ton und LIESMICH in tools/motion/t199/.
+- Passt als Trial Reel. Nicht saisonal, läuft nicht ab. Abstand zu t180 Achtundneunzig und t184 Zwei am Hebel mindestens 14 Tage (alle drei handeln von Absagen).
+- Ohne Logo-Ende und ohne kleine Stimme, sonst bricht die Schleife. Beides ist Absicht.
+- Geräusche echte Aufnahmen (CC0). Musik eigen, Instrumente FluidR3 GM, CC BY 3.0, Nennung gehört auf die Webseite. Ton gemessen (-14.5 LUFS), noch nicht abgehört.
+- Vergebene Bilder: schwebendes Wort aus zwei Farben, Schatten mit anderem Wort, Kamerafahrt um ein Wort, Figur im Apricot-Mantel mit Schal. Vergebene Musik: Gospel.
+
+**I23 Nein / Ja (t199, 12.0 s, Schleife)** | 3D, kobaltblauer Raum, ein Körper, zwei Wörter | Klang: Gospel, 120 Schläge, Schritte, Klatschen, Orgel und Chor auf dem Ja
+- Botschaft: Dein Nein ist woanders ein Ja. Schick-Person: jemand mit frischer Absage.
+- Texte: «Absage bekommen?» / «Bleib nicht davor stehen.» / «Dein Nein ist woanders ein Ja.» (Im Bild selbst stehen NEIN und JA.)
+- Schwäche: JA ist ab Bild 1 als Schatten lesbar, der Schluss überrascht darum weniger. Der Satz kann nach Kalenderspruch klingen, der Bildtext fängt das auf.
+- Bildtext: Absage bekommen? Das Nein gilt für diese eine Stelle. Nicht für dich. / Beim wievielten Nein bist du gerade? Nur die Zahl. / So wird heute der nächste Versuch daraus: / 1. Frag nach: «Danke für Ihre Rückmeldung. Was hat den Ausschlag gegeben?» / 2. Schreib zwei Punkte aus dem Inserat auf, die wirklich auf dich gepasst haben. / 3. Such eine Stelle, bei der genau diese zwei zuoberst stehen. Die Branche darf eine andere sein. / 4. Stell sie in den ersten Satz deiner Bewerbung. / Schick das der Person, die diese Woche «Wir haben uns anders entschieden» gelesen hat. / Link in der Bio. / #absage #bewerbung #jobsuche #jobwechsel #schweiz
+
 ## Agenten-Team
 Siehe Claude Doc «Gleiswechsel Organisation».
 
