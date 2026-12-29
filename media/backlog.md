@@ -505,9 +505,9 @@ Thilo 27.12.2026: «Also really good. Set these two up for today as trial reels.
 - Machart und Regeln für Neues: Projekt-Doc claude/motion/Kreativ_Labor.md.
 
 ### Film vom 29.12.2026 (I23)
-Thilo 29.12.2026: «Backlog». Status: PARKIERT, bis Thilo einen Termin bestätigt. Nicht einplanen, nicht nachbauen.
+Thilo 29.12.2026: «Schedule as a todays trial reel!» Status: EINGEPLANT in Buffer, Di 29.12. 20:30, automatisch, Trial Reel, Freigabe an Follower von Hand. Post 6b3358437ea0379e2220fad2. Nicht nochmals einplanen, nicht nachbauen.
 - Dateien: media/reels/trial/t199_nein_ja.mp4, Cover t199_nein_ja_cover.jpg, Storyboard t199_nein_ja_storyboard.jpg, 1080 x 1920. Code, Ton und LIESMICH in tools/motion/t199/.
-- Passt als Trial Reel. Nicht saisonal, läuft nicht ab. Abstand zu t180 Achtundneunzig und t184 Zwei am Hebel mindestens 14 Tage (alle drei handeln von Absagen).
+- Abstand: t184 Zwei am Hebel frühestens 14 Tage danach (ab 12.1.), beide handeln von Absagen. Hinweis für die Auswertung nach 48 Std. (Do 31.12., 20:30): Am 28.12. lief die englische Fassung von t180 als Trial Reel, am 29.12. um 15:00 t195.
 - Ohne Logo-Ende und ohne kleine Stimme, sonst bricht die Schleife. Beides ist Absicht.
 - Geräusche echte Aufnahmen (CC0). Musik eigen, Instrumente FluidR3 GM, CC BY 3.0, Nennung gehört auf die Webseite. Ton gemessen (-14.5 LUFS), noch nicht abgehört.
 - Vergebene Bilder: schwebendes Wort aus zwei Farben, Schatten mit anderem Wort, Kamerafahrt um ein Wort, Figur im Apricot-Mantel mit Schal. Vergebene Musik: Gospel.
