@@ -530,6 +530,7 @@ Thilo 29.12.2026: «Schedule as a todays trial reel!» Status: EINGEPLANT in Buf
 Siehe Claude Doc «Gleiswechsel Organisation».
 
 ## Probleme
+- 1.1. 00:13 Nacht-Produzent: GitHub (Kompass-Repo) nicht angehängt, genaue Kopie claude/KOMPASS.md 0.29 gelesen. Nichts gebaut: Auftrag B01 bis B03 erledigt (VORRAT), Kap. 7 «keine neuen Reels bis 17.1.» und Kap. 11 (Vorrat bis 17.1.) gehen vor Vorratsregel.
 - 31.12. 05:47 Instagram-Planer: Kompass auf GitHub nicht lesbar (kein add_repo im Lauf), genaue Kopie claude/KOMPASS.md 0.29 gelesen. Keine Fehler in Buffer, kein Verstoss gegen Kap. 4, kein notification, kein STOPP, Text und Datum aller 9 Posts bis 3.1. passen. 18 geprüfte Buffer-Assets (Entwürfe, Eingeplantes, Kommt von oben 2 und 3) und 158 Repo-Dateien (Backlog) plus alle Roadmap-Dateien da. Widerspruch wie bisher: Task-Abschnitt DESIGN nennt Variante B, Kompass 0.29 Kap. 6 Designsprache 2.0; nichts umgefärbt.
 - 31.12. Planer: Eingeplant So 3.1. K19 Wir starten mit 5, 17:30 (6 Folien neu hochgeladen, Post 6b35df74897ea29066e1438f). Instagram 9/10, Fenster bis 3.1. voll (3.1. Reel Meeting im Meeting 20:30). Nächster Lauf: Bewerbungskontrolle (Entwurf, Mo 4.1. 20:30, Termin im Entwurf steht noch auf 12:15) und K20 (4.1. 17:30).
 - 31.12. Planer: TON-CHECK weiter nicht möglich für die Videos in Buffer (Proxy sperrt Buffer-Speicher, keine Repo-Kopie). Agenten-Check ok: Produzent 31.12. B03 geliefert, Kritiker 31.12. geurteilt (VORRAT). Vorrat bis 17.1. Gelöscht: S01 (gepostet 30.12. 16:36, Dateien bleiben).
