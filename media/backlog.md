@@ -538,14 +538,14 @@ Thilo 29.12.2026: «Schedule as a todays trial reel!» Status: EINGEPLANT in Buf
 - Schwäche: JA ist ab Bild 1 als Schatten lesbar, der Schluss überrascht darum weniger. Der Satz kann nach Kalenderspruch klingen, der Bildtext fängt das auf.
 - Bildtext: Absage bekommen? Das Nein gilt für diese eine Stelle. Nicht für dich. / Beim wievielten Nein bist du gerade? Nur die Zahl. / So wird heute der nächste Versuch daraus: / 1. Frag nach: «Danke für Ihre Rückmeldung. Was hat den Ausschlag gegeben?» / 2. Schreib zwei Punkte aus dem Inserat auf, die wirklich auf dich gepasst haben. / 3. Such eine Stelle, bei der genau diese zwei zuoberst stehen. Die Branche darf eine andere sein. / 4. Stell sie in den ersten Satz deiner Bewerbung. / Schick das der Person, die diese Woche «Wir haben uns anders entschieden» gelesen hat. / Link in der Bio. / #absage #bewerbung #jobsuche #jobwechsel #schweiz
 
-### Pfiff-Filme vom 30.12.2026 (t310 bis t315)
-Gebaut von Michael, 30.12.2026. Status für alle sechs: PARKIERT bis zur Freigabe von Film, Stimme und Figur. Nicht einplanen, nicht nachbauen.
+### Pfiff-Filme vom 30.12.2026 (t310 bis t316)
+Gebaut von Michael, 30.12.2026. Status für alle sieben: PARKIERT bis zur Freigabe von Film, Stimme und Figur. Nicht einplanen, nicht nachbauen.
 - Dateien: media/reels/pfiff/, alle 1080 x 1920, 30 Bilder pro Sekunde.
 - t310 bis t312 sind Fassungen desselben Films. Höchstens eine davon verwenden.
-- Offen: Vor dem ersten Beitrag mit Pfiff oder neuem Logo braucht es das Ja von Michael (Kompass 0.28). t311 bis t315 haben eine Probestimme vom Computer und tragen die Marke «Entwurf» im Bild. So nicht posten. Die Lizenz der Probestimme ist nicht fertig geprüft.
+- Offen: Vor dem ersten Beitrag mit Pfiff oder neuem Logo braucht es das Ja von Michael (Kompass 0.28). t311 bis t316 haben eine Probestimme vom Computer und tragen die Marke «Entwurf» im Bild. So nicht posten. Die Lizenz der Probestimme ist nicht fertig geprüft.
 - Abstand: t310 bis t312 fragen dasselbe wie das Karussell K19 vom 3.1. Zwischen t313 oder t314 und dem Reel «Kein Preis gefunden» ebenfalls Abstand halten, der Schritt für heute ist fast gleich.
 - Musik eigen, Instrumente FluidR3 GM, CC BY 3.0, Nennung gehört auf die Webseite. Geräusche CC0. Ton gemessen, noch nicht abgehört.
-- Vergebene Bilder: Zettel am Rücken, Murmeltier erzählt vom Winterschlaf, Wegweiser mit Laterne im Nebel.
+- Vergebene Bilder: Zettel am Rücken, Murmeltier erzählt vom Winterschlaf, Wegweiser mit Laterne im Nebel, Trillerpfeife auf der Alp.
 
 **t310 Drei Zettel, stumm (19.5 s)** | 3D, Pfiff | Klang: keiner | Status PARKIERT
 - Datei: media/reels/pfiff/t310_drei_zettel_stumm.mp4
@@ -585,6 +585,13 @@ Gebaut von Michael, 30.12.2026. Status für alle sechs: PARKIERT bis zur Freigab
 - Ablauf: Pfiff sieht im Nebel den Gipfel nicht / eine Laterne beleuchtet den Wegweiser «Anruf» / Wende: Der Nebel reisst auf, dahinter stehen «Gespräch» und «Neue Stelle».
 - Schwäche: Computerstimme und «Entwurf» im Bild. Der Schriftzug «Neue Stelle» ist auf dem Handy klein. Nicht direkt nach t314 zeigen, beide wechseln von Nacht zu Morgen.
 - Bildtext: Neuer Job, aber du weisst noch nicht welcher? Der Gipfel darf im Nebel bleiben. / Kennst du jemanden, der deinen Wunschjob schon macht? Ja oder Nein. / Ein Gespräch zeigt dir mehr als zehn Inserate. So fängst du heute an: / 1. Such eine Person, die den Job schon macht. Bekannte von Bekannten zählen auch. / 2. Schreib ihr: «Ich überlege mir, in deine Richtung zu gehen. Hast du zehn Minuten?» / 3. Frag: «Was hättest du gern vorher gewusst?» / 4. Frag am Schluss: «Mit wem sollte ich noch reden?» Das ist dein nächster Wegweiser. / Schick das der Person, die seit Monaten Inserate speichert und keines abschickt. / Wie es weitergeht, zeigt dir der Link in der Bio. / #neuerjob #berufswechsel #jobwechsel #schweiz
+
+**t316 Der Pfiff (14.9 s)** | 3D, Pfiff spricht selbst, Alp am hellen Tag | Klang: Zupfstreicher, Marimba und Klarinette, Trillerpfeife mit Echo, Kuhglocken, Probestimme, -16.1 LUFS | Status PARKIERT, Entwurf
+- Datei: media/reels/pfiff/t316_der_pfiff_ENTWURF.mp4
+- Botschaft: Behalt nicht für dich, was dich bei der Arbeit stört. Schritt für heute: Sag heute einer Person, was dich stört.
+- Ablauf: Pfiff bläst in die Trillerpfeife, die Kühe heben den Kopf / Wende: «Bei der Arbeit schweigst du?» / er spricht hinter vorgehaltener Pfote, die Sprechblase zeigt die Frage «Geht es dir auch so?».
+- Schwäche: Computerstimme und «Entwurf» im Bild. Pfiff mit Ton weicht von der Regel im Kompass ab.
+- Bildtext: Etwas stört dich bei der Arbeit, und niemand weiss davon? / Hast du es schon jemandem gesagt? Ja oder Nein. / Murmeltiere pfeifen, wenn etwas nicht stimmt. Dir reicht heute eine Person: / 1. Schreib in einem Satz auf, was dich stört. Eine Sache, nicht alles. / 2. Wähl eine Person, der du vertraust. Sie darf auch aus einem anderen Team sein. / 3. Sag ihr den Satz und frag: «Geht es dir auch so?» / 4. Hör zu und frag am Schluss: «Was würdest du als Erstes ändern?» / Schick das der Person, die in der Pause immer sagt: «Ist schon gut.» / Wie es danach weitergeht: Link in der Bio. / #arbeitsalltag #team #jobwechsel #schweiz
 
 ## Agenten-Team
 Siehe Claude Doc «Gleiswechsel Organisation».
