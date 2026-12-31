@@ -12,7 +12,7 @@ Gilt für alle, die hier bauen, prüfen oder einplanen. Bei Terminen und Regeln 
 |---|---|---|
 | Reels | `media/reels/trial/` | `t301_fernrohr.mp4` |
 | Reels mit Pfiff | `media/reels/pfiff/` | `t310_drei_zettel_stumm.mp4` |
-| Bildposts und Karussells | `media/posts/<Nummer>_<name>/` | `B03_fuenf_sekunden/` |
+| Bildposts und Karussells | `media/posts/<Nummer>_<name>/` | `B04_fuenf_sekunden/` |
 
 `_sfx` am Ende heisst: nur Geräusche, ohne Musik. `ENTWURF` im Namen heisst: so nicht posten.
 Ältere Dateien behalten Namen und Ordner.
