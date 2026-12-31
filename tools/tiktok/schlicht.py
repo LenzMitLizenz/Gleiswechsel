@@ -9,6 +9,10 @@ STUECKE = {  # Grund dunkel/hell, Textfarbe, Dauer, [(Sekunde, Zeilen)]
    [(0, ['Vorstellungsgespräch', 'um 15 Uhr.']), (2.7, ['Im Betrieb heisst das:', 'Zahnarzt.']), (5.8, ['Schon der vierte', 'diesen Monat.'])]),
  's02_es_laeuft': ((27, 45, 69), (11, 26, 46), (255, 255, 255), (169, 188, 208), 11.8,
    [(0, ['Im Lager haben', 'zwei gekündigt.']), (3.1, ['Ersatz wird gesucht.', 'Bis dahin: ihr.']), (6.7, ['Vier Monate später', 'heisst es:', '«Es läuft ja auch so.»'])]),
+ 's03_freier_samstag': ((234, 226, 212), (212, 201, 183), (11, 26, 46), (88, 92, 102), 10.4,
+   [(0, ['Freier Samstag, 07:52.', 'Der Betrieb ruft an.']), (3.9, ['«Könntest du ...?»']), (6.1, ['Du suchst schon', 'die Arbeitsschuhe.'])]),
+ 's04_der_neue': ((31, 62, 60), (12, 32, 36), (255, 255, 255), (170, 198, 194), 12.0,
+   [(0, ['Der Neue fragt:', '«Wie lange bist du', 'schon hier?»']), (4.7, ['Du sagst: «Zu lange.»']), (7.3, ['Ihr lacht.', 'Nur er hält es', 'für einen Witz.'])]),
 }
 if __name__ == '__main__':
     a, b, col, sub, dur, saetze = STUECKE[sys.argv[1]]
