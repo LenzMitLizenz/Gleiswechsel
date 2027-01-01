@@ -12,6 +12,7 @@ Basis-URL: https://raw.githubusercontent.com/LenzMitLizenz/Gleiswechsel/main/
 Pro Tag 1 Reel und 1 Post, alles aus dem Backlog. Termine, Dateien, Ersatz und offene Ja stehen im Projekt-Doc claude/Roadmap_Januar_2027.md. Das ersetzt den Kalender vom 26.12. (2 Reels und 1 Karussell pro Tag). Stücke, die dort ohne Stern stehen, sind freigegeben. Stücke mit Stern brauchen das Ja, das dort unter «Offen» steht.
 - Produzent: keine neuen Reels bis 17.1. Einziger AUFTRAG (gilt auch, wenn der Vorrat mehr als 7 Tage deckt): 3 Bildposts für Fr 15. bis So 17.1., 17:30, 1080 x 1350 im neuen Look (Roadmap-Doc 29.12., Kompass 0.27; «1080 x 1080, Nachtblau» ist überholt), ein Satz, der Satz aus einem schon gelaufenen Reel. Status PRÜFEN bis Sa 9.1., Kritiker bis Mo 11.1.
 - Neue Trial Reels: t194 Vier Wörter (Mo 28.12. 22:30) und t195 Werkstatt, 16:50 (Di 29.12. 15:00), neue Fassungen von t95, EINGEPLANT (Chat Thilo). Nicht nochmals einplanen. Dateien: media/reels/trial/.
+- Trial Reel t354 Kein Zug nach Weg (gebaut von Michael, Datei und Zeile in Pull Request 4): EINGEPLANT Mo 4.1. 12:15, Trial Reel, Freigabe an Follower von Hand, Post 6b377c125871fb99d5584c51. Ja von Michael am 1.1.2027, auch zum neuen Logo. Nicht nochmals einplanen. Der Status PRÜFEN in Pull Request 4 ist damit überholt.
 - Neu im Repo seit 26.12.: media/reels/neu/ (neues Design und englische Fassungen) und media/reels/app/ (App-Reels mit bildtexte.md).
 
 ## JANUAR-VORRAT (Thilo 23.12.2026)
