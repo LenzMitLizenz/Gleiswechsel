@@ -529,6 +529,7 @@ Thilo 29.12.2026: «Schedule as a todays trial reel!» Status: EINGEPLANT in Buf
 Siehe Claude Doc «Gleiswechsel Organisation».
 
 ## Probleme
+- 2.1. 00:13 Nacht-Produzent: GitHub (Kompass-Repo) nicht angehängt (kein add_repo im Lauf), genaue Kopie claude/KOMPASS.md 0.29 gelesen. Nichts gebaut: Auftrag B01 bis B03 erledigt, Kap. 7 «keine neuen Reels bis 17.1.» geht vor Vorratsregel (Vorrat bis 17.1.).
 - 1.1. 05:47 Instagram-Planer: Kompass auf GitHub nicht lesbar (Repo nicht am Task), genaue Kopie claude/KOMPASS.md 0.29 gelesen. Keine Fehler in Buffer, kein Verstoss gegen Kap. 4, kein notification, kein STOPP. 34 Buffer-Assets und 178 Repo-Dateien da.
 - 1.1. Planer: Eingeplant Mo 4.1. K20 17:30 (6 Folien neu, Post 6b3731911ce30ac4b7d821f0) und Bewerbungskontrolle 20:30 (Entwurf umgestellt). Instagram 9/10, Fenster bis 4.1. voll. Nächster Lauf: Di 5.1. t191 (Trial) und S02.
 - 1.1. Planer: Bewerbungskontrolle nennt SECO-Zahlen, SECO steht nicht in der Zahlenliste Kap. 7. Läuft, weil Roadmap-Termin und Thilos Film; Quelle im Bildtext um «(Schweiz)» ergänzt (Teil A, Grenze 1).
