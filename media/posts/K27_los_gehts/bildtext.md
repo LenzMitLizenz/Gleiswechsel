@@ -8,7 +8,7 @@ Was beschäftigt dich bei der Arbeit gerade am meisten? Ein Wort.
 
 Hier findest du Situationen, die du kennst, Fragen, die weiterhelfen, und Sätze, die du im Gespräch brauchen kannst. Für alle Berufe.
 
-Dein Schritt für heute: Hol dir die kostenlose Fahrkarte. Damit kommst du auf die Warteliste für unsere App.
+Dein Schritt für heute: Hol dir deine Fahrkarte. Damit kommst du auf die Warteliste für unsere App.
 
 Link in der Bio.
 
@@ -21,4 +21,4 @@ Link in der Bio.
 3. Tannen auf einer grünen Wiese. Text: Fragen, die weiterhelfen. Schlechter Tag oder Muster?
 4. Das Murmeltier Pfiff winkt neben dem Gleis. Text: Sätze, die du brauchen kannst. «Was müsste passieren, damit das möglich wird?»
 5. Pfiff fährt mit dem Zug über eine Steinbrücke. Text: So steigst du ein. 1 Folge uns. 2 Speichere, was dir hilft. 3 Hol dir die Fahrkarte.
-6. Pfiff winkt vor einem kleinen Bahnhof, daneben ein grüner Knopf «Link in der Bio». Text: Die Fahrkarte ist kostenlos. Damit kommst du auf die Warteliste für unsere App.
+6. Pfiff winkt vor einem kleinen Bahnhof, daneben ein grüner Knopf «Link in der Bio». Text: Hol dir deine Fahrkarte. Damit kommst du auf die Warteliste für unsere App.
